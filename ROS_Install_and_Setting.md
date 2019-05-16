@@ -7,13 +7,10 @@ ROS 설치 및 개발환경 구성
 
 * [Linux Install 참고사이트](https://recipes4dev.tistory.com/112)
 
-> 참고1) 저희는 Robtis의 Turblebot3, OpenManipulator로 학습을 하기에 Ubuntu 16.04를 설치할 예정입니다.
->
-> 참고2) 대부분 OS를 윈도우를 사용하시기에 Virtual Machine을 많이 사용하신다고 생각됩니다.
->
-> 가장 추천드리는 방법은 DualBooting을 통해서 ROS를 학습할때는 Linux를 사용하는 방법입니다.
->
-> DualBooting과 관련해서는 [여기](ROS_DualBooting)를 참조해주세요.
+> 참고1) 저희는 Robtis의 Turblebot3, OpenManipulator로 학습을 하기에 Ubuntu 16.04를 설치할 예정입니다.<br>
+> 참고2) 대부분 OS를 윈도우를 사용하시기에 Virtual Machine을 많이 사용하신다고 생각됩니다.<br>
+> 가장 추천드리는 방법은 DualBooting을 통해서 ROS를 학습할때는 Linux를 사용하는 방법입니다.<br>
+> DualBooting과 관련해서는 [여기](ROS_DualBooting)를 참조해주세요.<br>
 
 ---
 
@@ -35,9 +32,8 @@ $ wget https://raw.githubusercontent.com/ROBOTIS-GIT/robotis_tools/master/instal
 
 ### ROS Install(Indigo)
 
-> 혹시나 필요하신 분이 있으실까해서 Indigo버전의 ROS도 준비했습니다.
->
-> Turblebot3, OpenManipulator를 사용하신다면 설치하지 말아주세요.
+> 혹시나 필요하신 분이 있으실까해서 Indigo버전의 ROS도 준비했습니다.<br>
+> Turblebot3, OpenManipulator를 사용하신다면 설치하지 말아주세요.<br>
 
 ```s
 $ sudo apt-get update

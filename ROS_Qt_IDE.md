@@ -67,9 +67,8 @@ $ rosrun <패키지명> <패키지명>
 
 * [홈페이지](https://ros-qtc-plugin.readthedocs.io/en/latest/_source/How-to-Install-Users.html)에서 ROS Qt Creator Plug-in을 다운로드한다.
 
-> 자신의 ROS버전에 맞는 ros qtc를 다운로드 하도록 하자
->
-> 참고) 테스트 환경에 따라 다른지는 모르나, Virtual Machine Ubuntu 14.04.05에서는 Online Install이 안됨. 참고할 것
+> 자신의 ROS버전에 맞는 ros qtc를 다운로드 하도록 하자<br>
+> 참고) 테스트 환경에 따라 다른지는 모르나, Virtual Machine Ubuntu 14.04.05에서는 Online Install이 안됨. 참고할 것<br>
 
 * 마지막으로 아래 작업을 꼭 해야함!! 꼭!꼭! 안하면 디버깅 안됨!!!
 
@@ -90,9 +89,8 @@ $ echo 0 | tee /proc/sys/kernel/yama/ptrace_scope
 
 Debug -> Start Debugging -> Attatch to UnStarted Application에 바이너리를 연결
 
-> 참고 바이너리는 devel\lib\에 위치한다.
->
-> 주의 할 점은 Projects -> Build -> Build Type : Debug로 설정해야 한다는 점!!
+> 참고 바이너리는 devel\lib\에 위치한다.<br>
+> 주의 할 점은 Projects -> Build -> Build Type : Debug로 설정해야 한다는 점!!<br>
 
 ![이미지1](QtDebug_image_02.png)
 
