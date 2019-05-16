@@ -6,6 +6,6 @@
 
 ### ROS(Robot Operation System)
 
-* [ROS 개발환경 구성](ROS_Install_and_Setting.md)
+* [ROS 개발환경 구성](ROS_Install_and_Setting)
 
 ---
