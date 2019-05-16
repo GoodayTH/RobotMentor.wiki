@@ -1,12 +1,14 @@
-### 안녕하세요? RobotMentor Wiki 관리자? 김태형이라고합니다.
+### 안녕하세요? RobotMentor Wiki 관리자? 김태형(RobotMentor)이라고합니다.
 
 본 Wiki는 Robot과 관련하여 제가한 공부의 내용을 정리한 Wiki입니다.
 
-주로 다루는 내용은 ROS, Deep Learning 에 관한 부분이며, Markdown을 이용하여 쉽게 정리할 예정입니다.
+주로 다루는 내용은 ROS, Deep Learning 에 관한 부분이며, Markdown을 이용하여 쉽게 정리할 예정입니다. 또한 추가로 본 Wiki를 구독하시는 분들이 내용에 관하여 주언을 해 주실 부분이 있다면 메일 혹은 Issue로 남겨주시면 반영하도록 하겠습니다.
 
 ---
 
 ### 관리자 소개(RobotMentor)
+
+현재 구미의 방산업체에서 로봇을 개발중이며
 
 주요 관심 분야는 ROS(Robot Operation System), Deep Learning, Windows Programming, Linux Programming ,C/C++, Python, C# ... 등 로봇에 관련된 모든 것에 관심이 많습니다.!
 
