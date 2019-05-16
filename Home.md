@@ -14,9 +14,8 @@
 
 #### OpenManipulator
 
-> 본 예제는 ROBOTIS의 OpenManipulator를 설명하는 예제입니다.
->
-> 기본적으로 참조한 사이트는 아래와 같습니다.
+> 본 예제는 ROBOTIS의 OpenManipulator를 설명하는 예제입니다.<br>
+> 기본적으로 참조한 사이트는 아래와 같습니다.<br>
 > * [OpenManipulator Manual](http://emanual.robotis.com/docs/en/platform/openmanipulator_x/overview/)
 > * [OpenManipulator 강의자료](https://drive.google.com/file/d/11MsmcZfBykXBoVt58sDPitEDGK_D4Md8/view)
 
