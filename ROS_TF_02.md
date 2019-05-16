@@ -8,7 +8,7 @@ TF02 : TF보는 법
 > * `rosrun tf tf_echo turtle1 turtle2`
 > *  `rviz`
 
-> 물론 생성된 TF가 현재 없다면 TF는 전시 되지 않는다 ...
+> ROS_TF_00을 실행하고 명령어를 입력해보자.
 
 ---
 
