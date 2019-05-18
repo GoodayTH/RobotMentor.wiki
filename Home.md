@@ -20,6 +20,7 @@
 #### URDF - 로봇모델 제작하기
 
 * [URDF01 : urdf파일 생성 및 모델 로딩방법](ROS_URDF_01)
+* [URDF02 : urdf모델 생성 예제](ROS_URDF_02)
 
 > * [URDF 관련 Tutorial](http://wiki.ros.org/urdf/Tutorials)
 
