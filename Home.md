@@ -25,6 +25,8 @@
 * [URDF04 : URDF기능 추가](ROS_URDF_04) : collision(충돌영역), inertia(내적), Contact Coefficients(마찰계수)
 * [URDF05 : Gazebo에 로봇 출력(Spawn)하기](ROS_URDF_05)
 * [URDF06 : controller 추가](ROS_URDF_06)
+* [URDF07 : xacro 모델 사용하기](ROS_URDF_07)
+* [URDF08 : ROS Control에 관하여](ROS_URDF_08)
 
 > * [URDF 관련 Tutorial](http://wiki.ros.org/urdf/Tutorials)
 
@@ -37,10 +39,6 @@
 * [TF04 : subscriber 구현](ROS_TF_04)
 
 > * [Tf 관련 Tutorial](http://wiki.ros.org/tf2/Tutorials)
-
-#### ROS Control - 모델 컨트롤러 넣기
-
-* []()
 
 #### ROBOTIS - OpenManipulator
 
@@ -56,7 +54,5 @@
 > 본 예제는 ROBOTIS의 Turtlebot3를 설명하는 예제입니다.<br>
 > 기본적으로 참조한 사이트는 아래와 같습니다.<br>
 > * [Turtlebot3 Manual](http://emanual.robotis.com/docs/en/platform/turtlebot3/pc_setup/#pc-setup)
-
-
 
 ---
