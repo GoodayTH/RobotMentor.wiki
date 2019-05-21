@@ -25,6 +25,8 @@ $ git clone https://github.com/ROBOTIS-GIT/open_manipulator_simulations.git
 $ cd ~/catkin_ws && catkin_make
 ```
 
+> 여기까지하면 준비는 완료!
+
 ---
 
 ### 시뮬레이터 실행시켜보기

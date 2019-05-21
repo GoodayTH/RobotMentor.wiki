@@ -1,6 +1,18 @@
 ### RobotMentor Wiki Home
 
 > 안녕하세요? 로봇을 학습하시는 분들에게 큰 도움이 되길바랍니다. 
+>
+> 현재 작성중인 페이지는 OpenManipulator에 대한 소스코드를 작성중입니다.
+
+---
+
+### C++
+
+> C++의 심화된 내용인데 같이 정리해 보았습니다. (초보자에게는 맞지 않을 수 있습니다~)
+
+* [inline function](cpp_inline) : 빌드과정에서 코드를 복/붙!
+* [static](cpp_static) : 범위의 제한을 받는 전역변수
+* [exception](cpp_exception) : C++에서 적절한 예외처리
 
 ---
 
@@ -48,6 +60,35 @@
 > * [OpenManipulator 강의자료](https://drive.google.com/file/d/11MsmcZfBykXBoVt58sDPitEDGK_D4Md8/view)
 
 * [PC 셋업 및 소스코드 클론](ROS_OP_PC_Set)
+
+> 실행은 아래 명령어를 통해서 실행할 수 있다.
+
+```s
+# gazebo launch
+$ roslaunch open_manipulator_gazebo open_manipulator_gazebo.launch 
+
+# Controller load
+$ roslaunch open_manipulator_controller open_manipulator_controller.launch use_platform:=false
+
+# rviz launch
+$ roslaunch open_manipulator_description open_manipulator_rviz.launch
+
+# GUI control
+$ roslaunch open_manipulator_control_gui open_manipulator_control_gui.launch
+
+# Keyboard control
+$ roslaunch open_manipulator_teleop open_manipulator_teleop_keyboard.launch
+
+# MoveIt control
+$ roslaunch open_manipulator_controller open_manipulator_controller.launch use_moveit:=true use_platform:=false
+```
+
+> 각 launch file 및 설명
+
+* [open_manipulator_gazebo.launch](ROS_OP_open_manipulator_gazebo)
+    * [로봇모델설명(.xacro file)](ROS_OP_open_manipulator_urdf_xacro)
+    * [controller 설명](ROS_OP_open_manipulator_controller_launch)
+    * [controller 패키지 설명](ROS_OP_open_manipulator_controller_pkg) -> 작성 중
 
 #### ROBOTIS - Turtlebot3
 
