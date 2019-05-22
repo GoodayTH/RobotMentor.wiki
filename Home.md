@@ -88,7 +88,7 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 * [open_manipulator_gazebo.launch](ROS_OP_open_manipulator_gazebo)
     * [로봇모델설명(.xacro file)](ROS_OP_open_manipulator_urdf_xacro)
     * [controller 설명](ROS_OP_open_manipulator_controller_launch)
-    * [controller 패키지 설명](ROS_OP_open_manipulator_controller_pkg) -> 작성 중
+    * [controller 패키지 설명](ROS_OP_open_manipulator_controller_pkg)
 
 #### ROBOTIS - Turtlebot3
 

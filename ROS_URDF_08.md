@@ -5,6 +5,9 @@ ROS Control에 관하여
 * [Example RRbot](http://gazebosim.org/tutorials/?tut=ros_control)
 * [Code](https://github.com/GoodayTH/ROS_URDF/tree/master/urdf_pkg_08)
 
+* [Effort Vs Position Controller](https://answers.ros.org/question/216930/what-is-the-difference-between-acceleration-and-effort/)
+* [ROS Control에 관하여(추가설명)](ROS_URDF_08_01)
+
 ---
 
 ![이미지](ROS_URDF_08_Image_01.png)
