@@ -97,3 +97,13 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 > * [Turtlebot3 Manual](http://emanual.robotis.com/docs/en/platform/turtlebot3/pc_setup/#pc-setup)
 
 ---
+
+### Linux(Ubuntu)
+
+* [ethernet setting](Ubuntu_ethernet_setting)
+
+---
+
+### Others
+
+* [markdown 문법](Others_markdown)
