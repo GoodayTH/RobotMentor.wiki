@@ -62,6 +62,7 @@
 #### ROS 2.0
 
 * [ROS 2.0 Install](ROS2_Install)
+* [Run Demo](ROS2_Demo)
 
 #### URDF - 로봇모델 제작하기
 
