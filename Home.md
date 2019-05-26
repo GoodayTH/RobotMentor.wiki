@@ -8,15 +8,15 @@
 
 ### 목차
 
-* [C++](#C++)
-* [ROS](#ROS(Robot_Operation_System))
-* [Linux(Ubuntu)](#Linux(Ubuntu))
+* [C++](#Cpp)
+* [ROS(Robot Operating System)](#ROS)
+* [Linux(Ubuntu)](#Linux_Ubuntu)
 * [Git](#Git)
 * [Others](#Others)
 
 ---
 
-### C++
+### Cpp
 
 > C++의 심화된 내용인데 같이 정리해 보았습니다. (초보자에게는 맞지 않을 수 있습니다~)
 
@@ -46,7 +46,7 @@
 
 ---
 
-### ROS(Robot_Operation_System)
+### ROS
 
 #### 개발환경 구성
 
@@ -158,7 +158,7 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 
 ---
 
-### Linux(Ubuntu)
+### Linux_Ubuntu
 
 * [ethernet setting](Ubuntu_ethernet_setting)
 
