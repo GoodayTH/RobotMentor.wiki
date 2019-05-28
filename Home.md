@@ -87,6 +87,7 @@
     * rviz debugging
 
 * [ROS 2 + STM32](ROS2_STM32) <- 작성 중
+    * [STM32 CubeMX Build](STM32_CubeMX)
 
 #### URDF - 로봇모델 제작하기
 
