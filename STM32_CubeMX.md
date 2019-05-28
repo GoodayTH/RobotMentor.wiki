@@ -46,47 +46,48 @@
 
 #### Blinking LED Test
 
-* STM32CubeProgrammer 실행
-* 오른쪽 위의 ST-LINK 설정 후 Connect
+> 1. STM32CubeProgrammer 실행
+> 2. 오른쪽 위의 ST-LINK 설정 후 Connect
 
 ![이미지](STM32_CubeMX_Image_01.png)
 
-* Log의 Serial number를 복사한다. (나중에 쓸 예정)
+> 3. Log의 Serial number를 복사한다. (나중에 쓸 예정)
 
 ![이미지](STM32_CubeMX_Image_02.png)
 
-* TrueSTUDIO 실행 -> 작업공간 선택
-* 파일 -> Import Project from File Systems or Archive 선택
-* Directory.. -> Usr\STM32Cube\Repository\STM32Cube_FW_F4_V1.19.0\Projects\STM32F429ZI-Nucleo\Exmaples ...
-* 원하는 Example선택 (여기서는 GPIO_IOToggle)
+> 4. TrueSTUDIO 실행 -> 작업공간 선택<br>
+> 5. 파일 -> Import Project from File Systems or Archive 선택<br>
+> 6. Directory.. -> Usr\STM32Cube\Repository\STM32Cube_FW_F4_V1.19.0\Projects\STM32F429ZI-Nucleo\Exmaples ...<br>
+> 7. 원하는 Example선택 (여기서는 GPIO_IOToggle)<br>
 
 ![이미지](STM32_CubeMX_Image_03.png)
 
 ![이미지](STM32_CubeMX_Image_04.png)
 
-* 마지막의 폴더만 import해야한다.
+> 마지막의 폴더만 import해야한다.
 
 ![이미지](STM32_CubeMX_Image_05.png)
 
-* Import된 모습
+> Import된 모습
 
 ![이미지](STM32_CubeMX_Image_06.png)
 
 ![이미지](STM32_CubeMX_Image_07.png)
 
-* 빌드 전 세팅
+> 빌드 전 세팅
 
-* 디버그를 해본다.
+> 디버그를 해본다.
 
 ![이미지](STM32_CubeMX_Image_08.png)
 
-* 디버그 모드로 정상동작
+> 디버그 모드로 정상동작
 
 ![이미지](STM32_CubeMX_Image_09.png)
 
-* 위 버튼으로 실행해본다.
+> 위 버튼으로 실행해본다.
 
 ---
 
 ### Linux
 
+> ROS2.0과 사용하기 위해서 Linux 빌드가 중요!
