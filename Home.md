@@ -86,8 +86,11 @@
     * command line debugging
     * rviz debugging
 
-* [ROS 2 + STM32](ROS2_STM32) <- 작성 중
+#### STM32 chip
+
+* [ROS 2 + STM32](ROS2_STM32) : ROS2.0에서 '16년 이후 commit 없음... 지원을 안하는 듯...
     * [STM32 CubeMX Build](STM32_CubeMX)
+    * [STM32 Tutorial 01 : ]()
 
 #### URDF - 로봇모델 제작하기
 

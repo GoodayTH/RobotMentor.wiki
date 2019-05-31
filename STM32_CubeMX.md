@@ -90,4 +90,9 @@
 
 ### Linux
 
-> ROS2.0과 사용하기 위해서 Linux 빌드가 중요!
+* [Wiki page](https://github.com/ros2/freertps/wiki)
+* [Github page](https://github.com/ros2/freertps)
+
+> 190531 : 리눅스 환경에서 제대로 지원을 하지 않는 듯... 일단 STM32_CubeProgrammer부터 설치가 안되고 FreeRTPS가 make되지 않음...
+>
+> 포기하고 STM32와는 Ethernet통신만 만들어보자..
