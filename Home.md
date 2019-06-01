@@ -160,6 +160,8 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 > 기본적으로 참조한 사이트는 아래와 같습니다.<br>
 > * [Turtlebot3 Manual](http://emanual.robotis.com/docs/en/platform/turtlebot3/pc_setup/#pc-setup)
 
+* [rosserial](TB3_rosserial) : udev 편집
+
 ---
 
 ### Linux_Ubuntu
