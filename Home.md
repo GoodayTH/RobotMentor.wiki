@@ -167,6 +167,7 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 ### Linux_Ubuntu
 
 * [ethernet setting](Ubuntu_ethernet_setting)
+* [make file](Ubuntu_make_file)
 
 ---
 
