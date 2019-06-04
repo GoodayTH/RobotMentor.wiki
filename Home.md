@@ -183,3 +183,4 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 
 * [markdown 문법](Others_markdown)
 * [Ubuntu Screen Recoder](https://pinkwink.kr/913) : simplescreenrecorder 사용법 정리
+* [라우팅 테이블 추가](Others_routing_table)
