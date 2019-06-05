@@ -184,7 +184,8 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 * [라우팅 테이블 추가](Others_routing_table)
 * [ARP 란?](Others_ARP) : ip, mac 바인딩
 * [DHCP 란?](Others_DHCP) : 자동 ip할당
-* [NAT 란?](Network_NAT)
+* [NAT 란?](Network_NAT) : ip주소 변환기
+* [router의 ospf란?](Network_OSPF) : 라우팅 프로토콜 중 하나!
 
 ---
 
