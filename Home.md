@@ -179,8 +179,16 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 
 ---
 
+### Network
+
+* [라우팅 테이블 추가](Others_routing_table)
+* [ARP 란?](Others_ARP) : ip, mac 바인딩
+* [DHCP 란?](Others_DHCP) : 자동 ip할당
+* [NAT 란?](Network_NAT)
+
+---
+
 ### Others
 
 * [markdown 문법](Others_markdown)
 * [Ubuntu Screen Recoder](https://pinkwink.kr/913) : simplescreenrecorder 사용법 정리
-* [라우팅 테이블 추가](Others_routing_table)

@@ -14,6 +14,18 @@ netstat -r
 
 ![이미지](Others_routing_table_image_01.png)
 
+---
+
+### 이 방법이 가장 좋음
+
+```
+route add -net <ip> netmask <mask> gw <gateway> dev <interface>
+```
+
+> <ip>주소로 가는 통신은 해당 gateway, interface를 통해서 통신해라는 뜻.
+
+---
+
 > 111.111.222.222주소를 111.111.111.1로 통신하고 싶다면?
 
 ```
