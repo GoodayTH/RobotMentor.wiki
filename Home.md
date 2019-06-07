@@ -97,7 +97,8 @@
 * [STM32 Tutorial 02 : CubeMX 설치](STM32_Tutorial_02) : CubeMX 설치 및 HAL 설명
 * [STM32 Tutorial 03 : GPIO LED 출력](STM32_Tutorial_03) : HAL_GPIO_WritePin, HAL_GPIO_ReadPin
 * [STM32 Tutorial 04 : UART 통신](STM32_Tutorial_04) : HAL_UART_Transmit, HAL_UART_Receive
-* [STM32 Tutorial 05 : UART printf](STM32_Tutorial_05) : 
+* [STM32 Tutorial 05 : UART printf](STM32_Tutorial_05) : printf로 UART출력하기
+* [STM32 Tutorial 06 : UART를 수신시 인터럽트로 콜백하기](STM32_Tutorial_06)
 
 > TrueStudio 단축키 정리
 > * F3 - 정의로 이동
