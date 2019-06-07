@@ -99,6 +99,8 @@
 * [STM32 Tutorial 04 : UART 통신](STM32_Tutorial_04) : HAL_UART_Transmit, HAL_UART_Receive
 * [STM32 Tutorial 05 : UART printf](STM32_Tutorial_05) : printf로 UART출력하기
 * [STM32 Tutorial 06 : UART를 수신시 인터럽트로 콜백하기](STM32_Tutorial_06)
+* [STM32 Tutorial 07 : Text LCD 제어](STM32_Tutorial_07) : 미정리
+* [STM32 Tutorial 08 : Timer](STM32_Tutorial_08) : Timer 설명 및 구현 방법 정리
 
 > TrueStudio 단축키 정리
 > * F3 - 정의로 이동

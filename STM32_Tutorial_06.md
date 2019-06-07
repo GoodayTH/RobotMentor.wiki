@@ -77,3 +77,20 @@ while(1)
     // ...
 }
 ```
+
+---
+
+### UART를 받을시 배열로 받고 싶다면??
+
+```c
+uint8_t rx2_data[10];
+
+void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
+{
+    if(huart->Instance == USART2)
+    {
+        HAL_UART_Receive_IT(&huart2, &rx2_data, 10);
+        // UART2에 rx2_data에 1바이트 읽어라
+    }
+}
+```
