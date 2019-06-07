@@ -92,11 +92,12 @@
 
 > ROS2 + STM32는 발전이 없기에 정리를 하지 않는다...
 
-    * [STM32 CubeMX Build](STM32_CubeMX)
-    * [STM32 Tutorial 01 : TrueSTUDIO 설치](STM32_Tutorial_01) : TrueSTUDIO 설치 및 사용보드 설명
-    * [STM32 Tutorial 02 : CubeMX 설치](STM32_Tutorial_02) : CubeMX 설치 및 HAL 설명
-    * [STM32 Tutorial 03 : GPIO LED 출력](STM32_Tutorial_03) : HAL_GPIO_WritePin, HAL_GPIO_ReadPin
-    * [STM32 Tutorial 04 : UART 통신](STM32_Tutorial_04) : HAL_UART_Transmit, HAL_UART_Receive
+* [STM32 CubeMX Build](STM32_CubeMX)
+* [STM32 Tutorial 01 : TrueSTUDIO 설치](STM32_Tutorial_01) : TrueSTUDIO 설치 및 사용보드 설명
+* [STM32 Tutorial 02 : CubeMX 설치](STM32_Tutorial_02) : CubeMX 설치 및 HAL 설명
+* [STM32 Tutorial 03 : GPIO LED 출력](STM32_Tutorial_03) : HAL_GPIO_WritePin, HAL_GPIO_ReadPin
+* [STM32 Tutorial 04 : UART 통신](STM32_Tutorial_04) : HAL_UART_Transmit, HAL_UART_Receive
+* [STM32 Tutorial 05 : UART printf](STM32_Tutorial_05) : 
 
 > TrueStudio 단축키 정리
 > * F3 - 정의로 이동
