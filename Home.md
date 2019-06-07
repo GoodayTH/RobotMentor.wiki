@@ -95,7 +95,14 @@
     * [STM32 CubeMX Build](STM32_CubeMX)
     * [STM32 Tutorial 01 : TrueSTUDIO 설치](STM32_Tutorial_01) : TrueSTUDIO 설치 및 사용보드 설명
     * [STM32 Tutorial 02 : CubeMX 설치](STM32_Tutorial_02) : CubeMX 설치 및 HAL 설명
-    * [STM32 Tutorial 03 : GPIO LED 출력](STM32_Tutorial_03) : HAL_GPIO_WritePin, HAL_GPIO_ReadPin, Ctrl+Space bar, F3
+    * [STM32 Tutorial 03 : GPIO LED 출력](STM32_Tutorial_03) : HAL_GPIO_WritePin, HAL_GPIO_ReadPin
+    * [STM32 Tutorial 04 : UART 통신](STM32_Tutorial_04) : HAL_UART_Transmit, HAL_UART_Receive
+
+> TrueStudio 단축키 정리
+> * F3 - 정의로 이동
+> * F11 - 디버깅
+> * Ctrl+Space - 자동완성
+> * 그 이외 단축키 확인 - Ctrl+Shif+L
 
 #### URDF - 로봇모델 제작하기
 
