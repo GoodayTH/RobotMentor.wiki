@@ -101,6 +101,8 @@
 * [STM32 Tutorial 06 : UART를 수신시 인터럽트로 콜백하기](STM32_Tutorial_06)
 * [STM32 Tutorial 07 : Text LCD 제어](STM32_Tutorial_07) : 미정리
 * [STM32 Tutorial 08 : Timer](STM32_Tutorial_08) : Timer 설명 및 구현 방법 정리
+* [STM32 Tutorial 09 : 외부 인터럽트 처리](STM32_Tutorial_09)
+* [STM32 Tutorial 10 :](STM32_Tutorial_10)
 
 > TrueStudio 단축키 정리
 > * F3 - 정의로 이동
