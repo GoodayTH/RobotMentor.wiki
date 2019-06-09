@@ -52,8 +52,27 @@
 
 ---
 
-### 
+### 코드생성
 
+> CubeMX 실행
+
+![이미지](STM32_Tutorial_17_Image_07.png)
+
+> CAN활성화
+
+![이미지](STM32_Tutorial_17_Image_08.png)
+
+![이미지](STM32_Tutorial_17_Image_09.png)
+
+> Configuration 세팅
+
+---
+
+### 코드분석
+
+```c
+
+```
 
 
 
