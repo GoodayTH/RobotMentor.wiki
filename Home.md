@@ -212,6 +212,8 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 * [DHCP 란?](Others_DHCP) : 자동 ip할당
 * [NAT 란?](Network_NAT) : ip주소 변환기
 * [router의 ospf란?](Network_OSPF) : 라우팅 프로토콜 중 하나!
+* [VLAN tagged untagged](Network_VLAN) : 다른 라우터 사이의 VLAN
+* [RIP 란?](https://bignet.tistory.com/29) : Routing Information Protocol - 주기적(30s)으로 라우팅정보를 송신해준다.
 
 ---
 
