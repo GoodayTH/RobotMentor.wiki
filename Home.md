@@ -192,8 +192,10 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 
 ### Linux_Ubuntu
 
+* [리눅스 실행 시 bash 읽는 순서](Ubuntu_bash_read)
 * [ethernet setting](Ubuntu_ethernet_setting)
 * [make file](Ubuntu_make_file)
+* [which, whereis, locate 비교](Ubuntu_which_whereis_locate)
 
 ---
 
