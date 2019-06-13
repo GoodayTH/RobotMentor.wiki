@@ -16,6 +16,12 @@
 
 ---
 
+### 꿀 Tips~~
+
+* [text파일비교 프로그램](Tips_text_Compare)
+
+---
+
 ### Cpp
 
 > C++의 심화된 내용인데 같이 정리해 보았습니다. (초보자에게는 맞지 않을 수 있습니다~)
@@ -192,6 +198,7 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 
 ### Linux_Ubuntu
 
+* [-bash: ./test.sh: /bin/bash^M 에러 해결](Ubuntu_bash^M)
 * [리눅스 실행 시 bash 읽는 순서](Ubuntu_bash_read)
 * [ethernet setting](Ubuntu_ethernet_setting)
 * [make file](Ubuntu_make_file)
