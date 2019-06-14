@@ -1,8 +1,6 @@
 ### RobotMentor Wiki Home
 
 > 안녕하세요? 로봇을 학습하시는 분들에게 큰 도움이 되길바랍니다. 
->
-> 현재 작성중인 페이지는 OpenManipulator에 대한 소스코드를 작성중입니다.
 
 ---
 
@@ -203,6 +201,7 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 * [ethernet setting](Ubuntu_ethernet_setting)
 * [make file](Ubuntu_make_file)
 * [which, whereis, locate 비교](Ubuntu_which_whereis_locate)
+* [Qt : cannot connect to x server](Ubuntu_connect_to_x_server)
 
 ---
 
