@@ -202,6 +202,9 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 * [make file](Ubuntu_make_file)
 * [which, whereis, locate 비교](Ubuntu_which_whereis_locate)
 * [Qt : cannot connect to x server](Ubuntu_connect_to_x_server)
+* [Xming](Ubuntu_Xming) : PuttY GUI 출력
+* [nc](Ubuntu_nc) : netcat명령 TCP, UDP 포트 메시지 확인
+* [VNC](Ubuntu_VNC) : 우분투판 원격접속
 
 ---
 
