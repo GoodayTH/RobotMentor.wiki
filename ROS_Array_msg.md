@@ -1,3 +1,6 @@
+* [참고사이트](https://answers.ros.org/question/60614/how-to-publish-a-vector-of-unknown-length-of-structs-in-ros/)
+
+---
 
 ```
 // ros 배열처리
@@ -40,8 +43,15 @@ void subCB(const my_pkg::imgDataArray::ConstPtr& msg)
 }
 ```
 
----
+> 마치 vector처럼 사용하면 됨.
 
-### 참고사이트
+```cpp
+for(std::vector<my_pkg::imgDataArray>::iterator it = msg.images.begin(); it != msg.images.end(); ++it)
+{
+    // 삭제
+    msg.images.erase(it);
 
-* [참고사이트](https://answers.ros.org/question/60614/how-to-publish-a-vector-of-unknown-length-of-structs-in-ros/)
+    // 멤버접근
+    it->upperLeft;
+}
+```
