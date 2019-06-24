@@ -2,6 +2,12 @@
 
 > 안녕하세요? 로봇을 학습하시는 분들에게 큰 도움이 되길바랍니다. 
 
+To do
+
+* Turtlebot3 Code 분석
+* VS2017 + ROS Debugging
+* C++ 정리
+
 ---
 
 ### 목차
@@ -196,6 +202,7 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 
 ### Linux_Ubuntu
 
+* [Visual Studio 2017 + Linux Debug](Ubuntu_Debug)
 * [-bash: ./test.sh: /bin/bash^M 에러 해결](Ubuntu_bash^M)
 * [리눅스 실행 시 bash 읽는 순서](Ubuntu_bash_read)
 * [ethernet setting](Ubuntu_ethernet_setting)
