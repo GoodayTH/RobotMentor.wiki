@@ -4,12 +4,14 @@ ROS Linux 백그라운드에서 돌리기
 ```s
 $ sudo gedit /etc/rc.local
 # 아래를 넣자
-$ us usvcon -s /bin/bash -c "source /opt/ros/indigo/setup.sh; source /home/user/catkin_ws/devel/setup.sh; rosluanch <Package> <launchfile>.launch"
+$ su <user> -s /bin/bash -c "source /opt/ros/indigo/setup.sh; source /home/<user>/catkin_ws/devel/setup.sh; rosluanch <Package> <launchfile>.launch"
 ```
 
 > 단, GUI가 있는 Qt plugin로 생성된 노드의 경우 위와 같은 방법으로 실행이 되지않는다.<br>
 >
 > 아래의 두 가지 과정이 필요!
+
+> (추가:190624) 위와 같이 해도 안되는 경우가 발생... 아마 service로 만들어서 발행해야할 듯.
 
 1. 코드수정
 
@@ -47,9 +49,76 @@ Name[ko]=new
 Name=new
 Comment[ko]=test
 Comment=test
+X-GNOME-Autostart-Delay=60
 ```
 
 * `PATH=/home/usvcon/catkin_ws/devel/lib/turtlebot3_bringup/` 추가 하면 끝
 
-> * [*.desktop관련 참고사이트](https://techlog.gurucat.net/318)
+### 딜레이를 넣고 싶다면?
 
+```
+X-GNOME-Autostart-Delay=60
+```
+
+---
+
+> * [*.desktop관련 참고사이트](https://techlog.gurucat.net/318)
+> * [*.desktop에 delay 넣기](https://askubuntu.com/questions/28685/how-can-i-delay-a-specific-program-on-startup)
+
+---
+
+### service를 만들어서 백그라운드에서 돌리기
+
+* [참고사이트](https://risc.readthedocs.io/2-auto-service-start-afer-boot.html)
+
+```s
+$ mkdir ~/scripts
+$ cd ~/scripts
+$ gedit startup_launch.sh
+```
+
+> startup_launch.sh 내부
+
+```
+#!/bin/bash
+source /opt/ros/kinetic/setup.bash
+source /home/<user>/catkin_ws/devel/setup.bash
+roslaunch <pkg> <file>.launch
+```
+
+```s
+$ sudo chmod 777 startup_launch.sh
+$ cd /lib/systemd/system
+$ sudo gedit <pkg>.service
+```
+
+```
+[Unit]
+Description=<pkg>
+
+[Service]
+Type=forking
+ExecStart=/home/<user>/scripts/startup_launch.sh
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+
+> 시험해보기
+
+```s
+$ sudo systemctl daemon-reload
+```
+
+> 시작 시 자동동작
+
+```s
+$ sudo systemctl enable <pkg>.service
+```
+
+> diable
+
+```s
+$ sudo systemctl disable <pkg>.service
+```
