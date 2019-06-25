@@ -198,6 +198,9 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 
 * [rosserial](TB3_rosserial) : udev 편집
 
+* turtlebot 실행 : [turtlebot3_robot.launch](turtlebot3_robot.launch.md)
+* RemotePC 실행 : [turtlebot3_remote.launch](turtlebot3_remote.launch.md)
+
 ---
 
 ### Linux_Ubuntu
