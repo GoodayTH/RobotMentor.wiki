@@ -198,6 +198,15 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 
 * [rosserial](TB3_rosserial) : udev 편집
 
+```s
+# Remote PC 에서 사용
+$ roscore
+$ ssh -p <port> <user>@<ip> # Turtlebot3로 접속
+TB3$ roslaunch turtlebot3_bringup turtlebot3_robot.launch
+$ export TURTLEBOT3_MODEL=burger
+$ roslaunch turtlebot3_bringup turtlebot3_remote.launch
+```
+
 * turtlebot 실행 : [turtlebot3_robot.launch](turtlebot3_robot.launch.md)
 * RemotePC 실행 : [turtlebot3_remote.launch](turtlebot3_remote.launch.md) - 파라미터선언
 
