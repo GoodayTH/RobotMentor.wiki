@@ -196,6 +196,8 @@ $ roslaunch open_manipulator_controller open_manipulator_controller.launch use_m
 > 기본적으로 참조한 사이트는 아래와 같습니다.<br>
 > * [Turtlebot3 Manual](http://emanual.robotis.com/docs/en/platform/turtlebot3/pc_setup/#pc-setup)
 
+> [OpenCR HW](http://emanual.robotis.com/docs/en/parts/controller/opencr10/)
+
 * [rosserial](TB3_rosserial) : udev 편집
 
 ```s
@@ -214,6 +216,8 @@ $ roslaunch turtlebot3_bringup turtlebot3_remote.launch
 > 아두이노 Pub Data : sensor_state, firmware_version, imu, cmd_vel_rc100, odom, joint_states, battery_state, magnetic_field
 >
 > 아두이노 Sub Data : cmd_vel, sound, motor_power, reset
+
+> * [OpenCR 내부 라이브러리 소스코드](https://github.com/ROBOTIS-GIT/OpenCR/tree/master/arduino/opencr_arduino/opencr/libraries/turtlebot3)
 
 * [아두이노 IDE OpenCR 업로드](TB3_Arduino)
 * [OpenCR rosserial TEST](TB3_OpenCR_rosserial_TEST)
