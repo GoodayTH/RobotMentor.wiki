@@ -226,6 +226,21 @@ $ roslaunch turtlebot3_bringup turtlebot3_remote.launch
 rosrun rviz rviz -d `rospack find turtlebot3_description`/rviz/model.rviz
 ```
 
+#### SLAM Node 실행
+
+* [참고사이트](http://emanual.robotis.com/docs/en/platform/turtlebot3/slam/#run-slam-nodes)
+
+```s
+# Remote PC 에서 사용
+$ roscore
+$ ssh -p <port> <user>@<ip> # Turtlebot3로 접속
+TB3$ roslaunch turtlebot3_bringup turtlebot3_robot.launch
+$ export TURTLEBOT3_MODEL=burger
+$ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
+```
+
+* [turtlebot3_slam 분석](turtlebot3_slam)
+
 ---
 
 ### Linux_Ubuntu
