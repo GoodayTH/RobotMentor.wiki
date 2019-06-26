@@ -216,6 +216,7 @@ $ roslaunch turtlebot3_bringup turtlebot3_remote.launch
 > 아두이노 Sub Data : cmd_vel, sound, motor_power, reset
 
 * [아두이노 IDE OpenCR 업로드](TB3_Arduino)
+* [OpenCR rosserial TEST](TB3_OpenCR_rosserial_TEST)
 
 ---
 

@@ -20,5 +20,3 @@ https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_relea
 툴 -> 보드 -> OpenCR 보드
 
 파일 -> 예제 -> 원하는 예제 선택
-
-> ROS를 해보고 싶다면 ROS -> a_LED 선택
