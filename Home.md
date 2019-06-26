@@ -220,6 +220,12 @@ $ roslaunch turtlebot3_bringup turtlebot3_remote.launch
 * [OpenCR에서는 어떤 데이터를 뿌리나?](TB3_OpenCR_Pub_Sub)
 * [OpenCR TF에 관하여](TB3_OpenCR_TF)
 
+> 이제 Rviz를 실행해보자.
+
+```s
+rosrun rviz rviz -d `rospack find turtlebot3_description`/rviz/model.rviz
+```
+
 ---
 
 ### Linux_Ubuntu
