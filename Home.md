@@ -208,7 +208,7 @@ $ roslaunch turtlebot3_bringup turtlebot3_remote.launch
 ```
 
 * turtlebot 실행 : [turtlebot3_robot.launch](turtlebot3_robot.launch.md)
-* RemotePC 실행 : [turtlebot3_remote.launch](turtlebot3_remote.launch.md) - 파라미터선언
+* RemotePC 실행 : [turtlebot3_remote.launch](turtlebot3_remote.launch.md) - 로봇모델 파라미터선언
 
 > * [OpenCR 아두이노 코드](TB3_OpenCR)
 > 아두이노 Pub Data : sensor_state, firmware_version, imu, cmd_vel_rc100, odom, joint_states, battery_state, magnetic_field
