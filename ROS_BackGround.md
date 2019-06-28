@@ -72,6 +72,10 @@ X-GNOME-Autostart-Delay=60
 * [참고사이트](https://risc.readthedocs.io/2-auto-service-start-afer-boot.html)
 
 ```s
+$ sudo apt-get install systemd
+```
+
+```s
 $ mkdir ~/scripts
 $ cd ~/scripts
 $ gedit startup_launch.sh
