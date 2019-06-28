@@ -253,6 +253,7 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 
 ### Linux_Ubuntu
 
+* [/var/lib/dpkg/lock 잠금 파일을 얻을 수 없습니다. Error](Ubuntu_unlock_dpkg)
 * [Visual Studio 2017 + Linux Debug](Ubuntu_Debug)
 * [-bash: ./test.sh: /bin/bash^M 에러 해결](Ubuntu_bash^M)
 * [리눅스 실행 시 bash 읽는 순서](Ubuntu_bash_read)
