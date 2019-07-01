@@ -164,6 +164,7 @@ To do
 > * [OpenManipulator 강의자료](https://drive.google.com/file/d/11MsmcZfBykXBoVt58sDPitEDGK_D4Md8/view)
 
 * [PC 셋업 및 소스코드 클론](ROS_OP_PC_Set)
+* [OpenManipulator Source 분석](OP_Code)
 
 > 실행은 아래 명령어를 통해서 실행할 수 있다.
 
