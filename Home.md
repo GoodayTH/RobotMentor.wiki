@@ -2,12 +2,6 @@
 
 > 안녕하세요? 로봇을 학습하시는 분들에게 큰 도움이 되길바랍니다. 
 
-To do
-
-* Turtlebot3 Code 분석
-* VS2017 + ROS Debugging
-* C++ 정리
-
 ---
 
 ### 목차
@@ -16,6 +10,7 @@ To do
 * [ROS(Robot Operating System)](#ROS)
 * [Linux(Ubuntu)](#Linux_Ubuntu)
 * [Git](#Git)
+* [책 정리](#Book)
 * [Others](#Others)
 
 ---
@@ -288,6 +283,12 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 * [VLAN tagged untagged](Network_VLAN) : 다른 라우터 사이의 VLAN
 * [RIP 란?](https://bignet.tistory.com/29) : Routing Information Protocol - 주기적(30s)으로 라우팅정보를 송신해준다.
 * [중요! VLAN에 관해서](Network_VLAN_Advanced) : 각 포트의 PVID 설정, VLAN의 각 포트 설정 이론
+
+---
+
+### Book
+
+* [Optimized C++](Book_Optimized_C)
 
 ---
 
