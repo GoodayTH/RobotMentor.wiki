@@ -282,7 +282,7 @@ public:
 > `sendJointActuatorValue`만 알면 끝
 
 ```c
-// robotis_manipulator_manager.h
+// dynamixel.h
 class JointDynamixel : public robotis_manipulator::JointActuator
 {
 ```

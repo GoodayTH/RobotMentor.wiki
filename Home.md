@@ -165,6 +165,7 @@ To do
 
 * [PC 셋업 및 소스코드 클론](ROS_OP_PC_Set)
 * [OpenManipulator Source 분석](OP_Code)
+* [OpenManipulator source code구성을 이렇게 한 이유?](OP_Code_Explain)
 
 > 실행은 아래 명령어를 통해서 실행할 수 있다.
 
