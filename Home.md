@@ -25,30 +25,52 @@
 
 > C++의 심화된 내용인데 같이 정리해 보았습니다. (초보자에게는 맞지 않을 수 있습니다~)
 
-#### 이건중요해!
+#### Code Example
+
+#### C
+
+* [cout](cpp_cout)
+
+#### E
+
+* [exception](cpp_exception) : C++에서 적절한 예외처리 하는법
+
+#### F
+
+* [friend](cpp_friend) : 외부에서 private접근 가능
+
+#### L
+
+* [list](cpp_list) : vector와 유사(=그냥 vector쓰자)
+
+#### I
+
+* [inline function](cpp_inline) : 빌드과정에서 코드를 복/붙!
+
+#### Q
+
+* [queue](cpp_queue) : FIFO 구조의 컨테이너
+
+#### S
 
 * [struct](cpp_struct) : 구조체는 이렇게 쓰자
-* [inline function](cpp_inline) : 빌드과정에서 코드를 복/붙!
 * [static](cpp_static) : 범위의 제한을 받는 전역변수
-* [vector](cpp_vector) : 
-    * 장 - 원소임의접근 가능, 마지막 요소 삽입삭제빠름
-    * 단 - 중간요소 삽입 삭제 느림, 재할당 속도 느림
+* [STL Algorithm](cpp_STL_algorithm) : sort, find ...
+* [STL 컨테이너 문제점](cpp_STL) : 그냥 Array를 쓰는것이 좋을때도 있다...
+* [stack](cpp_stack) : LIFO 구조의 컨테이너
+* [set](cpp_set) : Key만 있는 Map
+
+#### M
+
 * [Map](cpp_map)
     * 장 - list, vector보다 탐색 속도 빠름
     * 단 - 자동정렬, 검색속도 O(1)
-* [STL Algorithm](cpp_STL_algorithm) : sort, find ...
-* [STL 컨테이너 문제점](cpp_STL) : 그냥 Array를 쓰는것이 좋을때도 있다...
 
-#### 중요도 낮음
+#### V
 
-* [cout](cpp_cout)
-* [exception](cpp_exception) : C++에서 적절한 예외처리 하는법
-* [set](cpp_set) : Key만 있는 Map
-* [queue](cpp_queue) : FIFO 구조의 컨테이너
-* [stack](cpp_stack) : LIFO 구조의 컨테이너
-* [list](cpp_list) : vector와 유사(=그냥 vector쓰자)
-* [friend](cpp_friend) : 외부에서 private접근 가능
-
+* [vector](cpp_vector) : 
+    * 장 - 원소임의접근 가능, 마지막 요소 삽입삭제빠름
+    * 단 - 중간요소 삽입 삭제 느림, 재할당 속도 느림
 ---
 
 ### ROS
