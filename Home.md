@@ -34,6 +34,7 @@
 #### A
 
 * [(C++11) auto](cpp_auto)
+* [(C++11) array](cpp_array)
 
 #### C
 
@@ -47,12 +48,14 @@
 #### E
 
 * [exception](cpp_exception) : C++에서 적절한 예외처리 하는법
+* [(C++11) enum class](cpp_enum_class) : enum을 좀 더 명확하게 써보자.
 
 #### F
 
 * [friend](cpp_friend) : 외부에서 private접근 가능
 * [파일 입출력 fstream](cpp_fstream) : fstream, istream, ostream 사용법
 * [(C++11) Final](cpp_final)
+* [(C++11) foreach](cpp_foreach)
 
 #### I
 
@@ -62,15 +65,16 @@
 
 * [list](cpp_list) : vector와 유사(=그냥 vector쓰자)
 
-#### N
-
-* [(C++11) Nullptr](cpp_nullptr)
-
 #### M
 
 * [Map](cpp_map)
     * 장 - list, vector보다 탐색 속도 빠름
     * 단 - 자동정렬, 검색속도 O(1)
+* [(C++11) unordered_map](cpp_unordered_map)
+
+#### N
+
+* [(C++11) Nullptr](cpp_nullptr)
 
 #### O
 
@@ -84,6 +88,7 @@
 #### R
 
 * [RAII](cpp_RAII) : 메모리 누수를 방지하기 위해서 메모리 할당을 한 곳에서 해지까지 모두하자
+* [(C++11) R-value](cpp_r_value)
 
 #### S
 
@@ -95,6 +100,7 @@
 * [stack](cpp_stack) : LIFO 구조의 컨테이너
 * [set](cpp_set) : Key만 있는 Map
 * [(C++11) static_assert](cpp_static_assert) : 컴파일 시에 에러확인
+* [(C++11) shared_ptr](cpp_shared_ptr)
 
 #### T
 
@@ -102,11 +108,19 @@
 * [클래스 템플릿](cpp_class_template)
 * [템플릿 특수화](cpp_specialization)
 
+#### U
+
+* [(C++11) unique_pointer](cpp_unique_pointer)
+
 #### V
 
 * [vector](cpp_vector) : 
     * 장 - 원소임의접근 가능, 마지막 요소 삽입삭제빠름
     * 단 - 중간요소 삽입 삭제 느림, 재할당 속도 느림
+
+#### W
+
+* [(C++11) weak_ptr](cpp_week_ptr)
 
 #### ㄱ
 
