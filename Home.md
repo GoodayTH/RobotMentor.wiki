@@ -24,8 +24,6 @@
 
 ### Cpp
 
-> C++의 심화된 내용인데 같이 정리해 보았습니다. (초보자에게는 맞지 않을 수 있습니다~)
-
 #### Code Example
 
 * C/Cpp 함수사용법
@@ -36,20 +34,29 @@
     * [함수의 입출력 코딩표준](cpp_in_out_fn)
     * [클래스 생성자 예시](cpp_class_fn)
     * 배열 메모리 소멸시 주의 사항 : `delete[] Array;`
-* [TCP Send/Receive 설명 및 코드 예시](TCPSendRecv)
+    * [상속의 clone 함수 예시](cpp_clone)
+    * [Virtual Destructor](cpp_VD)
+    * [Interface](cpp_Interface) : 선언과 구현을 분리해보자
+* 통신
+    * [TCP Send/Receive 설명 및 코드 예시](TCPSendRecv)
+    * [UART 코드 예시](cpp_uart)
 * [CSV 파일 생성](cpp_make_csv)
-* [UART 코드 예시](cpp_uart)
-* [상속의 clone 함수 예시](cpp_clone)
+* [delegate](cpp_delegate) : 왜쓰는진 잘;;;
+* [현재시간받기](cpp_recvtime)
+* [진수변환 : 10 to 2](cpp_10_2)
+* [진수변환 : 2 to 10](cpp_2_10)
 
 * [알아두면 좋은 것...](cpp_readable)
 
 #### A
 
+* [복사대입연산자(AssignmentOperator)](cpp_AssignmentO)
 * [(C++11) auto](cpp_auto)
 * [(C++11) array](cpp_array)
 
 #### C
 
+* [C++에서 제공하는 생성자 4개(Constructor)](cpp_Constructor) : Copy, Copy Assignment, Desturctor, Default constructor
 * [cout](cpp_cout)
 * [const](cpp_const)
 * [extern "C"](cpp_externC) : C에서 C++함수 호출
@@ -142,6 +149,7 @@
 
 #### U
 
+* [Up/Down Casting](cpp_up_down_C)
 * [(C++11) unique_pointer](cpp_unique_pointer)
 
 #### V
