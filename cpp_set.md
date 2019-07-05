@@ -22,3 +22,26 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+### Set의 리턴은 bool이다.
+
+```c
+#include <set>
+using namespace std;
+
+int main() {
+    set<string> s1;
+    string ss1 = "test";
+
+    if(s1.insert(ss1).second)
+    {
+        // 삽입 O
+    }
+    else
+    {
+        // 삽입 X
+    }
+}
+```

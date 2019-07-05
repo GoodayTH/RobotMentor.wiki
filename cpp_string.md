@@ -151,3 +151,131 @@ if (firstName1 > firstName2)
 
 ---
 
+
+#### 사용하기
+
+```c
+// include header
+#include <string>
+```
+
+#### 생성자
+```c
+// 생성자 1
+string myString = "abcd";
+
+// 생성자 2
+string mySTring;
+mySTring = "abcd";
+```
+
+#### 확장, 문자열 추가
+
+```c
+// 확장, 문자열 추가1
+string base = "hello world!";
+base += "x";
+
+// 확장, 문자열 추가2
+string base = "hellow world!";
+base.append("appended!");
+```
+
+#### 문자열 복사
+
+```c
+string src = "I am source :";
+string dst;
+
+dst = src;
+```
+
+#### 길이 확인
+
+```c
+string base = "hello world!";
+base.length();      // 13
+base.size();        // 13
+```
+
+> length와 size는 같은 기능을 한다.
+
+#### capacity()
+
+```c
+string base = "hello world!";
+base.capacity();            // 해당 string에 할당된 메모리를 출력, 만약 문자열이 늘어날 경우 해당 capacity보다 클 경우 메모리를 재 할당하게 된다.
+```
+
+#### max_size()
+
+```c
+string base = "hello world!";
+base.max_size();            // 최대 할당가능한 메모리 사이즈 리턴
+```
+
+#### 특정위치의 문자 받기(charAt)
+
+```c
+string base = "hello world!";
+base.at(0);         // h
+base.at(1);         // e
+```
+
+#### 특정 문자 검색
+
+```c
+string base = "hello world!";
+base.find("world!");
+
+if(base.find("world!)!=string::npos) {
+    // world!라는 문자열을 찾았을 경우
+}
+```
+
+> 추가) 문자열이 완전히 동일하지 않아도 검색이 가능함.
+> ```c
+> string base = "hello world!";
+> 
+> if(base.find("world!")!=string::npos) {
+>     printf("find world!\n");
+> }
+> 
+> if(base.find("wor")!=string::npos) {
+>     printf("find wor\n");
+> }
+> return 0;
+> ```
+
+#### string 간의 문자열 비교
+
+```c
+string a = "I am string one!");
+string b = "string"
+
+if(a.compare(b)==0) {
+    // 두 문자열이 같음
+}
+else if(a.compare(b)<0) {
+    // a가 b보다 사전순으로 앞일 때
+}
+else if(a.compare(b)>0) {
+    // a가 b보다 사전순으로 뒤일 때
+}
+```
+
+`추가적인 사항은 참고사이트를 확인하자`
+
+* [참고사이트](https://makerj.tistory.com/127)
+* [참고사이트(CppReference)](http://www.cplusplus.com/reference/string/string/?kw=string)
+
+---
+
+### const char* to string
+
+```c
+char *cStr = "C++";
+std::string Str = std::string(cStr);
+```
+
+* [참고사이트](http://www.cplusplus.com/forum/general/41912/)
