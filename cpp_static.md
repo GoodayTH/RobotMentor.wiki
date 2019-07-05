@@ -178,3 +178,41 @@ class Math {
     static int Round(float value);
 }
 ```
+
+---
+
+## static 사용
+
+> ### static 변수:<br>
+> * **같은 클래스 형으로 선언된 여러 객체들이 동일한 하나의 자료를 공유하게 해준다.**
+> * 사용은 클래스 정의 시 멤버를 static이란 키워드로 정의한다.
+> * 클래스 내에 선언된 정정멤버는 **정적멤버가 선언된 클래스로 사용 영역이 제한된 전역변수라 생각하자.**
+> * 클래스 내에서 정적멤버를 선언할 때 정적 멤버 자체가 정의되는 것은 아니기 때문에 클래스 밖에서 정적 멤버를 정의하는 선은은 필요하다.
+> * 모든 정적멤버 변수는 특별히 초기값을 명시하지 않는 한 0으로 초기화 된다.
+
+```c
+class Person {
+  char name[20];
+  int age;
+  int count; // Person 객체가 몇개가 생성되는지 count하고 싶음
+
+  Person() {
+    count++;  // 목적은 요것.
+```
+
+해결방법은...
+
+```c
+class Person {
+  char name[20];
+  int age;
+  static int count; // Person 객체가 몇개가 생성되는지 count하고 싶음
+
+  Person() {
+    count++;  // 목적은 요것.
+```
+
+static 함수:<br>
+
+[참고사이트](http://wgkang80.tistory.com/105)<br>
+[참고사이트](http://www.parkjonghyuk.net/lecture/program2/chap06.pdf)

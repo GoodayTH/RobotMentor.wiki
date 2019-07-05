@@ -45,6 +45,7 @@
 
 * [cout](cpp_cout)
 * [const](cpp_const)
+* [extern "C"](cpp_externC) : C에서 C++함수 호출
 * [(C++11) constexpr](cpp_constexpr) : 컴파일시에 const를 결정하고 싶다
 
 #### D
@@ -53,6 +54,7 @@
 
 #### E
 
+* [explicit](cpp_explicit)
 * [exception](cpp_exception) : C++에서 적절한 예외처리 하는법
 * [(C++11) enum class](cpp_enum_class) : enum을 좀 더 명확하게 써보자.
 
@@ -63,6 +65,10 @@
 * [(C++11) Final](cpp_final)
 * [(C++11) foreach](cpp_foreach)
 * [(C++17) filesystem](cpp_filesystem)
+
+#### G
+
+* [getopt](cpp_getopt)
 
 #### I
 
@@ -107,6 +113,7 @@
     * [string - 문자열 검색](cpp_string_find) : `string.find("~") != string::npos;`
 * [struct](cpp_struct) : 구조체는 이렇게 쓰자
 * [static](cpp_static) : 범위의 제한을 받는 전역변수
+    * [static global 차이점](cpp_static_global)
 * [STL Algorithm](cpp_STL_algorithm) : sort, find ...
 * [STL 컨테이너 문제점](cpp_STL) : 그냥 Array를 쓰는것이 좋을때도 있다...
 * [stack](cpp_stack) : LIFO 구조의 컨테이너
@@ -121,6 +128,7 @@
 * [템플릿 특수화](cpp_specialization)
 * [(C++11) Thread and Mutex](cpp_Thread_Mutex)
 * [(C++11) Thread and 조건변수(Conditional Variables)](cpp_Thread_CV)
+* [pthread](cpp_pthread)
 
 #### U
 
@@ -145,6 +153,10 @@
 
 * [시스템 별 데이터 바이트 수](cpp_data_byte)
 
+#### ㅁ
+
+* [명시적 형 변환(Explicit casting)](cpp_Explicit_Casting)
+
 #### ㅂ
 
 * [복사생성자](cpp_복사생성자)
@@ -154,6 +166,10 @@
 * [숫자표현법](cpp_num)
 * [상속](cpp_상속)
 * [삼항연산자(ternary condition)](cpp_ternary)
+
+#### ㅈ
+
+* [접근제어자(Access Modifier)](cpp_AM)
 
 ---
 
