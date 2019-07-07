@@ -252,14 +252,81 @@
 
 ### MFC
 
+#### A
+
 * [argv, argc 처리](mfc_argv_argc)
+
+#### B
+
+* [Button 색상 변경](mfc_button_color)
+
+#### C
+
+* [CString Fn 정리](mfc_CString)
+* [Client Rect의 정의](mfc_Client_Rect)
+* [ComboBox 입력 막기](mfc_ComboBox)
+
+#### D
+
+* [Dlg 받기](mfc_dlg) : `CWnd *pWnd = pDlg->GetDltItem(YOUR_CONTORL_ID);`
+* [Dlg 이동막기](mfc_dlg_stop)
+* [Double Buffer](mfc_DB)
+* [Dlg 숨기기](mfc_hide_dlg)
+
+#### G
+
+##### GDI
+
+    * [Rotation](mfc_GDI_Rotation)
+
+#### N
+
+* [NTP Client](mfc_NTP_Client) : 될 수 있으면 NTPClient 외부 프로그램을 사용하는 것을 추천.. 이걸로 직접 사용해보지는 않음.
+
+#### S
+
+* [SubClassing](mfc_SubC)
+
+#### T
+
+* [Thread and Mutex](mfc_ThreadMutex)
+
+#### ㅁ
+
+##### 멀티바이트, 유니코드에 관해서
+
+* [멀티바이트, 유니코드 차이점](mfc_mul_uni)
+* [_T("") and L"" 차이점](mfc_data_TL) : L"" : 유니코드 / "" : 멀티바이트 / _T("") 짬뽕
+* [유니코드 to 멀티바이트](mfc_unitomul)
+
+#### ㅇ
+
+* [이미지 로드](mfc_image_load)
+
+#### ㅈ
+
+##### 자료형
+
+* [자료형정리](mfc_datatype)
+
 
 ---
 
 ### Qt
 
+#### T
+
 * [Thread, Mutex](Qt_Thread_Mutex)
+
+#### S
+
 * [SIGNAL and SLOT](Qt_Signal_Slot)
+
+#### ㅈ
+
+* 자료형 변환
+    * [QString to const char](Qt_Qstringtochar) : `str1.toStdString().c_str();`
+    * [int to QString](Qt_inttoQstring) : `QString s = QString::number(i);`
 
 ---
 
