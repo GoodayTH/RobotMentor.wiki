@@ -7,7 +7,7 @@ Cpp_makecsv
 #include <iostream>
 #include <fstream>
 
-int main()
+void makecsv() 
 {
     std::ofstream myfile;
     myfile.open("test.csv");
@@ -16,6 +16,12 @@ int main()
     myfile << "1, 2, 3, \n";
 
     myfile.close();
+}
+
+int main()
+{
+    makecsv();
+
     return 0;
 }
 ```
@@ -27,16 +33,21 @@ int main()
 ```c
 #include <stdio.h>
 
-int main()
+void makecsv()
 {
-    std::cout << "Hello World!\n"; 
-
-	FILE* fp = fopen("test.csv", "w+");
+    FILE* fp = fopen("test.csv", "w+");
 
 	fprintf(fp, "테스트, 데이터, 인풋, \n");
 	fprintf(fp, "1, 2, 3.0, \n");
 
 	fclose(fp);
+}
+
+int main()
+{
+    std::cout << "Hello World!\n"; 
+
+    makecsv();
 }
 ```
 
