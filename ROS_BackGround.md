@@ -16,6 +16,8 @@ $ gedit *.desktop
 
 > 경로(PATH) 넣기
 
+* .desktop에 'Terminal=true' 넣기
+
 * 딜레이 넣기 (2가지 방법이 존재)
 
 > 1. `X-GNOME-Autostart-Delay=10`
