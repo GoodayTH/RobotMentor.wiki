@@ -17,6 +17,14 @@
 
 ---
 
+### To do list
+
+* [CStrin format 사용법](https://j07051.tistory.com/108)
+* [Unicode CString to WCHAR](https://koronaii.tistory.com/26)
+* [위/경도 -> 거리 좌표 뽑기](https://shaeod.tistory.com/190)
+
+---
+
 ### 꿀 Tips~~
 
 * [text파일비교 프로그램](Tips_text_Compare)
