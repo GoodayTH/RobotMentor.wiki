@@ -19,10 +19,6 @@
 
 ### To do list
 
-* [CStrin format 사용법](https://j07051.tistory.com/108)
-* [Unicode CString to WCHAR](https://koronaii.tistory.com/26)
-* [위/경도 -> 거리 좌표 뽑기](https://shaeod.tistory.com/190)
-
 ---
 
 ### 꿀 Tips~~
@@ -55,6 +51,7 @@
     * [진수변환 : 2 to 10](cpp_2_10)
     * [현재시간받기](cpp_recvtime)
     * [Linux shell ctrl+c 막기](cpp_ctrl_c)
+    * [위/경도 거리 구하기](cpp_lat_lon_distance)
 * [delegate](cpp_delegate) : 왜쓰는진 잘;;;
 
 * [알아두면 좋은 것...](cpp_readable)
@@ -286,6 +283,7 @@
 ##### GDI
 
     * [Rotation](mfc_GDI_Rotation)
+    * [글자출력](mfc_GDI_text)
 
 #### N
 
@@ -316,6 +314,7 @@
 ##### 자료형
 
 * [자료형정리](mfc_datatype)
+* [CString to WCHAR (UniCode)](mfc_CStringtoWCHAR)
 
 
 ---

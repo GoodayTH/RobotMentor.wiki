@@ -10,6 +10,12 @@
 ### F
 
 * Format - 문자열을 포멧함
+
+```c
+CString str;
+str.Format(_T("float : %.2f\n"), 123.123);
+```
+
 * Find - 문자열 내에서 문자 또는 부분문자열을 찾음
 * FindOneOf - 일치하는 첫번째 문자를 찾음
 
@@ -84,6 +90,7 @@ str+="de"  //이 시점에서 문자열은 "abcde"
 
 ---
 
-### 사이트
+### 참고사이트
 
 * [참고사이트](https://blog.naver.com/shshrka001/20131539052)
+* [참고사이트2](https://j07051.tistory.com/108)
