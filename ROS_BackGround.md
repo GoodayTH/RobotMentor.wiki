@@ -1,6 +1,40 @@
 ROS Linux 백그라운드에서 돌리기
 ===
 
+### 가장 좋은 방법 -> .desktop파일 수정
+
+2. 시작 프로그램 -> *.desktop파일 생성
+
+```s
+$ cd ~/.config/autostart
+$ gedit *.desktop
+```
+
+#### 잊지 말 것
+
+* PATH=/home/user/...
+
+> 경로(PATH) 넣기
+
+* 딜레이 넣기 (2가지 방법이 존재)
+
+> 1. `X-GNOME-Autostart-Delay=10`
+> 2. .sh를 수정 -> `sleep=10`
+
+* ROS_MASTER_IP export시키기 (.sh를 쓴다면)
+
+> ```
+> #!/bin/bash
+> sleep 10
+> source /opt/ros/indigo/setup.bash
+> source /home/hanwha/catkin_ws/devel/setup.bash
+> export ROS_MASTER_URI=http://192.168.10.100:11311
+> export ROS_HOSTNAME=192.168.10.100
+> roslaunch USVCORE USVCORE.launch
+> ```
+
+---
+
 ```s
 $ sudo gedit /etc/rc.local
 # 아래를 넣자
