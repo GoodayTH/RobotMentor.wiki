@@ -285,13 +285,18 @@
     * [Rotation](mfc_GDI_Rotation)
     * [글자출력](mfc_GDI_text)
 
+#### L
+
+* [ListBox + 예제 코드](mfc_ListBox)
+
 #### N
 
 * [NTP Client](mfc_NTP_Client) : 될 수 있으면 NTPClient 외부 프로그램을 사용하는 것을 추천.. 이걸로 직접 사용해보지는 않음.
 
 #### S
 
-* [SubClassing](mfc_SubC)
+* [SubClassing + 예제 코드](mfc_SubC)
+* [Static Text Tips](mfc_Static_Text)
 
 #### T
 
