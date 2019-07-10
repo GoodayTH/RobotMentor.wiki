@@ -242,3 +242,44 @@ HBRUSH CMFCApplication2Dlg::OnCtlColor(CDC* pDC, CWnd* pWnd, UINT nCtlColor)
 > 코드설명
 >
 > `if(pWnd != NULL && pWnd->m_hWnd == m_data_list.m_hWnd)` : 넘어온 핸들이 리스크 박스의 핸들과 일치하는지 확인
+
+---
+
+### 마지막 팁 : 리스트 박스 안전하게 쓰기
+
+```c
+void CMFCApplication2Dlg::OnDrawItem(int nIDCtl, LPDRAWITEMSTRUCT lpDrawItemStruct)
+{
+	// TODO: 여기에 메시지 처리기 코드를 추가 및/또는 기본값을 호출합니다.
+
+	if (nIDCtl == IDC_DATA_LIST) {
+        if(lpDrawItemStruct->itemID != 0xFFFFFFF && lpDrawItemStruct->itemID < m_data_list.GetCount()) {
+            if ((lpDrawItemStruct->itemAction & ODA_DRAWENTIRE) || (lpDrawItemStruct->itemAction & ODA_FOCUS) ODA_SELECT(lpDrawItemStruct->itemAction & ODA_SELECT))
+            {
+                CDC * p_dc = CDC::FromHandle(lpDrawItemStruct->hDC);
+                
+                if (lpDrawItemStruct->itemState & ODS_SELECTED) {
+                    if (lpDrawItemStruct->itemState & ODS_FOCUS) {
+                        p_dc->FillSolidRect(&lpDrawItemStruct->rcItem, RGB(0, 200, 255));
+                    }
+                    else {
+                        p_dc->FillSolidRect(&lpDrawItemStruct->rcItem, RGB(0, 100, 255));
+                    }
+                }
+                else p_dc->FillSolidRect(&lpDrawItemStruct->rcItem, RGB(0, 0, 128));
+
+                CString str;
+                m_data_list.GetText(lpDrawItemStruct->itemID, str);
+                p_dc->SetTextColor(RGB(255, 255, 255));
+                p_dc->TextOut(lpDrawItemStruct->rcItem.left + 5, lpDrawItemStruct->rcItem.top + 3, str);
+            }
+        }
+	} else CDialogEx::OnDrawItem(nIDCtl, lpDrawItemStruct);
+}
+```
+
+> 코드설명
+>
+> `if(lpDrawItemStruct->itemID != 0xFFFFFFF && lpDrawItemStruct->itemID < m_data_list.GetCount()) {` : item이 정확히 들어왔는지까지 확인하는 센스!
+>
+> 데이터를 삭제, 삽입을 많이 할 경우 -1이 들어가는 부분이 발생하기도 한다.
