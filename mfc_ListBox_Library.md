@@ -279,6 +279,17 @@ void TH_ListBox::DrawItem(LPDRAWITEMSTRUCT lpds)
 			DrawListItem(p_dc, &lpds->rcItem, lpds->itemID, (void*)lpds->itemData, lpds->itemState & ODS_SELECTED, lpds->itemState & ODS_FOCUS);
 ```
 
+> 상속받아서 오버라이딩해보자.
+
+```c
+// Dlg.h
+class MyListBox : public TH_ListBox
+{
+public:
+    virtual void DrawListItem(CDC *ap_dc, RECT *ap_rect, int a_index, void *ap_data, unsigned char a_select_flag, unsigned char a_focus_flag);
+}
+```
+
 ---
 
 ### 꿀 팁~
