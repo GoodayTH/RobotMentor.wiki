@@ -267,7 +267,7 @@
 
 #### C
 
-* [사용자 임의로 Color 변경가능하게 만들기](mfc_custom_color)
+* [(중요) 사용자 임의로 Color 변경가능하게 만들기](mfc_custom_color)
 * [CString Fn 정리](mfc_CString)
 * [Client Rect의 정의](mfc_Client_Rect)
 * [ComboBox 입력 막기](mfc_ComboBox)
@@ -290,9 +290,9 @@
 
 ##### ListBox
 
-    * [ListBox + 예제 코드](mfc_ListBox)
-    * [ListBox 색상변경(OwnerDraw)](mfc_ListBox_Color)
-    * [ListBox OnwerDraw 라이브러리 만들기](mfc_ListBox_Library)
+    * [(중요) ListBox + 예제 코드](mfc_ListBox)
+    * [(중요) ListBox 색상변경(OwnerDraw)](mfc_ListBox_Color)
+    * [(중요) ListBox OnwerDraw 라이브러리 만들기](mfc_ListBox_Library)
 
 #### N
 
