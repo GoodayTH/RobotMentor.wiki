@@ -267,6 +267,7 @@
 
 #### C
 
+* [사용자 임의로 Color 변경가능하게 만들기](mfc_custom_color)
 * [CString Fn 정리](mfc_CString)
 * [Client Rect의 정의](mfc_Client_Rect)
 * [ComboBox 입력 막기](mfc_ComboBox)
