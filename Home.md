@@ -309,6 +309,7 @@
 * [Thread and Mutex](mfc_ThreadMutex)
 * [(중요) Thread 정리1](mfc_Thread) : Single Thread 생성
 * [(중요) Thread 정리2](mfc_Thread_2) : Multi Thread 생성
+* [(중요) Thread 정리3](mfc_Thread_3) : Multi Thread 공통 데이터 관리
 
 #### ㅁ
 
