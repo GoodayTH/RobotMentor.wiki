@@ -316,6 +316,10 @@
 * [_T("") and L"" 차이점](mfc_data_TL) : L"" : 유니코드 / "" : 멀티바이트 / _T("") 짬뽕
 * [유니코드 to 멀티바이트](mfc_unitomul)
 
+#### ㅅ
+
+* [(중요) 사용자 정의 윈도우 생성](mfc_custom_window)
+
 #### ㅇ
 
 * [이미지 로드](mfc_image_load)
