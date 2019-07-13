@@ -236,3 +236,15 @@ if(m_thread_data.h_thread != NULL)
 ```
 
 > 메시지를 처리하는 구문을 넣어준다.
+
+---
+
+> 하지만 이번 예제의 치명적 문제점이 있음.
+>
+> Thread에서 `p_data->p_list_box->InsertString(-1, str);` 메인 Thread의 동작을 요구하게 되는데,
+>
+> 이렇게 동작할 경우 Thread가 몇개 안되면 정상적으로 동작하나
+>
+> Thread의 개수가 많아 질수록 Main Thread의 부하가 커지게 된다.
+>
+> 다음강좌에서 해결방법을 모색해본다.
