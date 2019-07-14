@@ -302,6 +302,8 @@
 #### N
 
 * [NTP Client](mfc_NTP_Client) : 될 수 있으면 NTPClient 외부 프로그램을 사용하는 것을 추천.. 이걸로 직접 사용해보지는 않음.
+* [(중요) NetWork Programming - 1](mfc_NetWork_1) : int 송/수신 구현
+* [(중요) NetWork Programming - 2](mfc_NetWork_2)
 
 #### S
 
