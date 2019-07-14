@@ -286,6 +286,10 @@
     * [Rotation](mfc_GDI_Rotation)
     * [글자출력](mfc_GDI_text)
 
+#### H
+
+* [(중요) KeyBoard Hooking](mfc_Key_Hook)
+
 #### L
 
 ##### ListBox
@@ -301,7 +305,7 @@
 
 #### S
 
-* [(중요) SetPixel](mfc_SetPixel)
+* [(중요) SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
 * [SubClassing + 예제 코드](mfc_SubC)
 * [Static Text Tips](mfc_Static_Text)
 
