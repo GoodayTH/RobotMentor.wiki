@@ -301,12 +301,14 @@
 
 #### S
 
+* [(중요) SetPixel](mfc_SetPixel)
 * [SubClassing + 예제 코드](mfc_SubC)
 * [Static Text Tips](mfc_Static_Text)
 
 #### T
 
-* [Thread and Mutex](mfc_ThreadMutex)
+> * [Thread and Mutex](mfc_ThreadMutex) : 아래 설명 따라가는게 더 좋음
+##### CreateThread
 * [(중요) Thread 정리1](mfc_Thread) : Single Thread 생성
 * [(중요) Thread 정리2](mfc_Thread_2) : Multi Thread 생성
 * [(중요) Thread 정리3](mfc_Thread_3) : Multi Thread 공통 데이터 관리
