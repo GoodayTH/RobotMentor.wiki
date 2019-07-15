@@ -281,6 +281,8 @@
 
 #### G
 
+* [그래프 그리기](mfc_graph)
+
 ##### GDI
 
     * [Rotation](mfc_GDI_Rotation)
