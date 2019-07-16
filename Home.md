@@ -281,7 +281,8 @@
 
 #### G
 
-* [그래프 그리기](mfc_graph)
+* [그래프 그리기](mfc_graph) : sine
+* [그래프 그리기2](mfc_graph_2) : sine + cos + circle
 
 ##### GDI
 
