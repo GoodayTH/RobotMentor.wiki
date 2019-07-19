@@ -102,3 +102,71 @@ if(m_is_clicked) {
 ```
 
 ![이미지](mfc_Paint_Image_02.png)
+
+---
+
+> 선과 네모를 그릴때 깜빡임을 제거하고 싶다면??
+
+```c
+private:
+    CImage m_image, m_temp_image;
+```
+
+> m_temp_image를 추가
+
+```c
+// OnCreate
+CRect r;
+GetClientRect(r);
+
+m_image.Create(r.Width(), r.Height(), 32);
+m_temp_image.Create(r.Width(), r.Height(), 32);
+
+CDC * p_image_dc = CDC::FromHandle(m_image.GetDC());
+p_image_dc->Rectangle(r);
+m_image.ReleaseDC();
+```
+
+```c
+// DrawWnd::MOUSE_MOVE
+if(m_is_clicked == 1) {
+    CClientDC dc(this);
+
+    if(m_draw_type == PEN_MODE) {
+        HDC h_image_dc = m_image.GetDC();
+        CDC * p_image_dc = CDC::FromHandle(h_image_dc);
+        p_image_dc.MoveTo(m_prev_point);        // 시작 점
+        p_image_dc.LineTo(point);               // 끝 점
+        m_prev_point = point;
+        m_image.ReleaseDC();
+        m_image.Draw(dc, 0, 0);
+    } else if(m_draw_type == LINE_MODE) {
+        CDC * p_temp_dc = CDC::FromHandle(m_temp_image.GetDC());
+
+        m_image.Draw(*p_temp_dc, 0, 0);
+
+        p_temp_dc->MoveTo(m_prev_point);        // 시작 점
+        p_temp_dc->LineTo(point);               // 끝 점
+        m_temp_image.ReleaseDC();
+        m_temp_image.Draw(dc, 0, 0);
+    } else if(m_draw_type == RECT_MODE) {
+        CDC * p_temp_dc = CDC::FromHandle(m_temp_image.GetDC());
+
+        m_image.Draw(*p_temp_dc, 0, 0);
+
+        CGdiObject *p_old_brush = p_temp_dc->SelectStockObject(NULL_BRUSH);
+        p_temp_dc->Rectangle(m_prev_point.x, m_prev_point.y, point.x, point.y);
+        p_temp_dc->SelectObject(p_old_brush);
+
+        m_temp_image.ReleaseDC();
+        m_temp_image.Draw(dc, 0, 0);
+    } else {
+
+    }
+
+
+}
+else {
+
+}
+```
