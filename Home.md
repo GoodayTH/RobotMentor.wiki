@@ -603,6 +603,8 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 ### YOLO
 
 * [Visual Studio + Yolo v3](YOLO_Install)
+* [Pre-trained model 자료](YOLO_Pre_trained_model)
+* [YOLO v3 demo rtsp 적용하기](YOLO_demo_RTSP)
 
 ---
 

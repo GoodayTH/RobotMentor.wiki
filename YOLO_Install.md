@@ -138,3 +138,10 @@
 
 > test.mp4파일을 넣은 후 `darknet_yolo_v3_video.cmd`를 실행해본다.
 
+---
+
+### CMake로 프로젝트 빌드하기
+
+> CMake GUI 실행 -> Configure -> Optional platform for generator(Set : x64) -> Finish -> Generate -> Open Project -> Build!
+
+![이미지](YOLO_Install_Image_13.png)
