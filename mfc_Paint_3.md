@@ -203,35 +203,38 @@ m_my_pen.DeleteObject();
 ```
 
 ```c
+// SetPenStyle
+m_my_pen.DeleteObject();
+m_my_pen.CreatePen(PS_SOLID, 1, a_color);
+
+m_image_dc.SelectObject(&m_my_pen);
+m_temp_dc.SelectObject(&m_my_pen);
+```
+
+```c
 // DrawWnd::MOUSE_MOVE
 if(m_is_clicked == 1) {
     CClientDC dc(this);
 
     if(m_draw_type == PEN_MODE) {
-        CPen * p_old_pen = m_image_dc.SelectObject(&m_my_pen);
         m_image_dc.MoveTo(m_prev_point);
         m_image_dc.LineTo(point);
-        m_image_dc.SelectObject(p_old_pen);
 
         m_prev_point = point;
         m_image.Draw(dc, 0, 0);
     } else if(m_draw_type == LINE_MODE) {
         m_image.Draw(m_temp_dc, 0, 0);
 
-        CPen * p_old_pen = m_temp_dc.SelectObject(&m_my_pen);
         m_temp_dc.MoveTo(m_prev_point);
         m_temp_dc.LineTo(point);
-        m_temp_dc.SelectObject(p_old_pen);
 
         m_temp_image.Draw(dc, 0, 0);
     } else if(m_draw_type == RECT_MODE) {
         m_image.Draw(m_temp_dc, 0, 0);
 
-        CPen * p_old_pen = m_temp_dc.SelectObject(&m_my_pen);
         CGdiObject * p_old_brush = m_temp_dc.SelectStockObject(NULL_BRUSH);
         m_temp_dc.Rectangle(m_prev_point.x, m_prev_point.y, point.x, point.y);
         m_temp_dc.SelectObject(p_old_brush);
-        m_temp_dc.SelectObject(p_old_pen);
 
         m_temp_image.Draw(dc, 0, 0);
     } else {
@@ -248,15 +251,11 @@ else {
 if(m_is_clicked) {
     CDC * p_image_dc = CDC::FromHandle(m_image.GetDC());
     if(m_draw_type == LINE_MODE) {
-        CPen * p_old_pen = m_image_dc.SelectObject(&m_my_pen);
         m_image_dc.MoveTo(m_prev_point);
         m_image_dc.LineTo(point);
-        m_mage_dc.SelectObject(p_old_pen);
     } else if (m_draw_type == RECT_MODE) {
-        CPen * p_old_pen = m_image_dc.SelectStockObject(NULL_BRUSH);
         m_image_dc.Rectangle(m_prev_point.x, m_prev_point.y, point.x, point.y);
         m_image_dc.SelectObject(p_old_brush);
-        m_image_dc.SelectObject(p_old_pen);
     }
     m_is_clicked = 0;
     ReleaseCapture();
