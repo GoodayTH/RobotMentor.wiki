@@ -69,6 +69,8 @@
 
 > 다운로드 완료 후 압축을 해제하고 내부의 파일을 `C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v#.#`에 붙여넣기 한다.
 
+> 환경변수의 cudnn을 `C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v#.#`로 지정한다.
+
 ---
 
 ### OpenCV 다운로드/설치
