@@ -191,3 +191,7 @@ CPaintDC dc(this);
 dc.BitBlt(0, 0, m_image.GetWidth(), m_image.GetHeight(), &m_image_dc, 0, 0, SCROCOPY);
 // m_image.Draw(dc, 0, 0);
 ```
+
+> 모든 m_image.Draw를 변경해야함.
+
+![이미지](mfc_Paint_5_Image_02.png)
