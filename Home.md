@@ -610,6 +610,8 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 * [Pre-trained model 자료](YOLO_Pre_trained_model)
 * [YOLO v3 demo rtsp 적용하기](YOLO_demo_RTSP)
 
+* [YOLO v3 + MFC Custom Project 생성하기](YOLO_V3_MFC_CUSTOM)
+
 ---
 
 ### Network
