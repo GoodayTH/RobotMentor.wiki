@@ -315,6 +315,10 @@
 * [(중요) NetWork Programming - 1](mfc_NetWork_1) : int 송/수신 구현
 * [(중요) NetWork Programming - 2](mfc_NetWork_2) : 임의의 문자 송/수신 구현
 
+#### M
+
+* [(중요) Message 처리](mfc_Message)
+
 #### S
 
 * [(중요) SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
