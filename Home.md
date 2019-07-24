@@ -322,6 +322,7 @@
 #### M
 
 * [(중요) Message 처리](mfc_Message)
+* [(중요) 모든 Edit Ctrl Message 처리해보기](mfc_Edit_Message)
 
 #### S
 
