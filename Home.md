@@ -281,6 +281,10 @@
 * [Double Buffer](mfc_DB)
 * [Dlg 숨기기](mfc_hide_dlg)
 
+#### E
+
+* [(중요) Edit Control 읽기 쓰기](mfc_EditCtrl)
+
 #### G
 
 * [그래프 그리기](mfc_graph) : sine
