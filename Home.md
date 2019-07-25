@@ -625,6 +625,8 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 * [YOLO v3 + MFC Custom Project 생성하기](YOLO_V3_MFC_CUSTOM)
 * [YOLO v3 학습 시키기(with VS2017)](YOLO_V3_Training)
 
+* [YOLO v3 Border Line 제거](YOLO_V3_Del_BorderLine)
+
 ---
 
 ### Network
