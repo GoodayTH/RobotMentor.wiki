@@ -145,6 +145,15 @@ classes=3
 
 > 나머지는 위와 동일
 
+#### *.cfg 파라미터에 대한 설명
+
+* [참고사이트](https://juni-94.tistory.com/10)
+* [참고사이트2](https://eungbean.github.io/2018/11/07/yolo-for-realtime-food-recognition/)
+
+* batch : 한 번에 몇 장을 처리할 지 지정
+* subdivisions : batch를 이 값만큼 나누어 처리 (GPU 메모리 부하를 줄이겠다.)
+* height, width : 입력되는 이미지의 크기
+
 ---
 
 ### convolutional layer 다운로드
