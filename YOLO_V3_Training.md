@@ -59,6 +59,8 @@ pause
 #### data/train.txt 
 
 > 학습할 이미지의 경로 지정
+>
+> yolo_mark에서 오브젝트를 지정하면 자동으로 등록이 된다.
 
 ---
 
@@ -86,7 +88,7 @@ backup = backup/
 
 ---
 
-### yolo-obj.cfg
+### yolo-obj.cfg(이 방법을 추천하지 않는다. 학습이 잘 안되는 현상이 발생)
 
 > 컨벌루션의 세팅 등 어떻게 학십을 진행할지에 대한 설정
 >
@@ -119,10 +121,38 @@ rescore=1
 
 ---
 
+### darknet에 있는 yolov3.cfg를 사용하는 것을 추천
+
+* [참고사이트](https://github.com/AlexeyAB/darknet/#how-to-train-to-detect-your-custom-objects)에서 How to train(to detect your custom objects)를 참조하자.
+
+1. `yolo-obj.cfg`라는 파일을 생성 후 내부의 내용은 darknet/Release/x64내부의 `yolov3.cfg`와 동일하게 구성한다.
+2. `yolo-obj.cfg` 내부의 수정은 아래와 같이 한다.
+```s
+[net]
+# ...
+batch=64
+subdivisions=8 # 메모리 부족현상이 나타난다면 16, 32, 64 로 키운다.
+max_batches=6000 # classes*2000
+steps=4800,5400 # max_batches의 80% 90% 를 넣는다. 이상한 수 넣으면 학습 안됨!
+# ...
+# [yolo] 라는 인덱스 위/아래의 classes, filter를 자신에 맞게 수정한다.
+filters=24  # filters=(classes+5)*3
+#...
+[yolo]      # 총 세 개의 [yolo]가 있음 꼭 3개 모두 수정할 것!!
+# ...
+classes=3
+```
+
+> 나머지는 위와 동일
+
+---
+
 ### convolutional layer 다운로드
 
 * [다운로드 사이트](https://pjreddie.com/media/files/darknet53.conv.74)
 
+> darknet53.conv.74라는 convolutional layer를 다운로드 후
+>
 > 학습을 위해서 darknet 실행파일 내에 넣어둔다.
 
 ---
