@@ -327,6 +327,7 @@
 #### S
 
 * [(중요) SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
+* [(중요) Slider Ctrl](mfc_Slider_ctrl)
 * [SubClassing + 예제 코드](mfc_SubC)
 * [Static Text Tips](mfc_Static_Text)
 
@@ -366,7 +367,7 @@
 
 * [(중요) 계산기 만들기](mfc_calculator) : 메시지 한 번에 처리하기
 * [(중요) 사각형 마우스 클릭해서 이동](mfc_mouse_click) : 클릭 후 이동하는 법
-* [(중요) 도형 마우스 클릭 후 이동](mfc_mouse_click_2) : 클릭 후 이동하는 법2
+* [(중요) 도형 마우스 클릭 후 이동](mfc_mouse_click_2) : 다각형 도형 리즌으로 잡은 후 클릭, 이동하는 법2
 
 ##### 그림판 그려보기
 
