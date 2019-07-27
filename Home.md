@@ -276,6 +276,7 @@
 
 #### D
 
+* [(중요) 데이터 관리 클래스](mfc_Data_Manage) : CPtrArray, CPtrList 사용법
 * [Dlg 받기](mfc_dlg) : `CWnd *pWnd = pDlg->GetDltItem(YOUR_CONTORL_ID);`
 * [Dlg 이동막기](mfc_dlg_stop)
 * [Double Buffer](mfc_DB)
