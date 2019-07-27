@@ -333,23 +333,11 @@
 #### T
 
 > * [Thread and Mutex](mfc_ThreadMutex) : 아래 설명 따라가는게 더 좋음
+
 ##### CreateThread
 * [(중요) Thread 정리1](mfc_Thread) : Single Thread 생성
 * [(중요) Thread 정리2](mfc_Thread_2) : Multi Thread 생성
 * [(중요) Thread 정리3](mfc_Thread_3) : Multi Thread 공통 데이터 관리
-
-#### ㄱ
-
-* [(중요) 계산기 만들기](mfc_calculator)
-
-##### 그림판 그려보기
-
-* [(중요) 그림판_1](mfc_Paint_1)
-* [(중요) 그림판_2](mfc_Paint_2)
-* [(중요) 그림판_3](mfc_Paint_3)
-* [(중요) 그림판_4](mfc_Paint_4)
-* [(중요) 그림판_5](mfc_Paint_5)
-* [(중요) 그림판_6](mfc_Paint_6)
 
 #### ㅁ
 
@@ -374,6 +362,20 @@
 * [자료형정리](mfc_datatype)
 * [CString to WCHAR (UniCode)](mfc_CStringtoWCHAR)
 
+#### Example Code
+
+* [(중요) 계산기 만들기](mfc_calculator)
+
+##### 그림판 그려보기
+
+* [(중요) 그림판_1](mfc_Paint_1)
+* [(중요) 그림판_2](mfc_Paint_2)
+* [(중요) 그림판_3](mfc_Paint_3)
+* [(중요) 그림판_4](mfc_Paint_4)
+* [(중요) 그림판_5](mfc_Paint_5)
+* [(중요) 그림판_6](mfc_Paint_6)
+
+* [(중요) 사각형 마우스 클릭해서 이동](mfc_mouse_click)
 
 ---
 
