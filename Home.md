@@ -276,6 +276,7 @@
 
 #### D
 
+* [(중요) 대화상자 추가하기(정형)](mfc_Dlg_add) : Modal Dlg 생성 후 데이터 주고 받기
 * [(중요) 데이터 관리 클래스](mfc_Data_Manage) : CPtrArray, CPtrList 사용법
 * [Dlg 받기](mfc_dlg) : `CWnd *pWnd = pDlg->GetDltItem(YOUR_CONTORL_ID);`
 * [Dlg 이동막기](mfc_dlg_stop)
