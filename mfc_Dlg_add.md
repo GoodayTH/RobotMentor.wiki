@@ -2,6 +2,8 @@
 
 ---
 
+> 새로운 대화상자를 추가할 때 Visible 속성은 항상 True로 변경!
+
 ### Modal Dlg 생성
 
 ![이미지](mfc_Dlg_add_Image_01.png)
