@@ -270,6 +270,7 @@
 
 * [(중요) MFC 기본 클래스 정리](MFC_Class)
 * [(중요) 사용자 임의로 Color 변경가능하게 만들기](mfc_custom_color)
+* [(중요) ComboBox 여러개 처리하기](mfc_ComboBox_multi) : 여러 콤보박스 동시에 처리
 * [CString Fn 정리](mfc_CString)
 * [Client Rect의 정의](mfc_Client_Rect)
 * [ComboBox 입력 막기](mfc_ComboBox)
