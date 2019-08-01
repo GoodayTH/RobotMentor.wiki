@@ -7,9 +7,7 @@
 ### To do
 
 1. Linux dd(Data Duplicator) 테스트하기
-2. Linux tcpdump 정리
-3. Tracert 정리
-4. Network 정리 및 icmp 정리
+2. Network 정리 및 icmp 정리
 
 ---
 
@@ -626,6 +624,7 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 * [nc](Ubuntu_nc) : netcat명령 TCP, UDP 포트 메시지 확인
 * [VNC](Ubuntu_VNC) : 우분투판 원격접속
 * [Ubuntu Mate SSH 설정](https://yeopbox.com/%EC%9A%B0%EB%B6%84%ED%88%AC-%EB%A9%94%EC%9D%B4%ED%8A%B8-16-04-lts-ssh-%EC%9B%90%EA%B2%A9-%EC%A0%9C%EC%96%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0/)
+* [Ubuntu Screen Recoder](https://pinkwink.kr/913) : simplescreenrecorder 사용법 정리
 
 ---
 
@@ -652,13 +651,35 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 
 ### Network
 
-* [라우팅 테이블 추가](Others_routing_table)
+#### A
+
 * [ARP 란?](Others_ARP) : ip, mac 바인딩
+
+#### D
+
 * [DHCP 란?](Others_DHCP) : 자동 ip할당
-* [NAT 란?](Network_NAT) : ip주소 변환기
-* [OSPF란?](Network_OSPF) : 라우팅 프로토콜 중 하나!
-* [VLAN tagged untagged](Network_VLAN) : 다른 라우터 사이의 VLAN
+
+#### R
+
+* [라우팅 테이블 추가](Others_routing_table) : route add ~~
 * [RIP 란?](https://bignet.tistory.com/29) : Routing Information Protocol - 주기적(30s)으로 라우팅정보를 송신해준다.
+
+#### N
+
+* [NAT 란?](Network_NAT) : ip주소 변환기
+
+#### O
+
+* [OSPF란?](Network_OSPF) : 라우팅 프로토콜 중 하나!
+
+#### T
+
+* [tcpdump 사용법](Network_TCPdump) : Command 판 와이어 샤크
+* [tracert 사용법](Network_tracert) : 
+
+#### V
+
+* [VLAN tagged untagged](Network_VLAN) : 다른 라우터 사이의 VLAN
 * [중요! VLAN에 관해서](Network_VLAN_Advanced) : 각 포트의 PVID 설정, VLAN의 각 포트 설정 이론
 
 ---
@@ -672,4 +693,3 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 ### Others
 
 * [markdown 문법](Others_markdown)
-* [Ubuntu Screen Recoder](https://pinkwink.kr/913) : simplescreenrecorder 사용법 정리

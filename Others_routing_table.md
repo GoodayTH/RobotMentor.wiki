@@ -5,11 +5,15 @@
 > 아래 둘 중 아무거나 써도 된다.
 
 ```
+# windows
 route print
-```
-
-```
+or
 netstat -r
+
+# Linux
+netstat -rn 
+#or
+netstat -r 
 ```
 
 ![이미지](Others_routing_table_image_01.png)
@@ -19,6 +23,10 @@ netstat -r
 ### 이 방법이 가장 좋음
 
 ```
+# windows
+route add -net <ip> netmask <mask> gw <gateway> dev <interface>
+
+# Linux
 route add -net <ip> netmask <mask> gw <gateway> dev <interface>
 ```
 
