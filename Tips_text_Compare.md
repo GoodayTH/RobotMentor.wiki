@@ -6,6 +6,8 @@
 
 [homepage](http://www.acrosoft.co.kr)
 
+> 내가 사용하는 텍스트 비교프로그램!(추천!)
+
 ---
 
 ### Compare It

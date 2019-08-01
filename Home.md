@@ -4,6 +4,15 @@
 
 ---
 
+### To do
+
+1. Linux dd(Data Duplicator) 테스트하기
+2. Linux tcpdump 정리
+3. Tracert 정리
+4. Network 정리 및 icmp 정리
+
+---
+
 ### 목차
 
 * [C++](#Cpp)
