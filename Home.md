@@ -7,7 +7,6 @@
 ### To do
 
 1. Linux dd(Data Duplicator) 테스트하기
-2. Network 정리 및 icmp 정리
 
 ---
 
@@ -668,6 +667,10 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 #### N
 
 * [NAT 란?](Network_NAT) : ip주소 변환기
+
+#### I
+
+* [icmp](https://run-it.tistory.com/31) : Internet Control Message Protocol - 인터넷 제어 메시지 프로토콜 / 오류 메시지를 전송 받는데 주로 쓰인다. (Ping)
 
 #### O
 
