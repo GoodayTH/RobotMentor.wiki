@@ -345,7 +345,8 @@
 
 #### T
 
-* [(중요) Timer](mfc_timer) : Timer 사용방법
+* [(중요) Timer1](mfc_timer) : Timer 사용방법
+* [(중요) Timer2](mfc_timer_advanced) : Timer 사용방법 응용
 
 > * [Thread and Mutex](mfc_ThreadMutex) : 아래 설명 따라가는게 더 좋음
 
