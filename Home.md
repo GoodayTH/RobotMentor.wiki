@@ -337,12 +337,15 @@
 
 #### S
 
+* [(중요) System Time](mfc_systemtime) : 시스템시간 얻기(systemtime) 3가지 방법
 * [(중요) SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
 * [(중요) Slider Ctrl](mfc_Slider_ctrl)
 * [SubClassing + 예제 코드](mfc_SubC)
 * [Static Text Tips](mfc_Static_Text)
 
 #### T
+
+* [(중요) Timer](mfc_timer) : Timer 사용방법
 
 > * [Thread and Mutex](mfc_ThreadMutex) : 아래 설명 따라가는게 더 좋음
 
