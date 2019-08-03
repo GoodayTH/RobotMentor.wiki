@@ -338,7 +338,7 @@
 #### P
 
 * [(중요) 패턴 브러쉬](mfc_pattern_brush) : pattern brush 사용법
-* [(중요) 패턴 브러쉬2](mfc_pattern_brush) : pattern brush 실습
+* [(중요) 패턴 브러쉬2](mfc_pattern_brush2) : pattern brush 실습
 
 #### S
 
