@@ -64,3 +64,41 @@ void CMFCApplication1Dlg::OnLButtonDown(UINT nFlags, CPoint point)
 	CDialogEx::OnLButtonDown(nFlags, point);
 }
 ```
+
+---
+
+### Example 2
+
+```c
+// Dlg.h
+CImage m_mem_view;
+```
+
+```c
+// OnInitDialog
+CRect r;
+GetClientRect(r);
+
+m_mem_view.Create(r.Width(), r.Height(), 32);
+```
+
+```c
+// OnPaint()
+CPaintDC dc(this);
+// ...
+m_mem_view.Draw(dc, 0, 0);
+```
+
+```c
+// OnTimer
+if (nIDEvent == 1) {
+	HDC h_dc = m_mem_view.GetDC();
+	CDC * p_dc = CDC::FromHandle(h_dc);
+
+	CBrush fill_brush, *p_old_brush = p_dc->GetCurrentBrush();
+	p_dc->FillSolidRect(0, 0, m_mem_view.GetWidth(), m_mem_view.GetHeight(), RGB(220, 220, 220));
+	p_dc->Ellips(//..);
+	
+	m_mem_view.ReleaseDC();
+}
+```

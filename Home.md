@@ -335,6 +335,11 @@
 * [(중요) Message 처리](mfc_Message)
 * [(중요) 모든 Edit Ctrl Message 처리해보기](mfc_Edit_Message)
 
+#### P
+
+* [(중요) 패턴 브러쉬](mfc_pattern_brush) : pattern brush 사용법
+* [(중요) 패턴 브러쉬2](mfc_pattern_brush) : pattern brush 실습
+
 #### S
 
 * [(중요) System Time](mfc_systemtime) : 시스템시간 얻기(systemtime) 3가지 방법
