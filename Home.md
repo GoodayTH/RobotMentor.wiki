@@ -358,6 +358,7 @@
 #### ㄱ
 
 * [(중요) 그라데이션 넣기](mfc_gradientfill) : gradientfill 사용
+* [(중요) 깜빡임 제거](mfc_MemoryDC) : MemoryDC를 이용하여 깜빡임 제거하기 + MemDC Class 생성
 
 #### ㅁ
 
