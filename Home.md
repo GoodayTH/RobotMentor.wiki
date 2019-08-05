@@ -39,9 +39,20 @@
 #### Code Example
 
 * C/Cpp 함수사용법
-    * [char* to string] : `std::string Str = std::string(char);`
-    * [자료형 변환](cpp_Change_data)
+    * [char* to string] : 
+    `std::string Str = std::string(char);`
+    * [자료형 변환](cpp_Change_data) :
+    ```c
+    ```
     * [C 스타일 문자열 가르기](cpp_strtok) : `strtok()`
+    ```c
+    char s1[30] = "The Little Prince";
+    char* ptr = strok(s1, " ");
+    while(ptr != NULL) {
+        printf("%s\n", ptr);        // The / Little / Prince
+        ptr = strtok(NULL, " ");
+    }
+    ```
 * Coding Rules
     * [함수의 입출력 코딩표준](cpp_in_out_fn)
     * [클래스 생성자 예시](cpp_class_fn)
