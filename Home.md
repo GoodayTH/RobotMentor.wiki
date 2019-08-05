@@ -74,6 +74,21 @@
 
 * [복사대입연산자(AssignmentOperator)](cpp_AssignmentO)
 * [(C++11) auto](cpp_auto)
+
+```c
+// 1. 반복자
+for(auto it = v.begin(); it != v.end(); ++it)
+{
+    // do
+}
+
+// 2. 템플릿 받기
+MyArray<int>* a = new MyArray<int>(10);
+
+// 아는걸 또 적고 싶지는 않아
+auto* a = new MyArray<int>(10);
+```
+
 * [(C++11) array](cpp_array)
 
 #### C
@@ -281,10 +296,10 @@
 
 #### C
 
-* [ CImage 사용하기](mfc_CImage)
-* [ MFC 기본 클래스 정리](MFC_Class)
-* [ 사용자 임의로 Color 변경가능하게 만들기](mfc_custom_color)
-* [ ComboBox 여러개 처리하기](mfc_ComboBox_multi) : 여러 콤보박스 동시에 처리
+* [CImage 사용하기](mfc_CImage)
+* [MFC 기본 클래스 정리](MFC_Class)
+* [사용자 임의로 Color 변경가능하게 만들기](mfc_custom_color)
+* [ComboBox 여러개 처리하기](mfc_ComboBox_multi) : 여러 콤보박스 동시에 처리
 
 <center><img src="mfc_ComboBox_multi_Image_01.png" width="50%" height="50%"></center>
 
@@ -298,7 +313,7 @@
 
 <img src="mfc_Dlg_add_Image_01.png" height="70%" width="70%">
 
-* [ 대화상자 추가하기(비정형)](mfc_Dlg_add_2) : Modaless Dlg 생성 후 사용자 지정 메시지를 통하여 데이터 주고 받기
+* [대화상자 추가하기(비정형)](mfc_Dlg_add_2) : Modaless Dlg 생성 후 사용자 지정 메시지를 통하여 데이터 주고 받기
 
 <img src="mfc_Dlg_add_2_Image_02.png" width="70%" height="70%">
 
@@ -310,7 +325,7 @@
 
 #### E
 
-* [ Edit Control 읽기 쓰기](mfc_EditCtrl)
+* [Edit Control 읽기 쓰기](mfc_EditCtrl)
 
 #### G
 
@@ -327,40 +342,40 @@
 
 #### H
 
-* [ KeyBoard Hooking](mfc_Key_Hook)
+* [KeyBoard Hooking](mfc_Key_Hook)
 
 #### L
 
-* [ ListCtrl](mfc_ListCtrl)
+* [ListCtrl](mfc_ListCtrl)
 
 ##### ListBox
 
-* [ ListBox + 예제 코드](mfc_ListBox)
-* [ ListBox 색상변경(OwnerDraw)](mfc_ListBox_Color)
-* [ ListBox OnwerDraw 라이브러리 만들기](mfc_ListBox_Library)
-* [ ListBox를 이용하여 색상 선택상자 만들기](mfc_Listbox_color_dlg)
+* [ListBox + 예제 코드](mfc_ListBox)
+* [ListBox 색상변경(OwnerDraw)](mfc_ListBox_Color)
+* [ListBox OnwerDraw 라이브러리 만들기](mfc_ListBox_Library)
+* [ListBox를 이용하여 색상 선택상자 만들기](mfc_Listbox_color_dlg)
 
 #### N
 
 * [NTP Client](mfc_NTP_Client) : 될 수 있으면 NTPClient 외부 프로그램을 사용하는 것을 추천.. 이걸로 직접 사용해보지는 않음.
-* [ NetWork Programming - 1](mfc_NetWork_1) : int 송/수신 구현
-* [ NetWork Programming - 2](mfc_NetWork_2) : 임의의 문자 송/수신 구현
+* [NetWork Programming - 1](mfc_NetWork_1) : int 송/수신 구현
+* [NetWork Programming - 2](mfc_NetWork_2) : 임의의 문자 송/수신 구현
 
 #### M
 
-* [ Message 처리](mfc_Message)
-* [ 모든 Edit Ctrl Message 처리해보기](mfc_Edit_Message)
+* [Message 처리](mfc_Message)
+* [모든 Edit Ctrl Message 처리해보기](mfc_Edit_Message)
 
 #### P
 
-* [ 패턴 브러쉬](mfc_pattern_brush) : pattern brush 사용법
-* [ 패턴 브러쉬2](mfc_pattern_brush2) : pattern brush 실습
+* [패턴 브러쉬](mfc_pattern_brush) : pattern brush 사용법
+* [패턴 브러쉬2](mfc_pattern_brush2) : pattern brush 실습
 
 #### S
 
-* [ System Time](mfc_systemtime) : 시스템시간 얻기(systemtime) 3가지 방법
-* [ SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
-* [ Slider Ctrl](mfc_Slider_ctrl)
+* [System Time](mfc_systemtime) : 시스템시간 얻기(systemtime) 3가지 방법
+* [SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
+* [Slider Ctrl](mfc_Slider_ctrl)
 * [SubClassing + 예제 코드](mfc_SubC)
 * [Static Text Tips](mfc_Static_Text)
 
@@ -372,14 +387,14 @@
 > * [Thread and Mutex](mfc_ThreadMutex) : 아래 설명 따라가는게 더 좋음
 
 ##### CreateThread
-* [ Thread 정리1](mfc_Thread) : Single Thread 생성
-* [ Thread 정리2](mfc_Thread_2) : Multi Thread 생성
-* [ Thread 정리3](mfc_Thread_3) : Multi Thread 공통 데이터 관리
+* [Thread 정리1](mfc_Thread) : Single Thread 생성
+* [Thread 정리2](mfc_Thread_2) : Multi Thread 생성
+* [Thread 정리3](mfc_Thread_3) : Multi Thread 공통 데이터 관리
 
 #### ㄱ
 
-* [ 그라데이션 넣기](mfc_gradientfill) : gradientfill 사용
-* [ 깜빡임 제거](mfc_MemoryDC) : MemoryDC를 이용하여 깜빡임 제거하기 + MemDC Class 생성
+* [그라데이션 넣기](mfc_gradientfill) : gradientfill 사용
+* [깜빡임 제거](mfc_MemoryDC) : MemoryDC를 이용하여 깜빡임 제거하기 + MemDC Class 생성
 
 #### ㅁ
 
@@ -391,7 +406,7 @@
 
 #### ㅅ
 
-* [ 사용자 정의 윈도우 생성](mfc_custom_window)
+* [사용자 정의 윈도우 생성](mfc_custom_window)
 
 #### ㅇ
 
@@ -406,22 +421,26 @@
 
 #### Example Code
 
+* [파일 열기 대화상자로 이미지 파일 선택해서 출력하기](mfc_dlg_image)
+
+<img src="mfc_dlg_image_image_01.png" width="70%" height="70%">
+
 * [대화상자의 컨트롤 중에서 Edit 컨트롤만 찾아서 문자열 설정하기](mfc_find_edit)
-* [ 메모장 만들기](mfc_memo) : 에디트 컨트롤을 이용한 메모장, 불러오기, 저장 기능 추가
-* [ 캘린더를 이용한 일정 메모장](mfc_calander) : calender ctrl 사용법
-* [ 계산기 만들기](mfc_calculator) : 메시지 한 번에 처리하기
-* [ 사각형 마우스 클릭해서 이동](mfc_mouse_click) : 클릭 후 이동하는 법
-* [ 도형 마우스 클릭 후 이동](mfc_mouse_click_2) : 다각형 도형 리즌으로 잡은 후 클릭, 이동하는 법2
-* [ 투명한 윈도우 제작](mfc_Dlg_Transparent)
+* [메모장 만들기](mfc_memo) : 에디트 컨트롤을 이용한 메모장, 불러오기, 저장 기능 추가
+* [캘린더를 이용한 일정 메모장](mfc_calander) : calender ctrl 사용법
+* [계산기 만들기](mfc_calculator) : 메시지 한 번에 처리하기
+* [사각형 마우스 클릭해서 이동](mfc_mouse_click) : 클릭 후 이동하는 법
+* [도형 마우스 클릭 후 이동](mfc_mouse_click_2) : 다각형 도형 리즌으로 잡은 후 클릭, 이동하는 법2
+* [투명한 윈도우 제작](mfc_Dlg_Transparent)
 
 ##### 그림판 그려보기
 
-* [ 그림판_1](mfc_Paint_1)
-* [ 그림판_2](mfc_Paint_2)
-* [ 그림판_3](mfc_Paint_3)
-* [ 그림판_4](mfc_Paint_4)
-* [ 그림판_5](mfc_Paint_5)
-* [ 그림판_6](mfc_Paint_6)
+* [그림판_1](mfc_Paint_1)
+* [그림판_2](mfc_Paint_2)
+* [그림판_3](mfc_Paint_3)
+* [그림판_4](mfc_Paint_4)
+* [그림판_5](mfc_Paint_5)
+* [그림판_6](mfc_Paint_6)
 
 
 
