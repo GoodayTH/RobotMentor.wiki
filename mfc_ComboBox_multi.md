@@ -2,7 +2,7 @@
 
 ---
 
-![이미지](mfc_ComboBox_multi_Image_01.png)
+![이미지](mfc_ComboBox_multi_Image_01.png){: width="50%", height="50%"}
 
 > 값 나열하기 버튼을 누르면, 에디트 박스 및 콤보박스에 나열된 글자를 모두 나열해준다.
 
