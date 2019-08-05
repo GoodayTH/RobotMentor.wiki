@@ -6,7 +6,7 @@
 
 ### Modal Dlg 생성
 
-![이미지](mfc_Dlg_add_Image_01.png)
+<img src="mfc_Dlg_add_Image_01.png" height="70%" width="70%">
 
 > 기본 대화상자에서 숫자를 입력 후 '대화상자실행'버튼을 누르면 새로운 대화상자가 열리면서 입력 받은 숫자를 전시
 >

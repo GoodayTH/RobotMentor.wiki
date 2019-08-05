@@ -1,4 +1,5 @@
 * [참고사이트](https://gist.github.com/ihoneymon/652be052a0727ad59601)
+* [참고사이트2](https://blog.yena.io/studynote/2017/11/23/Github-resize-image.html)
 
 ---
 
@@ -19,3 +20,9 @@ __double underscores__<br>
 ~~cancelline~~<br>
 
 ---
+
+> 이미지 넣기
+
+```
+<center><img src="/###.png" width="##%" height"##%"></center>
+```

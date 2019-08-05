@@ -289,6 +289,9 @@
 * [ MFC 기본 클래스 정리](MFC_Class)
 * [ 사용자 임의로 Color 변경가능하게 만들기](mfc_custom_color)
 * [ ComboBox 여러개 처리하기](mfc_ComboBox_multi) : 여러 콤보박스 동시에 처리
+
+<center><img src="mfc_ComboBox_multi_Image_01.png" width="50%" height="50%"></center>
+
 * [CString Fn 정리](mfc_CString)
 * [Client Rect의 정의](mfc_Client_Rect)
 * [ComboBox 입력 막기](mfc_ComboBox)
@@ -296,6 +299,9 @@
 #### D
 
 * [ 대화상자 추가하기(정형)](mfc_Dlg_add) : Modal Dlg 생성 후 에디스 박스를 통하여 데이터 주고 받기
+
+<img src="mfc_Dlg_add_Image_01.png" height="70%" width="70%">
+
 * [ 대화상자 추가하기(비정형)](mfc_Dlg_add_2) : Modaless Dlg 생성 후 사용자 지정 메시지를 통하여 데이터 주고 받기
 * [ 데이터 관리 클래스](mfc_Data_Manage) : CPtrArray, CPtrList 사용법
 * [Dlg 받기](mfc_dlg) : `CWnd *pWnd = pDlg->GetDltItem(YOUR_CONTORL_ID);`
