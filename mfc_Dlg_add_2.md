@@ -4,7 +4,7 @@
 
 > (참고) 새로운 대화상자를 추가할 때 Visible 속성은 항상 True로 변경!
 
-![이미지](mfc_Dlg_add_2_Image_02.png)
+<img src="mfc_Dlg_add_2_Image_02.png" width="70%" height="70%">
 
 > 두 개의 대화상자를 만들고 에디트 박스를 통하여 메시지를 보내보자.
 
