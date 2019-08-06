@@ -421,6 +421,10 @@ auto* a = new MyArray<int>(10);
 
 #### Example Code
 
+* [오목 프로그램](mfc_five)
+
+<img src="mfc_five_Image.png" width="50%" height="50%">
+
 * [도트 편집기 만들기](mfc_dot_edit)
 
 <img src="mfc_dot_edit_Image.png" width="50%" height="50%">
