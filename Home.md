@@ -381,8 +381,8 @@ auto* a = new MyArray<int>(10);
 
 #### T
 
-* [ Timer1](mfc_timer) : Timer 사용방법
-* [ Timer2](mfc_timer_advanced) : Timer 사용방법 응용
+* [Timer1](mfc_timer) : Timer 사용방법
+* [Timer2](mfc_timer_advanced) : Timer 사용방법 응용
 
 > * [Thread and Mutex](mfc_ThreadMutex) : 아래 설명 따라가는게 더 좋음
 
@@ -420,6 +420,10 @@ auto* a = new MyArray<int>(10);
 * [CString to WCHAR (UniCode)](mfc_CStringtoWCHAR)
 
 #### Example Code
+
+* [연속으로 나열된 도형의 영역 체크하기 - 1](mfc_poly_1)
+
+<img src="mfc_poly_1_Image.png" width="50%" height="50%">
 
 * [그림을 확대하고 그림 크기에 맞게 윈도우 크기 변경하기](mfc_dlg_size) : CImage를 통한 이미지 확대 전시 예제
 
