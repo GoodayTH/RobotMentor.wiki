@@ -421,9 +421,13 @@ auto* a = new MyArray<int>(10);
 
 #### Example Code
 
-* [파일 열기 대화상자로 이미지 파일 선택해서 출력하기](mfc_dlg_image)
+* [그림을 확대하고 그림 크기에 맞게 윈도우 크기 변경하기](mfc_dlg_size) : CImage를 통한 이미지 확대 전시 예제
 
-<img src="mfc_dlg_image_image_01.png" width="70%" height="70%">
+<img src="mfc_dlg_size_Image.png" width="50%" height="50%">
+
+* [파일 열기 대화상자로 이미지 파일 선택해서 출력하기](mfc_dlg_image) : CImage를 통한 다이얼로그 이미지 전시
+
+<img src="mfc_dlg_image_image_01.png" width="50%" height="50%">
 
 * [대화상자의 컨트롤 중에서 Edit 컨트롤만 찾아서 문자열 설정하기](mfc_find_edit)
 * [메모장 만들기](mfc_memo) : 에디트 컨트롤을 이용한 메모장, 불러오기, 저장 기능 추가
