@@ -429,6 +429,10 @@ auto* a = new MyArray<int>(10);
 
 <img src="mfc_poly_2_Image.png" width="50%" height="50%">
 
+* [연속으로 나열된 도형의 영역 체크하기 - 3](mfc_poly_3) : 오목판 만들기
+
+<img src="mfc_poly_3_Image.png" width="50%" height="50%">
+
 * [그림을 확대하고 그림 크기에 맞게 윈도우 크기 변경하기](mfc_dlg_size) : CImage를 통한 이미지 확대 전시 예제
 
 <img src="mfc_dlg_size_Image.png" width="50%" height="50%">
