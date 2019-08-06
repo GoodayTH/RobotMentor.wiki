@@ -421,9 +421,13 @@ auto* a = new MyArray<int>(10);
 
 #### Example Code
 
-* [연속으로 나열된 도형의 영역 체크하기 - 1](mfc_poly_1)
+* [연속으로 나열된 도형의 영역 체크하기 - 1](mfc_poly_1) : 연속된 네모 도형 중 하나를 선택하면 색상을 변경하고 싶다.
 
 <img src="mfc_poly_1_Image.png" width="50%" height="50%">
+
+* [연속으로 나열된 도형의 영역 체크하기 - 2](mfc_poly_2) : 다차원 배열의 네모 중 하나를 선택하면 색상 변경
+
+<img src="mfc_poly_2_Image.png" width="50%" height="50%">
 
 * [그림을 확대하고 그림 크기에 맞게 윈도우 크기 변경하기](mfc_dlg_size) : CImage를 통한 이미지 확대 전시 예제
 
