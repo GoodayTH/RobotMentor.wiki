@@ -421,6 +421,10 @@ auto* a = new MyArray<int>(10);
 
 #### Example Code
 
+* [도트 편집기 만들기](mfc_dot_edit)
+
+<img src="mfc_dot_edit_Image.png" width="50%" height="50%">
+
 * [연속으로 나열된 도형의 영역 체크하기 - 1](mfc_poly_1) : 연속된 네모 도형 중 하나를 선택하면 색상을 변경하고 싶다.
 
 <img src="mfc_poly_1_Image.png" width="50%" height="50%">
