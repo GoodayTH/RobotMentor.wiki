@@ -421,6 +421,10 @@ auto* a = new MyArray<int>(10);
 
 #### Example Code
 
+* [최근값을 유지하는 여러가지 방법](mfc_value) : 세 가지 방법으로 데이터 관리 (CPtrList, 배열 복사, 배열 쉬프트)
+
+<img src="mfc_value_Image.png" widht="50%" height="50%">
+
 * [짝 맞추기 게임 만들기](mfc_same_1)
 
 <img src="mfc_same_1_Image.png" width="50%" height="50%">
