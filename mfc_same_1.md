@@ -2,7 +2,7 @@
 
 ---
 
-<img src="mfc_same_1_Image.png" width="70%" height="70%">
+<img src="mfc_same_1_Image.png" width="50%" height="50%">
 
 ```c
 // Dlg.h
