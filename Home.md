@@ -423,7 +423,7 @@ auto* a = new MyArray<int>(10);
 
 * [짝 맞추기 게임 만들기](mfc_same_1)
 
-<img src="mfc_same_1_Image.png">
+<img src="mfc_same_1_Image.png" width="70%" height="70%">
 
 * [오목 프로그램](mfc_five)
 
