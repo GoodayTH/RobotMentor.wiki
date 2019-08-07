@@ -423,29 +423,33 @@ auto* a = new MyArray<int>(10);
 
 * [파일 관리하기 - 1](mfc_file_manage_1) : 두 가지 방법으로 디렉터리 내부 출력하기
 
-<img src="mfc_file_manage_1_Image.png" width="50%" height="20%">
+<img src="mfc_file_manage_1_Image.png" width="50%" height="50%">
+
+* [파일 관리하기 - 2](mfc_file_manage_2) : 경로 이동하기
+
+<img src="mfc_file_manage_2_Image.png" width="50%" height="50%">
 
 * [뱀 게임 만들기](mfc_snake_game)
 
-<img src="mfc_snake_game_Image.png" width="20%" height="20%">
+<img src="mfc_snake_game_Image.png" width="50%" height="50%">
 
 * [뱀 게임 만들기(성능 개선)](mfc_snake_game_ad)
 
 * [최근값을 유지하는 여러가지 방법](mfc_value) : 세 가지 방법으로 데이터 관리 (CPtrList, 배열 복사, 배열 쉬프트)
 
-<img src="mfc_value_Image.png" width="20%" height="20%">
+<img src="mfc_value_Image.png" width="50%" height="50%">
 
 * [짝 맞추기 게임 만들기](mfc_same_1)
 
-<img src="mfc_same_1_Image.png" width="50%" height="50%">
+<img src="mfc_same_1_Image.png" width="30%" height="30%">
 
 * [오목 프로그램](mfc_five)
 
-<img src="mfc_five_Image.png" width="50%" height="50%">
+<img src="mfc_five_Image.png" width="30%" height="30%">
 
 * [도트 편집기 만들기](mfc_dot_edit)
 
-<img src="mfc_dot_edit_Image.png" width="50%" height="50%">
+<img src="mfc_dot_edit_Image.png" width="30%" height="30%">
 
 * [연속으로 나열된 도형의 영역 체크하기 - 1](mfc_poly_1) : 연속된 네모 도형 중 하나를 선택하면 색상을 변경하고 싶다.
 
