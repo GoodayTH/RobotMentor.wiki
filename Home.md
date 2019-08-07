@@ -429,6 +429,10 @@ auto* a = new MyArray<int>(10);
 
 <img src="mfc_file_manage_2_Image.png" width="50%" height="50%">
 
+* [파일 관리하기 - 3](mfc_file_manage_3) : 복사, 디렉토리 생성, 삭제, 경로 열기 추가
+
+<img src="mfc_file_manage_3_Image.png" width="50%" height="50%">
+
 * [뱀 게임 만들기](mfc_snake_game)
 
 <img src="mfc_snake_game_Image.png" width="50%" height="50%">
