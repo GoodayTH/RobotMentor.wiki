@@ -421,6 +421,10 @@ auto* a = new MyArray<int>(10);
 
 #### Example Code
 
+* [짝 맞추기 게임 만들기](mfc_same_1)
+
+<img src="mfc_same_1_Image.png">
+
 * [오목 프로그램](mfc_five)
 
 <img src="mfc_five_Image.png" width="50%" height="50%">
