@@ -2,7 +2,7 @@
 
 ---
 
-<img src="mfc_value_Image.png" widht="50%" height="50%">
+<img src="mfc_value_Image.png" widht="30%" height="30%">
 
 > 세 가지 방법으로 데이터 관리
 >
