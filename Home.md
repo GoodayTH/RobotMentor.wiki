@@ -421,6 +421,10 @@ auto* a = new MyArray<int>(10);
 
 #### Example Code
 
+* [파일 관리하기 - 1](mfc_file_manage_1) : 두 가지 방법으로 디렉터리 내부 출력하기
+
+<img src="mfc_file_manage_1_Image.png" widht="50%" height="50%">
+
 * [뱀 게임 만들기](mfc_snake_game)
 
 <img src="mfc_snake_game_Image.png" widht="20%" height="20%">
