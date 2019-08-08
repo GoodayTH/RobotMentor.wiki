@@ -387,6 +387,10 @@ auto* a = new MyArray<int>(10);
 
 <img src="mfc_scrollbar_1_Image.png" width="50%" height="50%">
 
+* [스크롤바를 사용해서 큰 그림 확인하기](mfc_scrollbar_image)
+
+<img src="mfc_scrollbar_image_1.png" width="50%" height="50%">
+
 * [System Time](mfc_systemtime) : 시스템시간 얻기(systemtime) 3가지 방법
 * [SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
 * [Slider Ctrl](mfc_Slider_ctrl)
