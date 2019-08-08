@@ -373,6 +373,8 @@ auto* a = new MyArray<int>(10);
 
 #### S
 
+* [윈도우의]
+
 * [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 프로젝트 만들기
 
 <img src="mfc_sdi_2_Image.png" width="50%" height="50%">
@@ -380,6 +382,10 @@ auto* a = new MyArray<int>(10);
 * [SDI기반 프로젝트 만들기 - 2](mfc_sdi_2)
 
 <img src="mfc_sdi_2_4_Image.png" width="50%" height="50%">
+
+* [윈도우의 기본 스크롤바 사용하기](mfc_scrollbar) : 스크롤바 기본적 사용방법
+
+<img src="mfc_scrollbar_1_Image.png" width="50%" height="50%">
 
 * [System Time](mfc_systemtime) : 시스템시간 얻기(systemtime) 3가지 방법
 * [SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안

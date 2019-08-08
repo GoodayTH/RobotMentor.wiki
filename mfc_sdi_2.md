@@ -1,7 +1,3 @@
-* [소스코드]()
-
----
-
 ### 프로젝트 생성하기
 
 <center><img src="mfc_sdi_2_1_Image.png" width="50%" height="50%"></center>
