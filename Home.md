@@ -387,7 +387,7 @@ auto* a = new MyArray<int>(10);
 
 <img src="mfc_scrollbar_1_Image.png" width="50%" height="50%">
 
-* [스크롤바를 사용해서 큰 그림 확인하기](mfc_scrollbar_image)
+* [스크롤바를 사용해서 큰 그림 확인하기](mfc_scrollbar_image) : 이미지를 그대로 출력하여 스크롤바를 통해서 제어해보자.
 
 <img src="mfc_scrollbar_image_1.png" width="50%" height="50%">
 
@@ -439,6 +439,10 @@ auto* a = new MyArray<int>(10);
 * [CString to WCHAR (UniCode)](mfc_CStringtoWCHAR)
 
 #### Example Code
+
+* [원 모양의 윈도우를 만들고 마우스로 이동하기](mfc_circle_window) : 파란색 원을 드래그하여 이동가능하게 만들기
+
+<img src="mfc_circle_window_1.png" width="50%" height="50%">
 
 * [파일 관리하기 - 1](mfc_file_manage_1) : 두 가지 방법으로 디렉터리 내부 출력하기
 
