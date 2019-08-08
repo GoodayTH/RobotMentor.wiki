@@ -440,6 +440,10 @@ auto* a = new MyArray<int>(10);
 
 #### Example Code
 
+* [중앙이 비고 80정도의 불투명도를 가진 윈ㄷ우 만들기](mfc_custom_window_2) : 
+
+<img src="mfc_custom_window_2_1.png" width="50%" height="50%">
+
 * [원 모양의 윈도우를 만들고 마우스로 이동하기](mfc_circle_window) : 파란색 원을 드래그하여 이동가능하게 만들기
 
 <img src="mfc_circle_window_1.png" width="50%" height="50%">
