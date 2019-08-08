@@ -373,9 +373,13 @@ auto* a = new MyArray<int>(10);
 
 #### S
 
-* [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 
+* [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 프로젝트 만들기
 
 <img src="mfc_sdi_2_Image.png" width="50%" height="50%">
+
+* [SDI기반 프로젝트 만들기 - 2](mfc_sdi_2)
+
+<img src="mfc_sdi_2_4_Image.png" width="50%" height="50%">
 
 * [System Time](mfc_systemtime) : 시스템시간 얻기(systemtime) 3가지 방법
 * [SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
@@ -391,6 +395,7 @@ auto* a = new MyArray<int>(10);
 > * [Thread and Mutex](mfc_ThreadMutex) : 아래 설명 따라가는게 더 좋음
 
 ##### CreateThread
+
 * [Thread 정리1](mfc_Thread) : Single Thread 생성
 * [Thread 정리2](mfc_Thread_2) : Multi Thread 생성
 * [Thread 정리3](mfc_Thread_3) : Multi Thread 공통 데이터 관리
