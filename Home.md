@@ -373,6 +373,10 @@ auto* a = new MyArray<int>(10);
 
 #### S
 
+* [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 
+
+<img src="mfc_sdi_2_Image.png" width="50%" height="50%">
+
 * [System Time](mfc_systemtime) : 시스템시간 얻기(systemtime) 3가지 방법
 * [SetPixel](mfc_SetPixel) : 픽셀 그리기 및 속도 개선 방안
 * [Slider Ctrl](mfc_Slider_ctrl)
