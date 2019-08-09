@@ -372,6 +372,10 @@ auto* a = new MyArray<int>(10);
 
 <img src="mfc_progress_ctrl_1_1.png" width="50%" height="50%">
 
+* [Progress 컨트롤 만들기 - 2](mfc_progress_ctrl_2) : 나만의 progress ctrl을 CWnd기반으로 만들어보기
+
+<img src="mfc_progress_ctrl_2_1.png" width="50%" height="50%">
+
 * [패턴 브러쉬](mfc_pattern_brush) : pattern brush 사용법
 * [패턴 브러쉬2](mfc_pattern_brush2) : pattern brush 실습
 
