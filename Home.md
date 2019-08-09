@@ -381,7 +381,9 @@ auto* a = new MyArray<int>(10);
 
 #### S
 
-* [윈도우의]
+* [가격 계산 프로그램 만들기 - 1](mfc_calculator_1) : CCheckListBox 사용법
+
+<img src="mfc_calculator_1_1.png" width="50%" height="50%">
 
 * [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 프로젝트 만들기
 
