@@ -389,6 +389,10 @@ auto* a = new MyArray<int>(10);
 
 <img src="mfc_calculator_2_1.png" width="50%" height="50%">
 
+* [가격 계산 프로그램 만들기 - 3](mfc_calculator_3) : 성능 개선
+
+<img src="mfc_calculator_3_1.png" width="50%" height="50%">
+
 * [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 프로젝트 만들기
 
 <img src="mfc_sdi_2_Image.png" width="50%" height="50%">
