@@ -381,18 +381,6 @@ auto* a = new MyArray<int>(10);
 
 #### S
 
-* [가격 계산 프로그램 만들기 - 1](mfc_calculator_1) : CCheckListBox 사용법
-
-<img src="mfc_calculator_1_1.png" width="50%" height="50%">
-
-* [가격 계산 프로그램 만들기 - 2](mfc_calculator_2) : 가격 계산 프로그램 기능추가
-
-<img src="mfc_calculator_2_1.png" width="50%" height="50%">
-
-* [가격 계산 프로그램 만들기 - 3](mfc_calculator_3) : 성능 개선
-
-<img src="mfc_calculator_3_1.png" width="50%" height="50%">
-
 * [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 프로젝트 만들기
 
 <img src="mfc_sdi_2_Image.png" width="50%" height="50%">
@@ -457,6 +445,26 @@ auto* a = new MyArray<int>(10);
 * [CString to WCHAR (UniCode)](mfc_CStringtoWCHAR)
 
 #### Example Code
+
+* [간단한 사진 필터 구현하기](mfc_photo_filter)
+
+<img src="mfc_photo_filter_7.png" width="50%" height="50%">
+
+* [트루컬러 색상표 만들기](mfc_true_color) : 작성 중
+
+<img src="mfc_true_color_1.png" width="50%" height="50%">
+
+* [가격 계산 프로그램 만들기 - 1](mfc_calculator_1) : CCheckListBox 사용법
+
+<img src="mfc_calculator_1_1.png" width="50%" height="50%">
+
+* [가격 계산 프로그램 만들기 - 2](mfc_calculator_2) : 가격 계산 프로그램 기능추가
+
+<img src="mfc_calculator_2_1.png" width="50%" height="50%">
+
+* [가격 계산 프로그램 만들기 - 3](mfc_calculator_3) : 성능 개선
+
+<img src="mfc_calculator_3_1.png" width="50%" height="50%">
 
 * [중앙이 비고 80정도의 불투명도를 가진 윈ㄷ우 만들기](mfc_custom_window_2) : 
 
