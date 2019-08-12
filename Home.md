@@ -450,10 +450,6 @@ auto* a = new MyArray<int>(10);
 
 <img src="mfc_photo_filter_7.png" width="50%" height="50%">
 
-* [트루컬러 색상표 만들기](mfc_true_color) : 작성 중
-
-<img src="mfc_true_color_1.png" width="50%" height="50%">
-
 * [가격 계산 프로그램 만들기 - 1](mfc_calculator_1) : CCheckListBox 사용법
 
 <img src="mfc_calculator_1_1.png" width="50%" height="50%">
