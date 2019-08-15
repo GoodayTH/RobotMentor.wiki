@@ -365,6 +365,9 @@ auto* a = new MyArray<int>(10);
 
 * [Message 처리](mfc_Message)
 * [모든 Edit Ctrl Message 처리해보기](mfc_Edit_Message)
+* [대화 상자에서 메뉴 사용하기](mfc_menu)
+
+<img src="mfc_menu_1.png" width="50%" height="50%">
 
 #### P
 
