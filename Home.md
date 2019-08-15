@@ -804,6 +804,8 @@ $ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 * [YOLO v3 학습 시키기(with VS2017)](YOLO_V3_Training)
 * [YOLO v3 학습성능 개선](YOLO_V3_Ad_Training)
 
+> [YOLO v3 학습 및 Demo 사용 정리](YOLO_Start)
+
 * [YOLO v3 Border Line 제거](YOLO_V3_Del_BorderLine)
 
 ---
