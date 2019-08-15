@@ -382,6 +382,10 @@ auto* a = new MyArray<int>(10);
 * [패턴 브러쉬](mfc_pattern_brush) : pattern brush 사용법
 * [패턴 브러쉬2](mfc_pattern_brush2) : pattern brush 실습
 
+* [팝업 메뉴 사용하기 - 1](mfc_popup_1) : 리소스를 이용하여 팝업메뉴 이용
+
+<img src="mfc_popup_1_1.png" width="50%" height="50%">
+
 #### S
 
 * [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 프로젝트 만들기
