@@ -386,6 +386,10 @@ auto* a = new MyArray<int>(10);
 
 <img src="mfc_popup_1_1.png" width="50%" height="50%">
 
+* [팝업 메뉴 사용하기 - 2](mfc_popup_2) : CMunu 클래스로 직접 구성
+
+<img src="mfc_popup_2_1.png" width="50%" height="50%">
+
 #### S
 
 * [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 프로젝트 만들기
