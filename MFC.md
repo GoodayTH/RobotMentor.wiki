@@ -104,6 +104,7 @@
 
 #### S
 
+* [대화 상자에서 단축키 사용하기](mfc_shortcut) : Ctrl + C를 누르면 특정동작을 하게 만들어보자.
 * [SDI기반 프로젝트 만들기 - 1](mfc_sdi_1) : 프로젝트 만들기
 
 <img src="mfc_sdi_2_Image.png" width="50%" height="50%">
