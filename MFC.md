@@ -38,6 +38,9 @@
 #### E
 
 * [Edit Control 읽기 쓰기](mfc_EditCtrl)
+* [Edit Control 색상 변경하기 - 1](mfc_EditCtrl_Color_1)
+
+<img src="mfc_EditCtrl_Color_1_5.png" width="50%" height="50%">
 
 #### G
 
