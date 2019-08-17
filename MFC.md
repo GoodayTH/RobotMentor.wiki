@@ -217,6 +217,10 @@
 
 <img src="mfc_file_manage_4_1.png" width="50%" height="50%">
 
+* [파일 관리하기 - 5](mfc_file_manage_5) : 문자열 정보를 구조체로 변경하기
+
+<img src="mfc_file_manage_5_1.png" width="50%" height="50%">
+
 * [뱀 게임 만들기](mfc_snake_game)
 
 <img src="mfc_snake_game_Image.png" width="50%" height="50%">
