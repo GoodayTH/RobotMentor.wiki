@@ -185,6 +185,10 @@
 
 <img src="mfc_Drag_Drop_2_1.png" width="50%" height="50%">
 
+* [탐색기에서 Drag & Drop된 파일 정보 사용하기 - 3](mfc_Drag_Drop_3)
+
+<img src="mfc_Drag_Drop_3_1.png" width="50%" height="50%">
+
 * [간단한 사진 필터 구현하기](mfc_photo_filter)
 
 <img src="mfc_photo_filter_7.png" width="50%" height="50%">
