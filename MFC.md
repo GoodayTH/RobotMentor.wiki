@@ -21,7 +21,7 @@
 
 #### D
 
-* [ 대화상자 추가하기(정형)](mfc_Dlg_add) : Modal Dlg 생성 후 에디스 박스를 통하여 데이터 주고 받기
+* [대화상자 추가하기(정형)](mfc_Dlg_add) : Modal Dlg 생성 후 에디스 박스를 통하여 데이터 주고 받기
 
 <img src="mfc_Dlg_add_Image_01.png" height="70%" width="70%">
 
@@ -29,7 +29,7 @@
 
 <img src="mfc_Dlg_add_2_Image_02.png" width="70%" height="70%">
 
-* [ 데이터 관리 클래스](mfc_Data_Manage) : CPtrArray, CPtrList 사용법
+* [데이터 관리 클래스](mfc_Data_Manage) : CPtrArray, CPtrList 사용법
 * [Dlg 받기](mfc_dlg) : `CWnd *pWnd = pDlg->GetDltItem(YOUR_CONTORL_ID);`
 * [Dlg 이동막기](mfc_dlg_stop)
 * [Double Buffer](mfc_DB)
@@ -212,6 +212,10 @@
 * [파일 관리하기 - 3](mfc_file_manage_3) : 복사, 디렉토리 생성, 삭제, 경로 열기 추가
 
 <img src="mfc_file_manage_3_Image.png" width="50%" height="50%">
+
+* [파일 관리하기 - 4](mfc_file_manage_4) : 리스트 박스에 추가된 파일 목룍의 색상 변경하기
+
+<img src="mfc_file_manage_4_1.png" width="50%" height="50%">
 
 * [뱀 게임 만들기](mfc_snake_game)
 
