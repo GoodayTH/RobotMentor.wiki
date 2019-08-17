@@ -177,6 +177,10 @@
 
 #### Example Code
 
+* [좁은 공간에 많은 데이터 상태를 빠르게 표시하는 컨트롤 만들기 - 1](mfc_speed_1) : 많은 양의 데이터를 보여줘야하는 나만의 컨트롤을 만드어보기
+
+<img src="mfc_speed_1_1.png" width="50%" height="50%">
+
 * [탐색기에서 Drag & Drop된 파일 정보 사용하기 - 1](mfc_Drag_Drop_1)
 
 <img src="mfc_Drag_Drop_1_1.png" width="50%" height="50%">
