@@ -123,7 +123,20 @@ cppresult = cppstr1 + " " + cppstr2;
 // C
 
 // C++
+std::string str="to be question";
+std::string str2="the ";
+std::string str3="or not to be";
+std::string::iterator it;
 
+// used in the same order as described above:
+str.insert(6,str2);                 // to be (the )question
+str.insert(6,str3,3,4);             // to be (not )the question
+str.insert(10,"that is cool",8);    // to be not (that is )the question
+str.insert(10,"to be ");            // to be not (to be )that is the question
+str.insert(15,1,':');               // to be not to be(:) that is the question
+it = str.insert(str.begin()+5,','); // to be(,) not to be: that is the question
+str.insert (str.end(),3,'.');       // to be, not to be: that is the question(...)
+str.insert (it+2,str3.begin(),str3.begin()+3); // (or )
 ```
 
 ---
@@ -193,6 +206,13 @@ if(cppstr1.compare(cppstr2) < 0)
 
 ```c
 // C
+char cstr[30] = "The Little Prince";
+char * ptr = strtok(cstr, " ");
+
+while(ptr != NULL) {
+    printf("%s\n", ptr);
+    ptr = strtok(NULL, " ");
+}
 
 // C++
 std::string cppstr1 = "hello cpp";
@@ -204,8 +224,28 @@ std::string cppresult = cppstr1.substr(0, cppstr.find(' '));    // hello
 ### sstream에 관하여
 
 ```c
-// C
+#include <string>       // for std::string
+#include <sstream>      // for std::stringstream
+#include <iostream>     // for cout
 
-// C++
+std::stringstream ss;
 
+ss << 100 << ' ' << 200;
+
+int foo, bar;
+ss >> foo >> bar;
+
+std::cout << "foo : " << foo << '\n';        // foo : 100
+std::cout << "bar : " << bar << '\n';        // bar : 200
+
+// ...
+
+ss.str("Example string");
+std::string cppstr = ss.str();
+std::cout << cppstr << '\n';
 ```
+
+---
+
+### 추가
+
