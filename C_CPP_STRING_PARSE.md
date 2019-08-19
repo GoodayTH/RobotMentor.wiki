@@ -3,6 +3,13 @@
 * C - `char *`
 * C++ = `std::string`
 
+```c
+// include 공통사항
+#include <stdio.h>      // for printf ...
+#include <iostream>     // for cout ...
+#include <string.h>     // for std::string ...
+```
+
 #### C to C++ (char * to string ) OR C++ to C (string to char *)
 
 ```c
@@ -11,24 +18,35 @@ const char * cstr = "hello c";
 std::string cppstr;
 cppstr = std::string(cstr);
 
+cout << cppstr.c_str();
+// hello c
+
 // C++ to C
 std::string cppstr = "hello cpp";
-char * cstr;
-cstr = cppstr.c_str();
+const char * cstr =cppstr.c_str();
+
+cout << cstr;
+// hello cpp
 ```
 
 #### 문자열 복사
 
 ```c
 // C
-char firstName[20] = "Kim";
-char fullName[20];
-strcpy(fullName, firstName);
+char cstr1[20] = "hello c";
+char cstr2[20];
+strcpy(cstr2, cstr1);
+
+cout << cstr2;
+// hello c
 
 // C++
-std::string firstName = "Kim";
-std::string fullName;
-fullName = firstName;
+std::string cppstr1 = "hello cpp";
+std::string cppstr2;
+cppstr2 = cppstr1;
+
+cout << cppstr2;
+// hello cpp
 ```
 
 ---
@@ -37,33 +55,52 @@ fullName = firstName;
 
 ```c
 // C
-#include <string.h>
+#include <string.h>         // for memchr
 char search_char = 'h';
 char * result_char;
-char * cstr = "hello cpp";
+char cstr[] = "hello cpp";
 result_char = (char*)memchr(cstr, search_char, strlen(cstr));
 
 if(result_char != NULL) {
-    printf("'p' found at position %d.\n", pch - str + 1);
+    printf("'p' found at position %d.\n", result_char - cstr);
+    // 'p' found at position 0
     // printf("%d\n", p);               // 찾은 문자의 주소값을 리턴
 }
 
 // C++
 char search_char = 'h';
 std::string cppstr = "hello cpp";
-cppstr.find(search_char);
+std::size_t found = cppstr.find(search_char);
+
+cout << found;
+// 0
 ```
 
 #### 개행문자 검색
 
 ```c
 // C
+char search_char = '\n';
+char * result_char;
+char cstr[] = "hello\n cpp\n";
+result_char = (char*)memchr(cstr, search_char, strlen(cstr));
+
+if(result_char != NULL) {
+    printf("'p' found at position %d.\n", result_char - cstr);
+    // 'p' found at position 5
+    // printf("%d\n", p);               // 찾은 문자의 주소값을 리턴
+}
 
 // C++
 char search_char = '\n';
-std::string cppstr = "hello cpp\n";
-cppstr.find(search_char);
+std::string cppstr = "hello\n cpp\n";
+std::size_t found = cppstr.find(search_char);
+
+cout << found;
+// 5
 ```
+
+> 여기까지 작성
 
 ---
 
