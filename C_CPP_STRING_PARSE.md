@@ -37,19 +37,33 @@ fullName = firstName;
 
 ```c
 // C
+#include <string.h>
+char search_char = 'h';
+char * result_char;
+char * cstr = "hello cpp";
+result_char = (char*)memchr(cstr, search_char, strlen(cstr));
+
+if(result_char != NULL) {
+    printf("'p' found at position %d.\n", pch - str + 1);
+    // printf("%d\n", p);               // 찾은 문자의 주소값을 리턴
+}
 
 // C++
 char search_char = 'h';
 std::string cppstr = "hello cpp";
-for(int i = 0; i < cppstr.size(); i++){
-    if(cppstr.at(i) == search_char)
-    {
-        // 찾음
-    }
-}
+cppstr.find(search_char);
 ```
 
 #### 개행문자 검색
+
+```c
+// C
+
+// C++
+char search_char = '\n';
+std::string cppstr = "hello cpp\n";
+cppstr.find(search_char);
+```
 
 ---
 
@@ -171,6 +185,18 @@ if(cppstr1.compare(cppstr2) < 0)
 
 // C++
 
+```
+
+---
+
+### 문자열 파싱
+
+```c
+// C
+
+// C++
+std::string cppstr1 = "hello cpp";
+std::string cppresult = cppstr1.substr(0, cppstr.find(' '));    // hello
 ```
 
 ---
