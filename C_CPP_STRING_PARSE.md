@@ -96,11 +96,11 @@ char search_char = '\n';
 std::string cppstr = "hello\n cpp\n";
 std::size_t found = cppstr.find(search_char);
 
-cout << found;
-// 5
+if(found != string::npos) {
+    cout << found;
+    // 5
+}
 ```
-
-> 여기까지 작성
 
 ---
 
@@ -108,11 +108,19 @@ cout << found;
 
 ```c
 // C
+#include <string.h>         // for strstr
+char cstr[] = "A Garden Diary";
+char find_str[] = "den";
+char * result_char = strstr(cstr, find_str);
+
+cout << result_char;
+// den Diary
 
 // C++
 char * search_str = "hello";
 std::string cppstr = "hello cpp";
-if(cppstr.find(search_str) != string::npos) {
+std::size_t found = cppstr.find(search_str);
+if(found != string::npos) {
     // world!라는 문자열을 찾았을 경우
 }
 ```
@@ -127,13 +135,22 @@ char cstr1[20] = "hello c";
 char cstr2[20] = "hello c2";
 strcat(cstr1, cstr2);
 
+cout << cstr1;
+// hello chello c2
+
 // C++
 std::string cppstr1 = "hello cpp";
 std::string cppstr2 = "hello cpp2";
 cppstr1 += cppstr2;
+
+cout << cppstr1.c_str();
+// hello cpphello cpp2
+
 // Or
 cppstr1.append(cppstr2);
+// hello cpphello cpp2
 ```
+
 ---
 
 ### 시작/중간/끝 문자 추가
@@ -147,17 +164,58 @@ char cstr2[20] = "hello c2";
 char cresult[40];
 snprintf(cresult, 40, "%s %s", cstr1, cstr2);
 
+cout << cresult;
+// hello c hello c2
+
+// Or
+char cstr1[20] = "hello c";
+char cstr2[20] = "hello c2";
+strncat(cstr1, cstr2, strlen(cstr2));
+
+cout << cstr1;
+// hello chello c2
+
 // C++
 std::string cppstr1 = "hello cpp";
 std::string cppstr2 = "hello cpp2";
 std::string cppresult;
 cppresult = cppstr1 + " " + cppstr2;
+
+cout << cppresult;
+// hello cpp hello cpp2
 ```
+
+> 여기까지 작성
 
 #### 중간
 
 ```c
+// C - 문자삽입
+char s[100] = "abcdefghijk";
+char *c;
+int n;
+
+if (c = index(s,'c')) {
+    n = strlen(c+1)+1;
+    memmove(c+2, c+1, n);
+    *(c+1) = 'q';
+}
+
+printf("s = %s\n", s);
+```
+
+```c
 // C
+void insert(char * m, char * s, int n) {
+    int memcount = strlen(m+n+1)+1;
+    memmove(m+strlen(s), m+n+1, memcount);
+    memmove(m+strlen(s), s, strlen(s));
+}
+char cstr1[20] = "hello c";
+char cstr2[20] = "hello c2";
+insert(cstr1, cstr2, strlen(cstr2));
+
+cout << cstr1;
 
 // C++
 std::string str="to be question";
