@@ -1,4 +1,4 @@
-* [소스코드](https://github.com/GoodayTH/MFC_Binary_View_2)
+* [소스코드](https://github.com/GoodayTH/MFC_My_Wnd_2)
 
 ---
 
