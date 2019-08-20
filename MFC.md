@@ -177,13 +177,21 @@
 
 #### Example Code
 
-* [바이너리 뷰어 만들기](mfc_binary_view_1) : CListBox 사용
+* [바이너리 뷰어 만들기 - 1](mfc_binary_view_1) : CListBox 사용
 
 <img src="mfc_binary_view_1_1.png" width="50%" height="50%">
+
+* [바이너리 뷰어 만들기 - 2](mfc_binary_view_2) : 
+
+<img src="mfc_binary_view_2_1.png" width="50%" height="50%">
 
 * [좁은 공간에 많은 데이터 상태를 빠르게 표시하는 컨트롤 만들기 - 1](mfc_speed_1) : 많은 양의 데이터를 보여줘야하는 나만의 컨트롤을 만드어보기
 
 <img src="mfc_speed_1_1.png" width="50%" height="50%">
+
+* [빠르게 갱신되는 정숫값을 목록화해서 출력하는 컨트롤 만들기 - Step1](mfc_speed_2)
+
+<img src="mfc_speed_2_1.png" width="50%" height="50%">
 
 * [탐색기에서 Drag & Drop된 파일 정보 사용하기 - 1](mfc_Drag_Drop_1)
 
