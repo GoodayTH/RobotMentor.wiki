@@ -1,4 +1,4 @@
-* [소스코드]()
+* [소스코드](https://github.com/GoodayTH/MFC_Binary_View_2)
 
 ---
 
@@ -11,4 +11,9 @@
 > 나만의 컨트롤로 해결을 해 보자.
 
 ---
+
+<img src="mfc_binary_view_2_2.png" width="50%" height="50%">
+
+<img src="mfc_binary_view_2_3.png" width="50%" height="50%">
+
 
