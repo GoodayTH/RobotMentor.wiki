@@ -20,6 +20,8 @@
 
 <img src="win32_step_6_1.png" width="50%" height="50%">
 
-* [Windows 데스크톱 응용 프로그래밍 Step 7](win32_step_7) : 
+* [Windows 데스크톱 응용 프로그래밍 Step 7](win32_step_7) : 마우스클릭시 모니터화면을 복사해오고 싶다.
+
+> 추가. WM_CREATE, BitBlt 이용법
 
 <img src="win32_step_7_1.png" width="50%" height="50%">
