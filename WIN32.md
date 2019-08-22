@@ -16,6 +16,10 @@
 
 <img src="win32_step_5_1.png" width="50%" height="50%">
 
-* [Windows 데스크톱 응용 프로그래밍 Step 6](win32_step_6) : 
+* [Windows 데스크톱 응용 프로그래밍 Step 6](win32_step_6) : 네모 마우스클릭으로 움직이기
 
 <img src="win32_step_6_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 7](win32_step_7) : 
+
+<img src="win32_step_7_1.png" width="50%" height="50%">
