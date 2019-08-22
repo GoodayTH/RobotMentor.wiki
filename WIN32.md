@@ -25,3 +25,7 @@
 > 추가. WM_CREATE, BitBlt 이용법
 
 <img src="win32_step_7_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 8](win32_step_8) : 
+
+> 직접 DC를 만들어 사용(CreateDC, CreateCompatableDC), GetWindowRect, ValidateRect
