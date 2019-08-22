@@ -11,3 +11,11 @@
 * [Windows 데스크톱 응용 프로그래밍 Step 4](win32_step_4) : 마우스를 클릭한 상태에서 이동하면 계속 그려지게 만들기
 
 <img src="win32_step_4_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 5](win32_step_5) : WM_PAINT 이용법
+
+<img src="win32_step_5_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 6](win32_step_6) : 
+
+<img src="win32_step_6_1.png" width="50%" height="50%">
