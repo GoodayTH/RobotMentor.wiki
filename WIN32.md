@@ -47,3 +47,9 @@
 <img src="win32_step_10_2.png" width="50%" height="50%">
 
 <img src="win32_step_10_3.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 11](win32_step_11) : GDI Object를 좀 더 편하게 사용하기 위한 방법 (오목 예제 만들기)
+
+> SetDCBrushColor, SetDCPenColor에 대해서
+
+<img src="win32_step_11_1.png" width="50%" height="50%">
