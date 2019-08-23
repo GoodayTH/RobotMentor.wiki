@@ -29,3 +29,11 @@
 * [Windows 데스크톱 응용 프로그래밍 Step 8](win32_step_8) : 
 
 > 직접 DC를 만들어 사용(CreateDC, CreateCompatableDC), GetWindowRect, ValidateRect
+
+* [Windows 데스크톱 응용 프로그래밍 Step 9](win32_step_9) : 파란네모 그리기, 선 여러 종류로 출력해보기
+
+> selectobject 에 대해서, CreatePen에 대해서
+
+<img src="win32_step_9_1.png" width="50%" height="50%">
+
+<img src="win32_step_9_2.png" width="50%" height="50%">
