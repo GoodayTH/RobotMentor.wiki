@@ -37,3 +37,13 @@
 <img src="win32_step_9_1.png" width="50%" height="50%">
 
 <img src="win32_step_9_2.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 10](win32_step_10) : 
+
+> GetStockObject에 대해서, CreateSolidBrush에 대해서, CreateHatchBrush에 대해서
+
+<img src="win32_step_10_1.png" width="50%" height="50%">
+
+<img src="win32_step_10_2.png" width="50%" height="50%">
+
+<img src="win32_step_10_3.png" width="50%" height="50%">
