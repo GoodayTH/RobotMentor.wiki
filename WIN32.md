@@ -53,3 +53,7 @@
 > SetDCBrushColor, SetDCPenColor에 대해서
 
 <img src="win32_step_11_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 12](win32_step_12) : 마우스 클릭으로 네모 색칠하기
+
+<img src="win32_step_12_1.png" width="50%" height="50%">
