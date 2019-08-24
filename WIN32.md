@@ -65,3 +65,7 @@
 * [Windows 데스크톱 응용 프로그래밍 Step 14](win32_step_14) : 오목 그리기 예제
 
 <img src="win32_step_14_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 15](win32_step_15) : TextOut, DrawText
+
+<img src="win32_step_15_1.png" width="50%" height="50%">
