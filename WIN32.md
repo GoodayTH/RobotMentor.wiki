@@ -57,3 +57,7 @@
 * [Windows 데스크톱 응용 프로그래밍 Step 12](win32_step_12) : 마우스 클릭으로 네모 색칠하기
 
 <img src="win32_step_12_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 13](win32_step_13) : 각 사각형이 자신의 클릭상태를 기억하도록 수정한다.(+ 코드 간단화)
+
+<img src="win32_step_13_1.png" width="50%" height="50%">
