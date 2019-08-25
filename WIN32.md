@@ -93,3 +93,7 @@
 * [Windows 데스크톱 응용 프로그래밍 Step 20](win32_step_20) : 윈도우 메시지를 이용하여 메모장에 글 입력하기
 
 <img src="win32_step_20_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 21](win32_step_21) : 카톡방에 메시지 보내기
+
+<img src="win32_step_21_1.png" width="50%" height="50%">
