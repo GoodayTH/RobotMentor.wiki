@@ -75,3 +75,7 @@
 > Timer에 대해서, 
 
 <img src="win32_step_16_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 17](win32_step_17) : Timer를 이용하여 디지털 시계만들기
+
+<img src="win32_step_17_1.png" width="50%" height="50%">
