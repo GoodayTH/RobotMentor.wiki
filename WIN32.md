@@ -83,3 +83,9 @@
 * [Windows 데스크톱 응용 프로그래밍 Step 18](win32_step_18) : Timer를 이용하여 100개의 원을 그리고 축소하기
 
 <img src="win32_step_18_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 19](win32_step_19) : 18번 예제 화면 깜빡임 제거
+
+> CreateCompatibleDC, BitBlt에 대해서
+
+<img src="win32_step_19_1.png" width="50%" height="50%">
