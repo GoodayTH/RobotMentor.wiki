@@ -101,3 +101,7 @@
 * [Windows 데스크톱 응용 프로그래밍 Step 22](win32_step_22) : 에디트 텍스트로 메시지를 적고 전송버튼으로 카톡메시지 보내기
 
 <img src="win32_step_22_1.png" width="50%" height="50%">
+
+* [Windows 데스크톱 응용 프로그래밍 Step 22](win32_step_23) : 여러 카톡방에 동시에 전송
+
+<img src="win32_step_23_1.png" width="50%" height="50%">

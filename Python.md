@@ -8,3 +8,9 @@
 ### 활용기
 
 * [PyCharm으로 Graph그리기](python_pycharm_graph) : Pandas 이용 GPS데이터 추출하기
+
+---
+
+### Pandas 정리
+
+> [유투부](https://www.youtube.com/watch?v=pFXipjh0ghw&list=PLVNY1HnUlO26Igldy2Q6Nb2LZbpQWTyle)
