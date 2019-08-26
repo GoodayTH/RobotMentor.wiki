@@ -2,6 +2,10 @@
 * [참고사이트2(예쁘게 그리는법)](https://datascienceschool.net/view-notebook/d0b1637803754bb083b5722c9f2209d0/)
 * [참고사이트3(데이터 추출)](https://godoftyping.wordpress.com/2018/08/15/python-pandas%EC%97%90%EC%84%9C-csv-%ED%8C%8C%EC%9D%BC-%EC%9D%BD%EA%B8%B0-%EC%93%B0%EA%B8%B0/)
 * [참고사이트4(데이터 추출2)](https://thinkwarelab.wordpress.com/2016/08/17/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D%EC%97%90-pandas%EC%99%80-matplotlib-%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0/)
+* [contains vs match](https://davidhamann.de/2017/06/26/pandas-select-elements-by-string/)
+* [pandas 특정데이터 선택](https://stickie.tistory.com/80)
+* [pandas function 사용](https://code-examples.net/ko/q/f27a5e)
+* [DataFrame column명 부분수정](https://ldgeao99.tistory.com/m/entry/pandasDataframe-%E2%80%93-2%ED%8E%B8-column%EB%AA%85%EA%B0%92-%EC%88%98%EC%A0%95%EB%B0%A9%EB%B2%95?category=820980)
 
 ---
 
@@ -30,7 +34,7 @@
 
 ### 사전 사항
 
-> 예제파일은 다음 두 개를 이용 [mtcars.csv](mtcars.csv), [csv_exam.csv](csv_exam.csv), [split.csv](split.csv)
+> 예제파일은 다음 두 개를 이용 [mtcars.csv](mtcars.csv), [csv_exam.csv](csv_exam.csv), [split.csv](split.csv), [gpgga_exam.csv](gpgga_exam.csv)
 
 ---
 
@@ -260,3 +264,49 @@ print('split\n', split)
 ---
 
 ### 실전 GPS데이터 파싱하기
+
+> [gpgga_exam.csv](gpgga_exam.csv)를 사용하면 됨
+
+```python
+# 기본적 import
+from pandas.io.parsers import read_csv
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df = read_csv('gpgga_exam.csv', names=['gps_raw_data'])
+# csv파일을 읽어온다.
+
+split = df.gps_raw_data.str.split(',', expand=True )
+# ',' 문자 단위로 나눈다.
+
+split.columns = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19']
+# Q. column을 이런식으로 다 적어 줘야하는지?
+
+split1 = split[split['0'].str.contains('GPGGA')]
+# split '0'열에 GPGGA라는 문자가 있다면 split1으로 넣는다.
+
+split2 = split1.loc[:, ['2', '4']]
+# split1의 '2', '4'열을 split2로 넣는다.
+
+split2['2'] = pd.to_numeric(split2['2'])
+split2['4'] = pd.to_numeric(split2['4'])
+# split2의 '2', '4'열의 자료형을 변경한다.
+
+split2['2'] = split2['2'].sub(3700, fill_value=0)
+split2['4'] = split2['4'].sub(12700, fill_value=0)
+split2['2'] = split2['2'].div(60, fill_value=0)
+split2['4'] = split2['4'].div(60, fill_value=0)
+split2['2'] = split2['2'].add(37, fill_value=0)
+split2['4'] = split2['4'].add(127, fill_value=0)
+
+# 결과 출력
+print('split2\n', split2)
+```
+
+> ```
+> split2
+>              2          4
+> 8   37.583465  127.02741
+> 14  37.600132  127.02741
+> 15  37.616798  127.02741
+> ```
