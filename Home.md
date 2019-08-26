@@ -15,6 +15,7 @@
 * [C++](CPP)
 * [MFC](MFC)
 * [WIN32](WIN32)
+* [Python](Python)
 * [ROS(Robot Operating System)](ROS)
 * [STM32](STM32)
 * [Qt](Qt)
