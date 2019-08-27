@@ -26,6 +26,9 @@
 * [Pandas_7](python_pandas_7) : (중요) 행, 열 선택, 연산, 함수적용, 필터링(파싱), DataFrame 합치기
 * [Pandas_8](python_pandas_8) : 데이터 그룹 만들기
 * [Pandas_9](python_pandas_9) : 중복데이터 삭제하기
+* [Pandas_10](python_pandas_10) : Nan 찾아서 다른값으로 변경
+* [Pandas_11](python_pandas_11) : Apply 함수(데이터파싱) 심층 학습
+* [Pandas_12](python_pandas_12) : 
 
 ---
 
