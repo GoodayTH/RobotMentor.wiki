@@ -23,6 +23,12 @@
 
 ---
 
+### matplotlib
+
+> * [참고사이트](https://datascienceschool.net/view-notebook/d0b1637803754bb083b5722c9f2209d0/)
+
+---
+
 ### pyserial(python serial 통신)
 
 * [pyserial](python_pyserial) : pyserial 을 통한 수신부 구현
