@@ -14,12 +14,18 @@
 ### Pandas 정리
 
 > * [유투부 강의](https://www.youtube.com/watch?v=pFXipjh0ghw&list=PLVNY1HnUlO26Igldy2Q6Nb2LZbpQWTyle)
+>
+> * [필기된 Git](https://github.com/minsuk-heo/pandas/blob/master/Pandas_Cheatsheet.ipynb)
 
 * [Pandas_1](python_panda_1) : 팬더스, 데이터프레임(Dataframe), 시리즈(Series)의 정의
 * [Pandas_2](python_pandas_2) : 데이터(csv, txt 등)를 불러오는 방법
 * [Pandas_3](python_pandas_3) : DataFrame 만들고 데이터 넣기(Dictionary, list)
 * [Pandas_4](python_pandas_4) : DataFrame을 파일에 저장하기
 * [Pandas_5](python_pandas_5) : 행, 열 선택
+* [Pandas_6](python_pandas_6) : 행, 열 삭제
+* [Pandas_7](python_pandas_7) : (중요) 행, 열 선택, 연산, 함수적용, 필터링(파싱), DataFrame 합치기
+* [Pandas_8](python_pandas_8) : 데이터 그룹 만들기
+* [Pandas_9](python_pandas_9) : 중복데이터 삭제하기
 
 ---
 
