@@ -261,6 +261,32 @@ print('split\n', split)
 
 ### 그래프 그리기
 
+```python
+from pandas.io.parsers import read_csv
+import matplotlib.pyplot as plt
+
+df = read_csv('mtcars.csv')
+
+# 자동차 배기량(disp)과 연비(mpg)의 상관 관계 산점도 그래프
+plt.scatter(df.disp, df.mpg)
+plt.xlabel('disp')
+plt.ylabel('mpg')
+plt.show()
+
+# 자동차의 무게(wt)와 연비(mpg)의 산점도 그래프
+#plt.scatter(df.wt, df.mpg)
+plt.plot(df.wt,df.mpg,'rs--')
+plt.xlabel('weight')
+plt.ylabel('miles per gallon')
+plt.grid()
+plt.savefig('wt-mpg.png')
+plt.show()
+```
+
+<img src="python_pycharm_graph_1.png" width="50%" height="50%">
+
+<img src="python_pycharm_graph_2.png" width="50%" height="50%">
+
 ---
 
 ### 실전 GPS데이터 파싱하기

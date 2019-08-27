@@ -13,10 +13,50 @@
 
 ### Pandas 정리
 
-> [유투부](https://www.youtube.com/watch?v=pFXipjh0ghw&list=PLVNY1HnUlO26Igldy2Q6Nb2LZbpQWTyle)
+> * [유투부 강의](https://www.youtube.com/watch?v=pFXipjh0ghw&list=PLVNY1HnUlO26Igldy2Q6Nb2LZbpQWTyle)
 
 * [Pandas_1](python_panda_1) : 팬더스, 데이터프레임(Dataframe), 시리즈(Series)의 정의
 * [Pandas_2](python_pandas_2) : 데이터(csv, txt 등)를 불러오는 방법
 * [Pandas_3](python_pandas_3) : DataFrame 만들고 데이터 넣기(Dictionary, list)
 * [Pandas_4](python_pandas_4) : DataFrame을 파일에 저장하기
 * [Pandas_5](python_pandas_5) : 행, 열 선택
+
+---
+
+### pyserial(python serial 통신)
+
+* [pyserial](python_pyserial) : pyserial 을 통한 수신부 구현
+
+---
+
+### pyQt
+
+> * [유투부 강의](https://www.youtube.com/watch?v=LYu5x339USM&list=PLh665u8WZRR1d1hhLuZQThLhZbaOE5Whf)
+
+---
+
+### Python 함수 정리 : 생활코딩 python 강의
+
+> * [유투부 강의](https://opentutorials.org/course/1750)
+
+* [Python_fn_1](python_fn_1) : 실행하기, 대화형 모드, 파일모드 의 차이점?
+* [Python_fn_2](python_fn_2) : 내용없음
+* [Python_fn_3](python_fn_3) : 사칙연산, 반올림, 내림, 제곱 등 처리방법
+* [Python_fn_4](python_fn_4) : 문자 및 문자열 표현방법
+* [Python_fn_5](python_fn_5) : 변수의 정의
+* [Python_fn_6](python_fn_6) : 내용없음
+* [Python_fn_7](python_fn_7) : 비교연산자
+* [Python_fn_8](python_fn_8) : 조건문
+* [Python_fn_9](python_fn_9) : 문자 입력과 출력
+* [Python_fn_10](python_fn_10) : 조건문2
+* [Python_fn_11](python_fn_11) : 참고하면 좋을 사이트
+* [Python_fn_12](python_fn_12) : 주석처리 방법
+* [Python_fn_13](python_fn_13) : 데이터 타입, 리스트, 컨테이너
+* [Python_fn_14](python_fn_14) : 설명서 보는법
+* [Python_fn_15](python_fn_15) : 반복문
+* [Python_fn_16](python_fn_16) : 함수만들기
+* [Python_fn_17](python_fn_17) : 모듈사용하기
+* [Python_fn_18](python_fn_18) : Class 만들기 및 사용하기
+* [Python_fn_18_2](python_fn_18_2) : Class내 변수 사용하기
+* [Python_fn_19](python_fn_19) : 상속 사용하기
+* [Python_fn_20](python_fn_20) : 클래스 멤버
