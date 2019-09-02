@@ -54,6 +54,11 @@
 * [PyQt_4](PyQt_4) : Button 클릭 처리
 * [PyQt_5](PyQt_5) : lambda를 이용하여 공통 함수 만들기
 * [PyQt_6](PyQt_6) : 사칙연산 처리
+* [PyQt_7](PyQt_7) : designer에서 stylesheet 변경하기
+
+> `Ctrl+d` : 같은 줄 복사
+>
+> `Alt+j` : 커서 복사
 
 ---
 
