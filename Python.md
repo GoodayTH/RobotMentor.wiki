@@ -48,6 +48,8 @@
 
 > * [유투부 강의](https://www.youtube.com/watch?v=LYu5x339USM&list=PLh665u8WZRR1d1hhLuZQThLhZbaOE5Whf)
 
+* [PyQt_1](PyQt_1) : Python, PyCharm, PyQt 설치
+
 ---
 
 ### Python 함수 정리 : 생활코딩 python 강의
