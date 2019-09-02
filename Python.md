@@ -49,6 +49,8 @@
 > * [유투부 강의](https://www.youtube.com/watch?v=LYu5x339USM&list=PLh665u8WZRR1d1hhLuZQThLhZbaOE5Whf)
 
 * [PyQt_1](PyQt_1) : Python, PyCharm, PyQt 설치
+* [PyQt_2](PyQt_2) : Qt 빈 프로젝트 실행해보기
+* [PyQt_3](PyQt_3) : 
 
 ---
 
