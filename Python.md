@@ -53,6 +53,7 @@
 * [PyQt_3](PyQt_3) : 간단한 UI 생성 및 Qt Designer.exe 사용기
 * [PyQt_4](PyQt_4) : Button 클릭 처리
 * [PyQt_5](PyQt_5) : lambda를 이용하여 공통 함수 만들기
+* [PyQt_6](PyQt_6) : 사칙연산 처리
 
 ---
 
