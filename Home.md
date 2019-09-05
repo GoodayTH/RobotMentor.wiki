@@ -26,6 +26,7 @@
 * [Design Pattern](Design_Pattern)
 * [Virtual Machine](VM)
 * [모두를 위한 딥러닝 정리](DeepLearning)
+* [Video 처리](Video)
 * [책 정리](#Book)
 * [Others](#Others)
 
