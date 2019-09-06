@@ -401,6 +401,13 @@ while(ptr != NULL) {
 // C++
 std::string cppstr1 = "hello cpp";
 std::string cppresult = cppstr1.substr(0, cppstr.find(' '));    // hello
+// Or
+string s = "C++ is an impressive language";
+string::size_type pos = s.find_first_of(" .");
+
+while(pos != string::npos) {
+  pos = s.find_first_of(" .", pos + 1);
+}
 ```
 
 ---
