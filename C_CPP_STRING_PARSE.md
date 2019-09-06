@@ -315,10 +315,8 @@ if(cppstr1.compare(cppstr2) < 0)
 char cstr[100] = "12345e67890";
 char findc = 'e';
 char *result_cstr;
-int n;
 
 if (result_cstr = index(cstr,findc)) {
-    n = strlen(result_cstr + 1) + 1;
     *result_cstr = ' ';
 }
 
