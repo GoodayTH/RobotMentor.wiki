@@ -2,7 +2,9 @@
 
 > 정리 중
 
-* [C/C++ 스타일 문자열 파싱 정리](C_CPP_STRING_PARSE)
+- [ ] 테스트
+
+*  [C/C++ 스타일 문자열 파싱 정리](C_CPP_STRING_PARSE)
 * [char* to string] : `std::string Str = std::string(char);`
 * [자료형 변환](cpp_Change_data) :
 * [C 스타일 문자열 가르기](cpp_strtok) : `strtok()`

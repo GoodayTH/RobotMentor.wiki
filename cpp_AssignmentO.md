@@ -1,8 +1,4 @@
-AssignmentOperator
-===
-
 ```c
-
 class collar;
 class dog {
     collar* pCollar;
@@ -17,12 +13,9 @@ class dog {
         return *this;
     }
 }
-
 ```
 
-
 ```c
-
 class dog {
     collar* pCollar;
     dog& operator=(const dog& rhs) {
@@ -30,5 +23,4 @@ class dog {
         return *this;
     }
 }
-
 ```
