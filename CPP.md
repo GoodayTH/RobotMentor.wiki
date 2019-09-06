@@ -1,16 +1,11 @@
 #### Code Example
 
+> 정리 중
+
 * [C/C++ 스타일 문자열 파싱 정리](C_CPP_STRING_PARSE)
-
----
-
-* C/Cpp 함수사용법
-    * [char* to string] : 
-    `std::string Str = std::string(char);`
-    * [자료형 변환](cpp_Change_data) :
-    ```c
-    ```
-    * [C 스타일 문자열 가르기](cpp_strtok) : `strtok()`
+* [char* to string] : `std::string Str = std::string(char);`
+* [자료형 변환](cpp_Change_data) :
+* [C 스타일 문자열 가르기](cpp_strtok) : `strtok()`
     ```c
     char s1[30] = "The Little Prince";
     char* ptr = strok(s1, " ");
@@ -19,25 +14,21 @@
         ptr = strtok(NULL, " ");
     }
     ```
-* Coding Rules
-    * [함수의 입출력 코딩표준](cpp_in_out_fn)
-    * [클래스 생성자 예시](cpp_class_fn)
-    * 배열 메모리 소멸시 주의 사항 : `delete[] Array;`
-    * [상속의 clone 함수 예시](cpp_clone)
-    * [Virtual Destructor](cpp_VD)
-    * [Interface](cpp_Interface) : 선언과 구현을 분리해보자
-* 통신
-    * [TCP Send/Receive 설명 및 코드 예시](TCPSendRecv)
-    * [UART 코드 예시](cpp_uart)
-* Function으로 구현
-    * [CSV 파일 생성 fn](cpp_make_csv)
-    * [진수변환 : 10 to 2](cpp_10_2)
-    * [진수변환 : 2 to 10](cpp_2_10)
-    * [현재시간받기](cpp_recvtime)
-    * [Linux shell ctrl+c 막기](cpp_ctrl_c)
-    * [위/경도 거리 구하기](cpp_lat_lon_distance)
+* [함수의 입출력 코딩표준](cpp_in_out_fn)
+* [클래스 생성자 예시](cpp_class_fn)
+* 배열 메모리 소멸시 주의 사항 : `delete[] Array;`
+* [상속의 clone 함수 예시](cpp_clone)
+* [Virtual Destructor](cpp_VD)
+* [Interface](cpp_Interface) : 선언과 구현을 분리해보자
+* [TCP Send/Receive 설명 및 코드 예시](TCPSendRecv)
+* [UART 코드 예시](cpp_uart)
+* [CSV 파일 생성 fn](cpp_make_csv)
+* [진수변환 : 10 to 2](cpp_10_2)
+* [진수변환 : 2 to 10](cpp_2_10)
+* [현재시간받기](cpp_recvtime)
+* [Linux shell ctrl+c 막기](cpp_ctrl_c)
+* [위/경도 거리 구하기](cpp_lat_lon_distance)
 * [delegate](cpp_delegate) : 왜쓰는진 잘;;;
-
 * [알아두면 좋은 것...](cpp_readable)
 
 #### A
@@ -45,19 +36,19 @@
 * [복사대입연산자(AssignmentOperator)](cpp_AssignmentO)
 * [(C++11) auto](cpp_auto)
 
-```c
-// 1. 반복자
-for(auto it = v.begin(); it != v.end(); ++it)
-{
-    // do
-}
+    ```c
+    // 1. 반복자
+    for(auto it = v.begin(); it != v.end(); ++it)
+    {
+        // do
+    }
 
-// 2. 템플릿 받기
-MyArray<int>* a = new MyArray<int>(10);
+    // 2. 템플릿 받기
+    MyArray<int>* a = new MyArray<int>(10);
 
-// 아는걸 또 적고 싶지는 않아
-auto* a = new MyArray<int>(10);
-```
+    // 아는걸 또 적고 싶지는 않아
+    auto* a = new MyArray<int>(10);
+    ```
 
 * [(C++11) array](cpp_array)
 

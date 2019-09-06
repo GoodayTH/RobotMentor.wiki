@@ -1,5 +1,6 @@
-changeDataType
-===
+* [참고사이트](https://espada4897.wordpress.com/2014/12/23/lpstr%EA%B3%BC-lpctstr%EC%97%90-%EA%B4%80%ED%95%B4%EC%84%9C/)
+
+---
 
 ```c
 // LPSTR, LPCSTR, LPTSTR, LPCTSTR, LPWSTR, LPCWSTR
@@ -30,5 +31,3 @@ _wtof = CString to double
 atoi
 atof
 ```
-
-* [참고사이트](https://espada4897.wordpress.com/2014/12/23/lpstr%EA%B3%BC-lpctstr%EC%97%90-%EA%B4%80%ED%95%B4%EC%84%9C/)
