@@ -133,7 +133,13 @@ char cstr[] = "A Garden Diary";
 char find_str[] = "den";
 char * result_char = strstr(cstr, find_str);
 
-cout << result_char;
+if(result_char != NULL) {
+  cout << result_char;
+}
+else {
+  cout << "Can't find";
+}
+
 // den Diary
 
 // C++
@@ -142,6 +148,9 @@ std::string cppstr = "hello cpp";
 std::size_t found = cppstr.find(search_str);
 if(found != string::npos) {
     // world!라는 문자열을 찾았을 경우
+}
+else {
+  cout << Can't find";
 }
 ```
 
