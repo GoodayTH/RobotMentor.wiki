@@ -8,10 +8,10 @@
 >
 > pyqt5, pyqt5-tools 다운
 
-<img src="PyQt_1_1.png" >
+<img src="PyQt_1_1.png">
 
-<img src="PyQt_1_2.png" width="50%" height="50%">
+<img src="PyQt_1_2.png">
 
-<img src="PyQt_1_3.png" width="50%" height="50%">
+<img src="PyQt_1_3.png">
 
 * [Form 파일](Python_Qt_Form.zip)
