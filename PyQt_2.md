@@ -6,7 +6,7 @@
 >
 > _codeEample의 basics.py를 module에 FC_main으로 복사
 
-<img src="PyQt_2_1.png" width="50%" height="50%">
+<img src="PyQt_2_1.png">
 
 ```python
 # -*- coding: utf-8 -*-

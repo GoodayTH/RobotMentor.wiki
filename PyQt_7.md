@@ -7,7 +7,7 @@
 
 > 우선 디자인 잡는 방법 -> 유투부2, 유투부3 참조
 
-<img src="PyQt_7_1.png" width="50%" height="50%">
+<img src="PyQt_7_1.png">
 
 ```python
 

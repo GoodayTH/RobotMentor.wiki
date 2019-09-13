@@ -4,7 +4,7 @@
 
 ---
 
-<img src="PyQt_6_1.png" width="50%" height="50%">
+<img src="PyQt_6_1.png">
 
 ```python
 # -*- coding: utf-8 -*-

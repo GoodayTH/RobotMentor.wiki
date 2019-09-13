@@ -36,11 +36,13 @@ app.exec_()
 
 > `C:\Users\Kimtaehyung\PycharmProjects\untitled\venv\Lib\site-packages\pyqt5_tools\Qt\bin`내의 designer.exe를 실행하자
 
-<img src="PyQt_3_1.png" width="50%" height="50%">
+<img src="PyQt_3_1.png">
 
-> 간단하게 다이얼로그를 꾸민 뒤 Ctrl+r 을 누른다.
+> New Form에서 Dialog without Buttons를 로 만든다.
+>
+> 간단하게 다이얼로그를 꾸민 뒤 Ctrl+r 을 누르면 꾸민 다이얼로그의 화면을 실제로 볼 수 있다.
 
-<img src="PyQt_3_2.png" width="50%" height="50%">
+<img src="PyQt_3_2.png">
 
 > 저장한 다이얼로그를 `FC\_uiFiles\` 내에 `calculator.ui`로 저장한다.
 

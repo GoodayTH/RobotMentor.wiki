@@ -7,7 +7,7 @@
 >
 > _codeExample의 basics.py를 modules로 main.py 복사
 
-<img src="PyQt_8_1.png" width="50%" height="50%">
+<img src="PyQt_8_1.png">
 
 ```python
 # -*- coding: utf-8 -*-
