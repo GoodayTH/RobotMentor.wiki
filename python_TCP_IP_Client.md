@@ -1,4 +1,4 @@
-* [참고사이트](https://gitee.com/dloveff/PyQt-tcp-client)
+* [참고사이트](https://github.com/Wangler2333/tcp_udp_web_tools-pyqt5)
 
 
 ---
