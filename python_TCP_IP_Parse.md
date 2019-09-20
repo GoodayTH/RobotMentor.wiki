@@ -1,12 +1,15 @@
 ### 프로젝트 정보
 
 * 제작시작일 : 19.09.20
+* 제작종료일 : ~
 * 언어 : Python
 * IDE : Pycharm2019.01.01(Community)
 * 라이브러리 : PyQt5 
 * GitHub 주소 : https://github.com/GoodayTH/python_tcp_udp_parse
 
 ---
+
+### 프로젝트 계획
 
 ![이미지](python_TCP_IP_Parse_Image.png)
 
@@ -22,3 +25,4 @@
 
 ---
 
+### 핵심코드
