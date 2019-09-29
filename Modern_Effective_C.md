@@ -24,6 +24,10 @@
 * [New String Literals](#New-String-Literals)
 * [lambda function](#lambda-function)
 
+## Effective Modern C++
+
+* [Rvalue Reference](#Rvalue-Reference)
+
 ---
 
 ### Initializer list
@@ -357,3 +361,87 @@ int main() {
     // Note : [&] tells compiler that we want variable capture(lambda can access local variable)
 }
 ```
+
+---
+
+### Rvalue Reference
+
+1. Moving semantics
+2. Perfect forwarding
+
+```c
+// What is rvalue reference?
+int main() {
+    int a = 5;
+    // a is a lvalue
+    int& b = a;
+    // b is a lvalue reference
+
+    int&& c;
+    // c is a rvalue reference
+}
+```
+
+```c
+void printInt(int& i) {cout << "lvalue reference: " << i << endl;}
+void printInt(int&& i) {cout << "rvalue reference: " << i << endl;}
+
+int a = 5;
+printInt(a);        // Call lvalue reference : printInt(int& i)
+printInt(5);        // Call rvalue reference : printInt(int&& i)
+```
+
+```c
+class boVector {
+    int size;
+    double * arr_;
+public:
+    boVector(const boVector& rhs) {
+        size = rhs.size;
+        arr_ = new double[size];
+        for(int i = 0; i < size; i++) { arr_[i] = rhs.arr_[i]; }
+    }
+    ~boVector() {delete arr_;}
+};
+
+void foo(boVector v);
+void foo_by_ref(boVector& v);
+
+boVector createBoVector();  // Creates a boVector
+
+void main() {
+    boVector reuseable = createBoVector();
+    foo(resuable);
+    // Copy constructor가 호출된다.
+
+    foo_by_ref(createBoVector());
+    // createBoVector()의 리턴은 r-value이다.
+    // Move constructor가 호출된다.
+    // r-value용 constructor가 필요하다.
+}
+```
+
+```c
+class boVector {
+    int size;
+    double * arr_;
+public:
+    boVector(const boVector& rhs) {
+        size = rhs.size;
+        arr_ = new double[size];
+        for(int i = 0; i < size; i++) { arr_[i] = rhs.arr_[i]; }
+    }
+    boVector(const boVector&& rhs) {    // Move constructor
+        size = rhs.size;
+        arr_ = rhs.arr_;
+        rhs.arr_ = nullptr;
+    }
+    ~boVector() {delete arr_;}
+};
+```
+
+> 이렇게 하는 이유는 잘 생각해보면 알지만
+>
+> l-value 복사는 매번 메모리를 재 할당하며 자원의 소모가 있는 반면 r-value 복사는 메모리를 재 할당하지 않고 재활용하기에 자원의 소모가 덜 하다.
+
+---
