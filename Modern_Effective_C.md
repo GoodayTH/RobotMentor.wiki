@@ -16,6 +16,13 @@
 * [enum class](#enum-class)
 * [static_assert](#static_assert)
 * [Delegating Constructor](#Delegating-Constructor)
+* [Override (for virtual function)](#Override-(for-virtual-function))
+* [final](#final)
+* [Compiler Generated Default Constructor](#Compiler-Generated-Default-Constructor)
+* [delete](#delete)
+* [constexpr](#constexpr)
+* [New String Literals](#New-String-Literals)
+* [lambda function](#lambda-function)
 
 ---
 
@@ -170,4 +177,183 @@ public:
     dog() { ... }
     dog(int a) : dog() { doOtherTings(); }
 };
+```
+
+---
+
+### Override (for virtual function)
+
+```c
+// C++ 03
+class dog {
+    virtual void fn_A(int);
+    virtual void fn_B() const;
+};
+
+class yellowdog : public dog {
+    virtual void fn_A(float);      // 새로운 함수가 생성됨
+    virtual void fn_B();           // 역시 새로운 함수가 생성됨
+};
+```
+
+```c
+// C++ 11
+class dog {
+    virtual void fn_A(int);
+    virtual void fn_B() const;
+    void fn_C();
+};
+
+class yellowdog : public dog {
+    virtual void fn_A(float) override;      // Error(no function to override)
+    virtual void fn_B() override;           // Error
+    void fn_C() override;                   // Error
+};
+```
+
+---
+
+### final
+
+```c
+class dog final {
+    // no class can be derived from dog
+};
+
+class dog {
+    virtual void bark() final;
+    // No class can override bark()
+}
+```
+
+---
+
+### Compiler Generated Default Constructor
+
+```c
+// C++ 03
+class dog {
+    dog(int age) {}
+};
+
+dog d1;     // Error (compiler will not generate the default constructor)
+```
+
+```c
+// C++ 11
+class dog {
+    dog(int age);
+    dog() = defualt;
+};
+```
+
+---
+
+### delete
+
+```c
+// C++ 03
+class dog {
+    dog(int age) {}
+};
+
+dog a(2);
+dog b(3.0);     // 3.0 is converted from double to int
+a = b;          // Compiler generated assignment operator
+```
+
+```c
+// C++ 11
+class dog {
+    dog(int age) {}
+    dog(double) = delete;
+    dog& operator=(const dog&) = delete;
+};
+```
+
+---
+
+### constexpr
+
+```c
+int arr[6];
+int A() { return 3; }
+int arr[A() + 3];       // Compile Error
+
+// C++11
+constexpr int A() { return 3; }
+// Force the computation to happen at compile time.
+
+int arr[A()+3];
+// Create an array of size 6
+
+// Write faster program with constexpr
+constexpr int cubed(int x) { return x * x * x; }
+
+int y = cubes(1789);
+// computed at compile time
+```
+
+---
+
+### New String Literals
+
+```c
+// C++ 03
+char * a = "string";
+
+// C++ 11
+char * a = u8"string";       // to define an UTF-8 string
+char16_t * b = u"string";    // to define an UTF-16 string
+char32_t * c = U"string";    // to define an UTF-32 string
+char * d = R"string \\";        // to define raw string.
+```
+
+> (참고) UTF-8 : 유니코드를 위한 문자 인코딩 방식 중 하나
+>
+> 한 문자를 나타내기 위해서 1~4bytes까지를 사용
+
+> (참고2) 유니코드 vs 멀티바이트 :
+>
+> 유니코드 - 아스키 코드 뿐만 아니라 한글, 일어등을 모두 한 문자표로 표현
+>
+> 멀티바이트 - 아스키 코드 문자표에 추가하여 다른 문자표현
+>
+> * [자세한 사항은 여기로](mfc_mul_uni))
+
+---
+
+### lambda function
+
+```c
+cout << [](int x, int y{return x+y}(3,4)) << endl;
+// Output : 7
+
+auto f = [](int x, int y){return x+y;};
+cout << f(3, 4) << endl;
+// Output : 7 
+```
+
+> 함수를 매개변수로 넣을 수 있다.
+
+```c
+template<typename func>
+void filter(func f, vector<int> arr) {
+    for(auto i : arr) {
+        if(f(i))
+            cout << i << " ";
+    }
+}
+
+int main() {
+    vector<int> v = {1, 2, 3, 4, 5, 6};
+
+    filter([](int x) {return (x>3);}, v);           // Output: 4 5 6
+    filter([](int x) {return (x>2 && x<5);}, v);    // Output : 3 4
+
+    int y = 4;
+    filter([&](int x) {return (x>y);}, v);
+    // Output : 5 6
+    // Note : [&] tells compiler that we want variable capture(lambda can access local variable)
+}
 ```
