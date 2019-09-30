@@ -65,4 +65,6 @@ vcpkg.exe install glew:x64-windows
 vcpkg.exe install glfw3:x64-windows
 ```
 
-> 안될경우 다 지우고 git을 다시 clone해서 처음부터... 물론 log파일을 분석해도 된다 (능력에 따라..)
+> 빌드가 안될경우 언어팩 문제일 수 있다. 한국어 -> 영어로 변경 후 다시 해보자.
+>
+> https://github.com/microsoft/vcpkg/issues/8389
