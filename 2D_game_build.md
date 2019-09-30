@@ -68,3 +68,11 @@ vcpkg.exe install glfw3:x64-windows
 > 빌드가 안될경우 언어팩 문제일 수 있다. 한국어 -> 영어로 변경 후 다시 해보자.
 >
 > https://github.com/microsoft/vcpkg/issues/8389
+
+---
+
+### 프로젝트 빌드
+
+* GitHub 주소 : https://github.com/GoodayTH/GameDevPracticePackage
+
+> 를 빌드한다. 참고로 Windows 10 SDK가 필요하다.
