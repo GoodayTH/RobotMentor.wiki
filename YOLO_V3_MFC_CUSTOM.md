@@ -13,6 +13,8 @@
 >
 > 생성은 대화상자 기반, 생성하는거 자체는 쉽기에 생략
 
+> Darknet이 Debug 모드가 안되기에 역시 Debug 모드에서 동작하지 않는다. Release로 빌드하자.
+
 ![이미지](YOLO_V3_MFC_CUSTOM_Image_01.png)
 
 > 빌드모드를 Release/x64로 설정
