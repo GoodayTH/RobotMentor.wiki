@@ -85,6 +85,8 @@
 
 ### darknet 빌드하기
 
+* [darknet github](https://github.com/AlexeyAB/darknet/)
+
 > 우선 나의 경우 VS 2017을 사용함
 >
 > 빌드 파일은 `darknet-master\build\darknet\darknet.sln`에 있음.
@@ -133,6 +135,8 @@
 > 다운 받은 weights 파일을 `darknet-master\build\darknet\x64`내부에 넣는다.
 >
 > 나의 경우 `yolov3.weights`를 다운 받음
+
+* [weights 다운로드 홈페이지](https://github.com/AlexeyAB/darknet/) -> Pre-trained model을 보면된다.
 
 > `darknet_yolo_v3.cmd`를 실행해본다.
 
