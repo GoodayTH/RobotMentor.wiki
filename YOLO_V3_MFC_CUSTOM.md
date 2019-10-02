@@ -47,9 +47,13 @@ GPU
 
 ### 3. C/C++ -> 미리 컴파일된 헤더 -> 미리 컴파일된 헤더 사용 안 함
 
-### 4. CUDA C/C++ -> Target Machine Platform -> 64-bit(--machin 64)
+> 프로젝트 빌드종속성 -> CUDA ##.## 선택
 
-### 5. CUDA C/C++ -> Generate GPU Debug Information -> 아니요
+![이미지](YOLO_V3_MFC_CUSTOM_Image_03.png)
+
+### 4. CUDA C/C++ -> Common -> Target Machine Platform -> 64-bit(--machin 64)
+
+### 5. CUDA C/C++ -> Common -> Generate GPU Debug Information -> 아니요
 
 ### 6. 링커 -> 일반 -> 추가 라이브러리 디렉터리
 
@@ -62,7 +66,7 @@ $(cudnn)\lib\x64
 ### 7. 링커 -> 입력 -> 추가 종속성
 
 ```s
-$(Darknet)\pthreads\lib\pthreadVC2.lib
+$(Darknet)\3rdparty\pthreads\lib\pthreadVC2.lib
 cublas.lib
 curand.lib
 cudart.lib
@@ -99,25 +103,34 @@ if (h_thread != NULL) {
 ```
 
 > argc, argv를 줄 수 없기에 직접 입력
+>
+> 주의할 점은 본래 darknet에서는 strip_args를 통해서 arg를 정리하는 과정이 있지만 본 소스코드에서는 불가능하다.
+>
+> 따라서 순서를 아래와 같이 맞추어 주어야한다.
 
 ```c
 DWORD WINAPI MLThread(void* ap_data)
 {
-	int argc = 8;
-	char* argv[8];
+	int argc = 12;
+	char* argv[12];
 
 	argv[0] = "darknet.exe";
 	argv[1] = "detector";
-	argv[2] = "demo";
+	argv[2] = "test";
 	argv[3] = "cfg/coco.data";
-	argv[4] = "cfg/yolov3.cfg";
+	argv[4] = "yolov3.cfg";
 	argv[5] = "yolov3.weights";
-	argv[6] = "-c";
-	argv[7] = "0";
+	argv[6] = "dog.jpg";
+	argv[7] = "-ext_output";
+	argv[8] = "-i";
+	argv[9] = "0";
+	argv[10] = "-thresh";
+	argv[11] = "0.25";
+	
 
 	start_main(argc, argv);
 
-	return 0;
+    return 0;
 }
 ```
 
@@ -248,3 +261,19 @@ int start_main(int argc, char **argv)
     return 0;
 }
 ```
+
+---
+
+### dll파일 넣기
+
+> pthreadVC2.dll, opencv_world340.dll을 넣는다.
+
+---
+
+### 빌드테스트
+
+> cfg, data 폴더
+>
+> dog.jpg, yolov3.cfg, yolov3.weights이 있음을 꼭 확인하자.
+
+![이미지](YOLO_V3_MFC_CUSTOM_Image_04.png)
