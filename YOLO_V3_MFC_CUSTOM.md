@@ -1,5 +1,5 @@
 * [참고사이트](https://github.com/AlexeyAB/darknet/)
-* [소스코드](https://github.com/GoodayTH/YOLO_MFC_Demo)
+* [소스코드](https://github.com/GoodayTH/MFC_plus_Yolo_V3)
 
 ---
 
