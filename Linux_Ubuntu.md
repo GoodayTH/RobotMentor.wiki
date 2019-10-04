@@ -12,3 +12,4 @@
 * [VNC](Ubuntu_VNC) : 우분투판 원격접속
 * [Ubuntu Mate SSH 설정](https://yeopbox.com/%EC%9A%B0%EB%B6%84%ED%88%AC-%EB%A9%94%EC%9D%B4%ED%8A%B8-16-04-lts-ssh-%EC%9B%90%EA%B2%A9-%EC%A0%9C%EC%96%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0/)
 * [Ubuntu Screen Recoder](https://pinkwink.kr/913) : simplescreenrecorder 사용법 정리
+* [Putty 비밀번호없이 ssh 로그인](https://stove99.tistory.com/m/172)
