@@ -4,12 +4,6 @@
 
 ---
 
-### To do
-
-1. Linux dd(Data Duplicator) 테스트하기
-
----
-
 ### 목차
 
 * [C++](CPP)
