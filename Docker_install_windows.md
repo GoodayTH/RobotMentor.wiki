@@ -17,6 +17,7 @@
 * [이미지 목록 확인](#이미지-목록-확인)
 * [이미지 다운로드하기](#이미지-다운로드하기)
 * [이미지 삭제하기](#이미지-삭제하기)
+* [또 다른 방법(GUI 사용)](#또-다른-방법(GUI-사용))
 
 ---
 
@@ -158,3 +159,15 @@ $ docker pull ubuntu:14.04
 ```s
 $ docker rmi ubuntu:14.04
 ```
+
+---
+
+### 또 다른 방법(GUI 사용)
+
+![이미지](Docker_install_windows_Image_15.png)
+
+> Kiternatic 다운로드 후 실행
+
+![이미지](Docker_install_windows_Image_16.png)
+
+> Kiternatic를 통해서도 컨테이너를 실행할 수 있다.
