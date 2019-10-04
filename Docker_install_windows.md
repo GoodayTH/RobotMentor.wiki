@@ -1,6 +1,7 @@
 * [참고사이트 - 이론](https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html)
 * [참고사이트 - 설치 및 실행](https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html)
 * [참고사이트 - 이미지를 만들고 배포](https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html)
+* [Docker 무작정 따라하기](https://www.slideshare.net/pyrasis/docker-fordummies-44424016)
 
 ---
 
@@ -8,7 +9,9 @@
 
 * [Docker windows 설치](#Docker-windows-설치)
 * [Docker ubuntu 16.04 container 올리기](#Docker-ubuntu-16.04-container-올리기)
+* [이미지 검색](#이미지-검색)
 * [컨테이너 목록 확인하기](#컨테이너-목록-확인하기)
+* [실행중인 컨테이너 접속](#실행중인-컨테이너-접속)
 * [컨테이너 중지하기](#컨테이너-중지하기)
 * [컨테이너 제거하기](#컨테이너-제거하기)
 * [이미지 목록 확인](#이미지-목록-확인)
@@ -56,7 +59,19 @@ $ docker run ubuntu:16.04
 $ docker run --rm -it ubuntu:16.04 /bin/bash
 ```
 
+> /bin/bash로 실행되었기에 실행 파일을 중지하면 컨테이너가 stop된다.
+
 ![이미지](Docker_install_windows_Image_06.png)
+
+---
+
+### 이미지 검색
+
+```s
+$ docker search ubuntu
+```
+
+![이미지](Docker_install_windows_Image_14.png)
 
 ---
 
@@ -67,6 +82,18 @@ $ docker ps -a
 ```
 
 ![이미지](Docker_install_windows_Image_07.png)
+
+---
+
+### 실행중인 컨테이너 접속
+
+```s
+$ docker attach ${container name or ID}
+```
+
+> bash shell에서는 exit 혹은 Ctrl+d를 입력하면 컨테이너 정지
+>
+> Ctrl+p, Ctrl+q를 차례대로 입력하면 컨테이너를 정지하지 않고 빠져나온다.
 
 ---
 
