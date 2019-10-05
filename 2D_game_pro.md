@@ -7,3 +7,4 @@
 ### 구현
 
 * [회전하는 별 구현](2D_game_Rotate_Star)
+* [상속으로 깔끔한 코드 구현](2D_game_Inherit)
