@@ -410,6 +410,31 @@ while(pos != string::npos) {
 }
 ```
 
+```c
+// C++
+#include <iostream>
+#include <string>
+#include <sstream>
+using namespace std;
+ 
+int main() {
+	// your code goes here
+	string s = "1 2 3 4 5";
+	istringstream iss(s);
+ 
+	do
+	{
+		string sub;
+		iss >> sub;
+		cout << sub << endl;
+	} while(iss);
+ 
+	return 0;
+}
+```
+
+> * [참고사이트](https://hashcode.co.kr/questions/87/%EC%8A%A4%ED%8A%B8%EB%A7%81-%EA%B3%B5%EB%B0%B1%EC%9C%BC%EB%A1%9C-split-%ED%95%98%EA%B8%B0) 
+
 ---
 
 ### sstream에 관하여
