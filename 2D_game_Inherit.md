@@ -184,3 +184,39 @@ namespace jm
 > 매번 #include "class.h"를 해야하나?
 >
 > -> Factory Pattern으로 해결이 가능하다.
+
+---
+
+### 다형성을 추가
+
+```c
+namespace jm
+{
+	class Example : public Game2D
+	{
+	public:
+		std::vector<std::unique_ptr<GeometricObject>> my_objs;
+
+		Example()
+			: Game2D()
+		{
+			my_objs.push_back(std::make_unique<Triangle>(Colors::gold, vec2{ -0.5f, 0.2f }, 0.25f));
+			my_objs.push_back(std::make_unique<Circle>(Colors::olive, vec2{ 0.1f, 0.1f }, 0.2f));
+			my_objs.push_back(std::make_unique<Box>(Colors::blue, vec2{ 0.0f, 0.5f }, 0.15f, 0.25f));
+		}
+
+		~Example()
+		{
+			//delete is unnecessary with shared_ptr
+			//for (const auto & obj : my_objs)
+			//	delete obj;
+		}
+
+		void update() override
+		{
+			for (const auto & obj : my_objs)
+				obj->draw();
+		}
+	};
+}
+```
