@@ -1,6 +1,3 @@
-stdstring
-===
-
 C언어와 C++의 string처리 차이점을 배워본다.
 
 * C - `char *`로 문자열(string) 처리
@@ -36,6 +33,21 @@ std::cin >> firstName;
 ---
 
 ### 기본적 함수
+
+---
+
+### string 배열 문자열 길이 찾아내기
+
+```c
+string A[] = {"1011","0010"};
+
+cout << sizeof(A);      // 64 (전체 문자열)
+cout << sizeof(*A);     // 32 (8*4)
+
+int size = sizeof(*A)/sizeof(A);
+```
+
+---
 
 #### size(), length()
 
