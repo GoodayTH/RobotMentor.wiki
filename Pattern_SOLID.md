@@ -4,7 +4,7 @@
 * [Open-Closed Principle](#Open-Closed-Principle) : 기존 코드를 변경하지 않으면서 기능을 추가할 수 있어야한다.
 * [Liskov Substituation(리스코프 시츄에이션) Principle](#Liskov-Substituation-Principle) : 잘못된 상속의 예
 * [Interface Segregation Principle](#Interface-Segregation-Principle) : 인터페이스 분리 원칙, 클라이언트가 사용하지 않는 메서드에 의존하지 않아야한다.
-* [Dependency Inversion Principle](#Dependency-Inversion-Principle)
+* [Dependency Inversion Principle](#Dependency-Inversion-Principle) : 
 
 ---
 
@@ -404,5 +404,100 @@ struct Machine : IMachine
 ### Dependency Inversion Principle
 
 ```c
+#include <iostream>
+#include <string>
+#include <vector>
+#include <tuple>
+using namespace std;
 
+// A. High-level modules should not depend on low-level modules.
+//    Both should depend on abstractions.
+// B. Abstractions should not depend on details. 
+//    Details should depend on abstractions.
+
+enum class Relationship
+{
+  parent,
+  child,
+  sibling
+};
+
+struct Person
+{
+  string name;
+};
+
+struct RelationshipBrowser
+{
+  virtual vector<Person> find_all_children_of(const string& name) = 0;
+};
+
+struct Relationships : RelationshipBrowser // low-level
+{
+  vector<tuple<Person, Relationship, Person>> relations;
+
+  void add_parent_and_child(const Person& parent, const Person& child)
+  {
+    relations.push_back({parent, Relationship::parent, child});
+    relations.push_back({child, Relationship::child, parent});
+  }
+
+  vector<Person> find_all_children_of(const string &name) override
+  {
+    vector<Person> result;
+    for (auto&& [first, rel, second] : relations)
+    {
+      if (first.name == name && rel == Relationship::parent)
+      {
+        result.push_back(second);
+      }
+    }
+    return result;
+  }
+};
+
+struct Research // high-level
+{
+  Research(RelationshipBrowser& browser)
+  {
+    for (auto& child : browser.find_all_children_of("John"))
+    {
+      cout << "John has a child called " << child.name << endl;
+    }
+  }
+//  Research(const Relationships& relationships)
+//  {
+//    auto& relations = relationships.relations;
+//    for (auto&& [first, rel, second] : relations)
+//    {
+//      if (first.name == "John" && rel == Relationship::parent)
+//      {
+//        cout << "John has a child called " << second.name << endl;
+//      }
+//    }
+//  }
+};
+```
+
+> Research에서 relations를 직접사용함으로서 문제가 발생
+>
+> 만약 relationships.relations요소가 변경되게 된다면 high-level자체의 코드를 다 수정해야한다.
+>
+> 어떻게 수정없이 할 방법은? -> find_all_children_of함수생성
+
+```c
+int main()
+{
+  Person parent{"John"};
+  Person child1{"Chris"};
+  Person child2{"Matt"};
+
+  Relationships relationships;
+  relationships.add_parent_and_child(parent, child1);
+  relationships.add_parent_and_child(parent, child2);
+
+  Research _(relationships);
+
+  return 0;
+}
 ```
