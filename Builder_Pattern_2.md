@@ -1,4 +1,12 @@
-### 하고싶은게 뭔데?
+### 목차
+
+* [Builder Pattern이 하고싶은게 뭔데?](#Builder-Pattern이-하고싶은게-뭔데?)
+    > * [Builder Pattern으로 간단하게 만들기](#Builder-Pattern으로-간단하게-만들기)
+* [Fluent Builder](#Fluent-Builder)
+
+---
+
+### Builder Pattern이 하고싶은게 뭔데?
 
 > <ul><li>hello</li><li>world</li></ul> 라는 문자열을 입력으로 넣고싶다.
 >
@@ -145,4 +153,12 @@ int demo()
   getchar();
   return 0;
 }
+```
+
+---
+
+### Fluent Builder
+
+```c
+
 ```
