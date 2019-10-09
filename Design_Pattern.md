@@ -10,11 +10,16 @@
 
 > * Deal with the creation (construction) of objects
 
-* [Builder Pattern - 1](Builder_Pattern) : 
+* [Builder Pattern - 1](Builder_Pattern)
 * [Builder Pattern - 2 : 재 정리](Builder_Pattern_2)
     > * 해당 오브젝트 생성시 필요한 생성의 단계를 자녀클래스에게 넘기는 형태
     > * Some objects are simple and can be created in a single constructor call
     > * When piecewise(조각조각) object contruction is complicated provice an API for doing it succinctly(간결하게)
+* [Abstract Factory Pattern](Abstract_Factory_Pattern)
+* [(Abstract) Factory Pattern - 2 : 재 정리](Factory_Pattern_2)
+    > * 관련있는 객체의 생성을 가상화 한다. 
+    > * A component(구성 요소) responsible(책임) solely(다만) for the wholesale(모조리)(not piecewise) creation of objects.
+    > * 여기서 Builder와 차이점이 Factory의 경우 wholesale이고 Builder는 piecewise이라는 점.
 
 ### Structural Patterns
 
