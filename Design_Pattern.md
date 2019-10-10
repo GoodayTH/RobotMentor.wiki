@@ -20,6 +20,13 @@
     > * 관련있는 객체의 생성을 가상화 한다. 
     > * A component(구성 요소) responsible(책임) solely(다만) for the wholesale(모조리)(not piecewise) creation of objects.
     > * 여기서 Builder와 차이점이 Factory의 경우 wholesale이고 Builder는 piecewise이라는 점.
+* [Prototype Pattern](Prototype_Pattern)
+* [Prototype Pattern - 2 : 재 정리](Prototype_Pattern_2)
+    > * 생산 비용(메모리)가 높은 오브젝트의 복사 방법
+    > * When it's easier to copy an existing object to fully initialize a new one.
+        > * Complicated object(e.g. cars) aren't designed from scratch(갖추어진)
+        > * We make a copy(clone) the prototype and customize it
+    > * A partially or fully initialized object that you copy(clone) and make use of.
 
 ### Structural Patterns
 
