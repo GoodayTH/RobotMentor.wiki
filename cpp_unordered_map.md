@@ -1,6 +1,9 @@
 cpp_unordered_map
 ===
 
+* (중요) map과 unordered_map의 차이점은 map은 정렬을 하고(이진트리에 따라서) unordered_map은 hash map에 따라 정렬을 한다는 점.
+* (중요2) 다시 말해서 unordered_map이라고 해도 넣는데로 저장되는게 아니라는 말이다
+
 > 그냥 map을 보자
 
 ```c
@@ -50,6 +53,37 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+### 주의 이렇게 쓰면 정렬됨.
+
+```c
+#include <iostream>
+#include <unordered_map>
+using namespace std;
+
+int main() {
+	// your code goes here
+	unordered_map<int, int> my_map;
+	
+	my_map.insert(pair<int, int>(5, 1));
+	my_map.insert(pair<int, int>(4, 1));
+	
+	unordered_map<int, int>::iterator it = my_map.begin();
+	for(; it != my_map.end(); it++) {
+		cout << it->first << endl;
+	}
+	
+	return 0;
+}
+```
+
+> 출력
+>
+> 4
+> 
+> 5
 
 ---
 

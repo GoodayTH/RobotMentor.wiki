@@ -410,6 +410,55 @@ while(pos != string::npos) {
 }
 ```
 
+```c
+// C++
+#include <iostream>
+#include <string>
+#include <sstream>
+using namespace std;
+ 
+int main() {
+	// your code goes here
+	string s = "1 2 3 4 5";
+	istringstream iss(s);
+ 
+	do
+	{
+		string sub;
+		iss >> sub;
+		cout << sub << endl;
+	} while(iss);
+ 
+	return 0;
+}
+```
+
+> * [참고사이트](https://hashcode.co.kr/questions/87/%EC%8A%A4%ED%8A%B8%EB%A7%81-%EA%B3%B5%EB%B0%B1%EC%9C%BC%EB%A1%9C-split-%ED%95%98%EA%B8%B0) 
+
+```c
+// C++
+void LetterCount(string str) { 
+
+  // code goes here   
+  string str2;
+  for(int i=0;i<str.length();i++)
+  {
+    // 알파벳과 공백을 제외한 문제 제거
+    if(isalpha(str[i])||str[i]==' ')
+    {
+      str2.append(str.substr(i,1));
+    }
+  }
+  char* ch = (char*)str2.c_str();
+  int repeats = 1;
+  for(const char* pch=strtok(ch," ");pch;pch=strtok(NULL," "))
+  {
+    // do anything
+    // pch에 파싱된 문자 순차적 출력
+  }    
+}
+```
+
 ---
 
 ### sstream에 관하여

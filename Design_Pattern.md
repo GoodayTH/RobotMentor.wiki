@@ -1,52 +1,106 @@
-##### A
+### Solid Design Principles
+
+* [SOLID](Pattern_SOLID)
+
+---
+
+### Gamma Categorization
+
+### Creational Patterns
+
+> * Deal with the creation (construction) of objects
+
+* [Builder Pattern - 1](Builder_Pattern)
+* [Builder Pattern - 2 : 재 정리](Builder_Pattern_2)
+    > * 해당 오브젝트 생성시 필요한 생성의 단계를 자녀클래스에게 넘기는 형태
+    > * Some objects are simple and can be created in a single constructor call
+    > * When piecewise(조각조각) object contruction is complicated provice an API for doing it succinctly(간결하게)
+* [Abstract Factory Pattern](Abstract_Factory_Pattern)
+* [(Abstract) Factory Pattern - 2 : 재 정리](Factory_Pattern_2)
+    > * 관련있는 객체의 생성을 가상화 한다. 
+    > * A component(구성 요소) responsible(책임) solely(다만) for the wholesale(모조리)(not piecewise) creation of objects.
+    > * 여기서 Builder와 차이점이 Factory의 경우 wholesale이고 Builder는 piecewise이라는 점.
+
+### Structural Patterns
+
+> * Concerned with the structure (e.g. class members)
+> * Many patterns are wrappers that mimic the underlying class' interface
+
+### Behavioral Patterns
+
+> * They are all different; no central theme
+
+---
+
+### A
 
 * [Adapter Pattern](Adapter_Pattern) : 특정 객체에 기능을 추가하고 싶을 때
 * [Abstract Factory Pattern](Abstract_Factory_Pattern) : 관련있는 객체의 생성을 가상화 한다. 
 
-##### B
+---
+
+### B
 
 * [Builder Pattern](Builder_Pattern) : 해당 오브젝트 생성시 필요한 생성의 단계를 자녀클래스에게 넘기는 형태
 * [Bridge Pattern](Bridge_Pattern) : 오브젝트 함수의 구현부와 사용부를 나누어 쓰고싶을 때 
 
-##### C
+---
+
+### C
 
 * [Composite Pattern](Composite_Pattern)
 * [Chain of Responsibility Pattern](Chain_of_Responsibility_Pattern) : 알고리즘을 처리할 수 있는 기회를 체인처럼 메모리를 할당하며 부여
 * [Command Pattern](Command_Pattern) : 알고리즘을 객체의 형태로 캡슐화하는 목적의 패턴
 
-##### D
+---
+
+### D
 
 * [Decorator Pattern](Decorator_Pattern) : 동적으로 메모리를 할당하며 기능을 추가할 시 사용한다. 
 
-##### F
+---
+
+### F
 
 * [Facade Pattern](Facade_Pattern) : 패턴이라 하기 힘듦, 일반적으로 OOP형태이다.
 * [Flyweight Pattern](Flyweight_Pattern) : 데이터를 공유 사용하여 메모리를 절약할 수 있는 패턴 `많이 사용됨.`
 
-##### M
+---
+
+### M
 
 * [Mediator Pattern](Mediator_Pattern) 
 * [Memeto Pattern](Memeto_Pattern) : 객체의 상태 정보를 저장 및 복원하는 패턴
 
-##### O
+---
+
+### O
 
 * [Observer Pattern](Observer_Pattern) : 등록된 각 객체로 알고리즘이나 데이터를 브로드 캐스트하고 싶을때 사용된다.
 
-##### P
+---
+
+### P
 
 * [Prototype Pattern](Prototype_Pattern) : 생산 비용(메모리)가 높은 오브젝트의 복사 방법
 * [Proxy Pattern](Proxy_Pattern) : 대리자로써 일을 맡기면 그 일을 처리하고 완료되면 그 결과를 알려주는 패턴
 
-##### S
+---
+
+### S
 
 * [SingleTon Pattern](SingleTon_Pattern) : 단 하나의 객체를 생성하고 싶을 때
 * [Strategy Pattern](Strategy_Pattern) : 객체의 추상적 접근 객체를 만들고 만든 추상적 객체를 바꿔가면서 쓰고 싶을 때
 * [State Pattern](State_Pattern) : 동적으로 행동(알고리즘)을 교체해서 사용할 수 있다.
 
-##### T
+---
+
+### T
 
 * [Template Method Pattern](Template_Method_Pattern) : 알고리즘의 구조를 정의 하고 정의한 자녀 클래스에서 구현하는 일반적 형태
 
-##### V
+---
+
+### V
 
 * [Visitor Pattern](Visitor_Pattern) : 특정 객체에서 관리하는 오브젝트의 데이터에 알고리즘을 바꿔가며 접근하고 싶을 때 

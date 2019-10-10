@@ -1,4 +1,12 @@
-#### Code Example
+### 목차
+
+* [책정리](#책정리)
+* [강의정리](#강의정리)
+* [Coding Quiz](#Coding-Quiz)
+
+* [smart pointer(스마트 포인터)](#smart-pointer(스마트-포인터))
+
+---
 
 ### 책정리
 
@@ -12,9 +20,23 @@
 
 ---
 
+### smart pointer(스마트 포인터)
+
+* [(C++11) unique_pointer](cpp_unique_pointer) : 범위를 벗어난다면 원시 포인터는 지워(delete) 준다.
+* [(C++11) shared_ptr](cpp_shared_ptr) : unique_ptr과 동일하게 범위를 벗어나면 포인터는 지워(delete) 준다. 단, unique_ptr과는 달리 포인터를 공유(share) 할 수 있다.
+* [(C++11) weak_ptr](cpp_week_ptr) : shared_ptr의 순환참조의 문제를 해결하기 위해 탄생, 강한 참조가 0이되면 약한 참조는 자동으로 지워(delete)된다.
+
+---
+
+### Coding Quiz
+
+* [string calculator](cpp_string_cc)
+
+---
+
 > 정리 중
 
-- [ ] 확인 :  [C/C++ 스타일 문자열 파싱 정리](C_CPP_STRING_PARSE) 
+* [C/C++ 스타일 문자열 파싱 정리](C_CPP_STRING_PARSE) 
 * [char* to string] : `std::string Str = std::string(char);`
 * [자료형 변환](cpp_Change_data) :
 * [C 스타일 문자열 가르기](cpp_strtok) : `strtok()`
