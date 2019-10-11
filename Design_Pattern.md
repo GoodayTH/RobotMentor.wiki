@@ -27,6 +27,11 @@
         > * Complicated object(e.g. cars) aren't designed from scratch(갖추어진)
         > * We make a copy(clone) the prototype and customize it
     > * A partially or fully initialized object that you copy(clone) and make use of.
+* [SingleTon Pattern](SingleTon_Pattern)
+* [SingleTon Pattern - 2 : 재 정리](SingleTon_Pattern_2)
+    > * 단 하나의 객체를 생성하고 싶을 때
+    > * For some components it only makes sense(이해하다) to have one in the system.
+    > * Want to prevent anyone creating additional copies
 
 ### Structural Patterns
 
