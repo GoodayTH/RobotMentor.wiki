@@ -39,9 +39,13 @@
 > * Many patterns are wrappers that mimic the underlying class' interface
 
 * [Adapter Pattern](Adapter_Pattern)
-* [Adapter Pattern - 2 : 재 정리](Adapter_Pattern_2)
     > * 특정 객체에 기능을 추가하고 싶을 때
-    > * 
+    > * Getting the interface you want from the interface you have. (말 그대로 전기 어뎁터 생각하면된다. 내가 원하는 방향으로 인터페이스를 수정해준다.)
+* [Bridge Pattern](Bridge_Pattern)
+* [Bridge Pattern 2](Bridge_Pattern_2)
+> * 오브젝트 함수의 구현부와 사용부를 나누어 쓰고싶을 때 
+> * Connecting components together through abstractions.
+> * A mechanism that decouples(분리) an interface(hierarchy) from an implementation.
 
 ### Behavioral Patterns
 
