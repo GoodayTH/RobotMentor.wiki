@@ -24,8 +24,8 @@
 * [Prototype Pattern - 2 : 재 정리](Prototype_Pattern_2)
     > * 생산 비용(메모리)가 높은 오브젝트의 복사 방법
     > * When it's easier to copy an existing object to fully initialize a new one.
-        > * Complicated object(e.g. cars) aren't designed from scratch(갖추어진)
-        > * We make a copy(clone) the prototype and customize it
+    > > * Complicated object(e.g. cars) aren't designed from scratch(갖추어진)
+    > > * We make a copy(clone) the prototype and customize it
     > * A partially or fully initialized object that you copy(clone) and make use of.
 * [SingleTon Pattern](SingleTon_Pattern)
 * [SingleTon Pattern - 2 : 재 정리](SingleTon_Pattern_2)
@@ -37,6 +37,11 @@
 
 > * Concerned with the structure (e.g. class members)
 > * Many patterns are wrappers that mimic the underlying class' interface
+
+* [Adapter Pattern](Adapter_Pattern)
+* [Adapter Pattern - 2 : 재 정리](Adapter_Pattern_2)
+    > * 특정 객체에 기능을 추가하고 싶을 때
+    > * 
 
 ### Behavioral Patterns
 
