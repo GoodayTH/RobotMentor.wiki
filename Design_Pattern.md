@@ -39,6 +39,7 @@
 > * Many patterns are wrappers that mimic the underlying class' interface
 
 * [Adapter Pattern](Adapter_Pattern)
+* [Adapter Pattern 2](Adapter_Pattern_2) -> __미정리__
     > * 특정 객체에 기능을 추가하고 싶을 때
     > * Getting the interface you want from the interface you have. (말 그대로 전기 어뎁터 생각하면된다. 내가 원하는 방향으로 인터페이스를 수정해준다.)
 * [Bridge Pattern](Bridge_Pattern)
@@ -56,6 +57,23 @@
 ### Behavioral Patterns
 
 > * They are all different; no central theme
+
+* [Decorator Pattern](Decorator_Pattern)
+* [Decorator Pattern 2](Decorator_Pattern_2) -> __미정리__
+> * 동적으로 메모리를 할당하며 기능을 추가할 시 사용한다. 
+> * Adding behavior without altering(변경) the class itself.
+> * Do not want to rewrite or alter existing code
+* [Facade Pattern](Facade_Pattern)
+* [Facade Pattern 2](Facade_Pattern_2) -> __미정리__
+> * 패턴이라 하기 힘듦, 일반적으로 OOP형태이다.
+> * Exposing several components through a single interface
+* [Flyweight Pattern](Flyweight_Pattern)
+* [Flyweight Pattern 2](Flyweight_Pattern_2)
+> * 데이터를 공유 사용하여 메모리를 절약할 수 있는 패턴 **많이 사용됨.**
+> * 결국은 map과 같은 컨테이너를 통해서 데이터 관리하는 패턴이다.
+> * Space optimization
+> * Avoid redundancy when storing data.
+> * A space optimization technique that lets us use less memory by storing externally the data associated with similar objects
 
 ---
 
