@@ -46,6 +46,12 @@
 > * 오브젝트 함수의 구현부와 사용부를 나누어 쓰고싶을 때 
 > * Connecting components together through abstractions.
 > * A mechanism that decouples(분리) an interface(hierarchy) from an implementation.
+* [Composite Pattern](Composite_Pattern)
+* [Composite(합성물) Pattern 2](Composite_Pattern_2) : 결국은 개개별 오브젝트를 하나의 오브젝트로 묶을 방안을 고안하는 방법이다.
+> * Treating(치료) individual and aggregate(골재) object uniformly(균일하게).
+> * Objects use other objects' fields/properties/members through inheritance and composition
+> * Composition lets us make compound(화합물) objects
+> * Composite design pattern is used to treat both single(scalar) and composite objects uniformly
 
 ### Behavioral Patterns
 
