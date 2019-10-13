@@ -87,6 +87,10 @@
 * [Command Pattern](Command_Pattern)
 * [Command Pattern 2](Command_Pattern_2)
 > * 알고리즘을 객체의 형태로 캡슐화하는 목적의 패턴
+* [Strategy Pattern](Strategy_Pattern)
+* [Strategy Pattern 2](Strategy_Pattern_2)
+> * 객체의 추상적 접근 객체를 만들고 만든 추상적 객체를 바꿔가면서 쓰고 싶을 때
+> * System behavior partially specified at runtime.
 
 ---
 
