@@ -74,6 +74,12 @@
 > * Space optimization
 > * Avoid redundancy when storing data.
 > * A space optimization technique that lets us use less memory by storing externally the data associated with similar objects
+* [Proxy Pattern](Proxy_Pattern)
+* [Proxy(대리) Pattern 2](Proxy_Pattern_2)
+> * 대리자로써 일을 맡기면 그 일을 처리하고 완료되면 그 결과를 알려주는 패턴
+> * An interface for accessing a particular resource.
+> * You are calling foo.bar() -> This assumes that foo is in the same process as bar() -> What if, later on, you want to put all Foo-related operations into a separate process
+> * Can you avoid changing yout code? -> Proxy to the rescue!
 
 ---
 
