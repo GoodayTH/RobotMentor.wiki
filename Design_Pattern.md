@@ -84,6 +84,9 @@
 * [Chain of Responsibility Pattern 2](Chain_of_Responsibility_Pattern_2)
 > * 알고리즘을 처리할 수 있는 기회를 체인처럼 메모리를 할당하며 부여
 > * Sequence of handlers processing an event one after another
+* [Command Pattern](Command_Pattern)
+* [Command Pattern 2](Command_Pattern_2)
+> * 알고리즘을 객체의 형태로 캡슐화하는 목적의 패턴
 
 ---
 

@@ -4,8 +4,7 @@
 * [Prototype](#Prototype)
 * [Prototype Factory](#Prototype-Factory)
 * [Prototype via Serialization](#Prototype-via-Serialization)
-* [](#)
-* [전체코드](#전체코드)
+> * [전체코드](#전체코드)
 
 ---
 
