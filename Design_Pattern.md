@@ -80,6 +80,10 @@
 > * An interface for accessing a particular resource.
 > * You are calling foo.bar() -> This assumes that foo is in the same process as bar() -> What if, later on, you want to put all Foo-related operations into a separate process
 > * Can you avoid changing yout code? -> Proxy to the rescue!
+* [Chain of Responsibility Pattern](Chain_of_Responsibility_Pattern)
+* [Chain of Responsibility Pattern 2](Chain_of_Responsibility_Pattern_2)
+> * 알고리즘을 처리할 수 있는 기회를 체인처럼 메모리를 할당하며 부여
+> * Sequence of handlers processing an event one after another
 
 ---
 
