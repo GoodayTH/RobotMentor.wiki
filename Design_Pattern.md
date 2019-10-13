@@ -91,6 +91,10 @@
 * [Strategy Pattern 2](Strategy_Pattern_2)
 > * 객체의 추상적 접근 객체를 만들고 만든 추상적 객체를 바꿔가면서 쓰고 싶을 때
 > * System behavior partially specified at runtime.
+* [Template Method Pattern](Template_Method_Pattern)
+* [Template Method Pattern 2](Template_Method_Pattern_2)
+> * 알고리즘의 구조를 정의 하고 정의한 자녀 클래스에서 구현하는 일반적 형태
+> * A high-level blueprint for an algorithm to be completed by inheritors.
 
 ---
 
