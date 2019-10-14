@@ -95,6 +95,9 @@
 * [Template Method Pattern 2](Template_Method_Pattern_2)
 > * 알고리즘의 구조를 정의 하고 정의한 자녀 클래스에서 구현하는 일반적 형태
 > * A high-level blueprint for an algorithm to be completed by inheritors.
+* [Interpreter(해석기)](Interpreter_Pattern)
+> * 일종의 Parser라 생각해도 좋다.
+> * 가장효율적인 Parser만들기 강좌!
 
 ---
 
