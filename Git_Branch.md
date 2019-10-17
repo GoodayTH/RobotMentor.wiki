@@ -31,6 +31,9 @@ $ git merge exp
 
 $ git status
 # 현재 merge에 어떤문제가 있는지 확인
+
+$ git push origin <branch명>
+# branch로 push
 ```
 
 ---
