@@ -31,6 +31,10 @@ $ git merge exp
 
 $ git status
 # 현재 merge에 어떤문제가 있는지 확인
+
+$ git push origin <branch명>
+# branch로 push
+# 참고로 여기서 말하는 origin이란 내가 소스코드를 가져온 저장소의 위치를 의미한다. 역시 수정이 가능!
 ```
 
 ---

@@ -6,7 +6,7 @@
 > 
 > 한번 생성된 객체는 두 번 생성되지 않고, 풀에 의해서 관리 및 사용된다.
 > 
-> `실제로 가장 많이 사용되는 패턴 중에 하나이다.`
+> **실제로 가장 많이 사용되는 패턴 중에 하나이다.**
 
 ---
 
@@ -56,7 +56,7 @@ public:
 };
 ```
 
-```c
+```cpp
 template<typename T>
 class Singleton {
 protected:
@@ -81,7 +81,7 @@ private:
 };
 ```
 
-```c
+```cpp
 class ItemFactory : public Singleton<ItemFactory>
 {
 public:

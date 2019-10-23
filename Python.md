@@ -3,6 +3,8 @@
 * [1. Python 설치](https://www.python.org/downloads/)
 * [2. IDE(PyCharm) 설치 및 다운로드](https://www.jetbrains.com/pycharm/download/#section=windows)
 
+* [Visual Studio with Python](VSPT)
+
 ---
 
 ### 활용기

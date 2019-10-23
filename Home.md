@@ -22,7 +22,6 @@
 * [Virtual Machine](VM)
 * [모두를 위한 딥러닝 정리](DeepLearning)
 * [Video 처리](Video)
-* [책 정리](#Book)
 * [Others](#Others)
 
 ---
@@ -38,12 +37,6 @@
 * [쉬운건 한 번에](Git_start) : 생성 및 기본적 사용법 정리
 * [이전 버전으로 돌리기](Git_revert) : revert, reset 두 가지만 기억하자
 * [Branch에 관해서](Git_Branch) : 
-
----
-
-### Book
-
-* [Optimized C++](Book_Optimized_C)
 
 ---
 
