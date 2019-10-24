@@ -35,3 +35,11 @@ $ ssh-keygen -t rsa
 ```s
 $ cat .ssh/id_rsa.pub >> .ssh/authorized_keys
 ```
+
+---
+
+### 접속하기
+
+```s
+$ ssh 사용자ID@서버 -i .ssh/id_rsa
+```
