@@ -101,6 +101,8 @@
 * [Iterator Pattern](Iterator_Pattern)
 > * 컨테이너의 Iterator를 어떻게 만드는지에 관한 내용.
 > * How traversal of data structores happens and who makes it happen.
+* [Mediator Pattern](Mediator_Pattern_2)
+> * 
 
 ---
 
