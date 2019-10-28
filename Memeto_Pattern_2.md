@@ -7,8 +7,6 @@
 * [Memento](#Memento)
 * [Undo and Redo](#Undo-and-Redo)
 > * [Memento 전체코드](#Memento-전체코드)
-* [](#)
-* [](#)
 
 ---
 
@@ -301,6 +299,3 @@ int main()
   return 0;
 }
 ```
-
----
-
