@@ -106,6 +106,9 @@
 * [Memeto Pattern1](Memeto_Pattern)
 * [Memeto Pattern2](Memeto_Pattern_2)
 > * object의 상태를 undo하게 해준다.
+* [Observer Pattern1](Observer_Pattern)
+* [Observer Pattern2](Observer_Pattern_2)
+> * 
 
 ---
 
