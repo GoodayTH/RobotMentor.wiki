@@ -6,7 +6,7 @@
 
 ### Qt 이해하기
 
-* [QtCreator 소개](QtCreator_소개)
+* [Hellow World](Qt_Hellow_World)
 
 ---
 
