@@ -47,6 +47,7 @@ int main(int argc, char *argv[])
 #include <QtWidgets/qdialog.h>
 
 class MyDialog : public QDialog{
+	Q_OBJECT
 public:
 	explicit MyDialog(QDialog* parent = nullptr);
 

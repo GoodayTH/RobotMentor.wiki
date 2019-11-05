@@ -11,7 +11,8 @@
 * [Qt-2 : 최소한의 Widget App 만들기](Qt_2) : QApplication, QPushButton
 * [Qt-3 : Signal and Slot](Qt_3) : pushbotton signal and slot 처리
 * [Qt-4 : Signal and Slot2](Qt_4)
-* [Qt-5 : Widgets Subclassing](Qt_5) : 
+* [Qt-5 : Widgets Subclassing](Qt_5)
+* [Qt-6 : Signal 직접정의하기](Qt_6)
 
 ---
 
