@@ -36,7 +36,8 @@
 
 * [쉬운건 한 번에](Git_start) : 생성 및 기본적 사용법 정리
 * [이전 버전으로 돌리기](Git_revert) : revert, reset 두 가지만 기억하자
-* [Branch에 관해서](Git_Branch) : 
+* [Branch에 관해서](Git_Branch)
+* [Github Page](Github_Page) : remote theame이용하기
 
 ---
 
@@ -45,4 +46,3 @@
 * [markdown 문법](Others_markdown)
 * [Coding Test](Coding_Test)
 * [Jenkins with MSbuild](Jenkins_MSbuild)
-* [Github Page](Github_Page) : remote theame이용하기
