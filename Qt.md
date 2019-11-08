@@ -13,7 +13,8 @@
 * [Qt-4 : Signal and Slot2](Qt_4)
 * [Qt-5 : Widgets Subclassing](Qt_5)
 * [Qt-6 : Signal 직접정의하기](Qt_6)
-* [Qt-7 : 위젯 라이프 사이클](Qt_7) : qDebug() 사용하기
+* [Qt-7 : 위젯 라이프 사이클](Qt_7) : qDebug() 사용하기, 위젯 라이프 사이클 확인하기
+* [Qt-8 :  .ui파일로 form 만들기](Qt_8) : 
 
 ---
 
