@@ -29,6 +29,11 @@
 * [개체를 직접 보관하는 벡터의 문제점](#개체를-직접-보관하는-벡터의-문제점)
 * [개체 직접 보관 벡터의 해결책은 없나?](#개체-직접-보관-벡터의-해결책은-없나?)
 * [2차원 vector 사용하기](#2차원-vector-사용하기)
+* [for(int i = 0; i < my2vector.size(); i++) {
+        for(int j = 0; j < my2vector[i].size(); j++)
+            cout << my2vector[i][j] << " ";
+        cout << endl;
+    }](#요소-교체하기)
 * [벡터의 장점과 단점](#벡터의-장점과-단점)
 
 ---
@@ -296,6 +301,14 @@ for(int i = 0; i < my2vector2.size(); i++) {
         cout << my2vector2[i][j] << " ";
     cout << endl;
 }
+```
+
+---
+
+### 요소 교체하기
+
+```cpp
+swap(my2vector[1][1], my2vector2[1][1]);
 ```
 
 ---
