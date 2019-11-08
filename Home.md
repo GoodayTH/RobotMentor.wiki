@@ -38,6 +38,7 @@
 * [이전 버전으로 돌리기](Git_revert) : revert, reset 두 가지만 기억하자
 * [Branch에 관해서](Git_Branch)
 * [Github Page](Github_Page) : remote theame이용하기
+* [Visual Studio Github 사용하기](VS_Github)
 
 ---
 
