@@ -14,7 +14,14 @@
 * [Qt-5 : Widgets Subclassing](Qt_5)
 * [Qt-6 : Signal 직접정의하기](Qt_6)
 * [Qt-7 : 위젯 라이프 사이클](Qt_7) : qDebug() 사용하기, 위젯 라이프 사이클 확인하기
-* [Qt-8 :  .ui파일로 form 만들기](Qt_8) : 
+* [Qt-8 :  .ui파일로 form 만들기](Qt_8)
+
+#### Demo Project만들기 1
+
+> Qt를 이용하여 CMake파일을 쉽게 만들어주는 CMakeWizard를 만들어보자.
+
+* [Qt-9 : 프로젝트 설명](Qt_9)
+* [Qt-10 : 프로젝트 생성 및 기본 UI만들기](Qt_10)
 
 ---
 
