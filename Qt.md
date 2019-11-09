@@ -23,7 +23,8 @@
 * [Qt-9 : 프로젝트 설명](Qt_9)
 * [Qt-10 : 프로젝트 생성 및 기본 UI만들기](Qt_10)
 * [Qt-11 : Layout활용한 위젯 배치](Qt_11) : QtDesiner에서 Layout이용하기
-* [Qt-12 : QAction 사용하기](Qt_12)
+* [Qt-12 : QAction 사용하기](Qt_12) : 메뉴바에 액션 추가하는 방법
+* [Qt-13 : QAction을 통해서 QTableWidget 다루기](Qt_13) : Signal and Slot 기능을 이용하여 QTableWidget 아이템 추가 제거하기
 
 ---
 
