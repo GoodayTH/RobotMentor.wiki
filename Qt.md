@@ -33,6 +33,10 @@
 * [Qt-17 : QTextStream으로 문자열 생성](Qt_17)
 * [Qt-18 : QFile로 결과 파일 생성하기](Qt_18)
 
+#### Qt with boost Lib
+
+> asio, filesystem, log, system 등을 중점적으로 본다.
+
 ---
 
 ### T
