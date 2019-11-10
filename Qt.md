@@ -19,6 +19,8 @@
 #### Demo Project만들기 1
 
 > Qt를 이용하여 CMake파일을 쉽게 만들어주는 CMakeWizard를 만들어보자.
+>
+> [전체 소스코드 GitHub](https://github.com/GoodayTH/CMakeWidzard2)
 
 * [Qt-9 : 프로젝트 설명](Qt_9)
 * [Qt-10 : 프로젝트 생성 및 기본 UI만들기](Qt_10)
@@ -27,6 +29,9 @@
 * [Qt-13 : QAction을 통해서 QTableWidget 다루기](Qt_13) : Signal and Slot 기능을 이용하여 QTableWidget 아이템 추가 제거하기
 * [Qt-14 : QListWidget 아이템 추가](Qt_14)
 * [Qt-15 : QListWidget에 Signal and Slot 추가](Qt_15)
+* [Qt-16 : Widget 값 읽어오기](Qt_16)
+* [Qt-17 : QTextStream으로 문자열 생성](Qt_17)
+* [Qt-18 : QFile로 결과 파일 생성하기](Qt_18)
 
 ---
 
