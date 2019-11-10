@@ -26,6 +26,7 @@
 * [Qt-12 : QAction 사용하기](Qt_12) : 메뉴바에 액션 추가하는 방법
 * [Qt-13 : QAction을 통해서 QTableWidget 다루기](Qt_13) : Signal and Slot 기능을 이용하여 QTableWidget 아이템 추가 제거하기
 * [Qt-14 : QListWidget 아이템 추가](Qt_14)
+* [Qt-15 : QListWidget에 Signal and Slot 추가](Qt_15)
 
 ---
 
