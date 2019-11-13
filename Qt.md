@@ -1,6 +1,7 @@
 ### 설치가이드
 
 * [Qt with Visual Studio 2017](Qt_VS_2017)
+* [Qt Creator KMS(키보드설정) Import 시키기](Qt_KMS)
 
 ---
 
