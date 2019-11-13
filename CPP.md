@@ -154,6 +154,7 @@
 
 * [RAII](cpp_RAII) : 메모리 누수를 방지하기 위해서 메모리 할당을 한 곳에서 해지까지 모두하자
 * [(C++11) R-value](cpp_r_value)
+* [(C++11) R value reference](cpp_r_value_reference)
 
 #### S
 
