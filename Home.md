@@ -35,6 +35,7 @@
 ### Git
 
 * [쉬운건 한 번에](Git_start) : 생성 및 기본적 사용법 정리
+* [Git 리모트 변경](Git_change_remote)
 * [이전 버전으로 돌리기](Git_revert) : revert, reset 두 가지만 기억하자
 * [Branch에 관해서](Git_Branch)
 * [Github Page](Github_Page) : remote theame이용하기

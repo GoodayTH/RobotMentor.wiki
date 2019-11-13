@@ -41,6 +41,10 @@
 * [Qt-19 : Boost 윈도우 설치](Qt_19)
 
 > 데모프로젝트 asio(비동기io)를 활용한 Qt RestClient 프로젝트
+> 
+> * [VS Git](https://github.com/GoodayTH/QtBoostLibExample_VS)
+>
+> * [Qt Creator Git](https://github.com/GoodayTH/QtBoostLibExample_QTC)
 
 * [Qt-20 : 기본 UI 구성](Qt_20)
 
