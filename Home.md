@@ -29,6 +29,7 @@
 ### 꿀 Tips~~
 
 * [text파일비교 프로그램](Tips_text_Compare)
+* [VS Code short cut](VS_short_cut)
 
 ---
 
