@@ -49,6 +49,8 @@
 * [Qt-20 : 기본 UI 구성](Qt_20)
 * [Qt-21 : boost 링크와 io_service 생성](Qt_21) : 내용없음
 * [Qt-22 : asio bind, resolver를 이용한 DNS to IP](Qt_22)
+* [Qt-23 : asio connect로 연결하기](Qt_23)
+* [Qt-24 : async read로 데이터 받아오기](Qt_24)
 
 ---
 
