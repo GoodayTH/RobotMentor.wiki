@@ -47,7 +47,8 @@
 > * [Qt Creator Git](https://github.com/GoodayTH/QtBoostLibExample_QTC)
 
 * [Qt-20 : 기본 UI 구성](Qt_20)
-* [Qt-21 : boost 링크와 io_service 생성](Qt_21)
+* [Qt-21 : boost 링크와 io_service 생성](Qt_21) : 내용없음
+* [Qt-22 : asio bind, resolver를 이용한 DNS to IP](Qt_22)
 
 ---
 
