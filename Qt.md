@@ -43,7 +43,6 @@
 > 데모프로젝트 asio(비동기io)를 활용한 Qt RestClient 프로젝트
 > 
 > * [VS Git](https://github.com/GoodayTH/QtBoostLibExample_VS)
->
 > * [Qt Creator Git](https://github.com/GoodayTH/QtBoostLibExample_QTC)
 
 * [Qt-20 : 기본 UI 구성](Qt_20)
@@ -51,6 +50,7 @@
 * [Qt-22 : asio bind, resolver를 이용한 DNS to IP](Qt_22)
 * [Qt-23 : asio connect로 연결하기](Qt_23)
 * [Qt-24 : async read로 데이터 받아오기](Qt_24)
+* [Qt-25 : async read활용 나머지 데이터 읽기](Qt_25)
 
 ---
 
