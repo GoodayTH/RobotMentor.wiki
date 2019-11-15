@@ -51,6 +51,7 @@
 * [Qt-23 : asio connect로 연결하기](Qt_23)
 * [Qt-24 : async read로 데이터 받아오기](Qt_24)
 * [Qt-25 : async read활용 나머지 데이터 읽기](Qt_25)
+* [Qt-26 : signal/slot 추가하여 결과 출력하기](Qt_26)
 
 ---
 
