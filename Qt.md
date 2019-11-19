@@ -65,6 +65,7 @@
 * [4) QSharedPointer](Qt_IM_4)
 * [5) QListvsQVector](Qt_IM_5)
 * [6) QHash](Qt_IM_6)
+* [7) QSet](Qt_IM_7)
 
 ---
 
