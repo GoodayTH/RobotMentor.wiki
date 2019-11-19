@@ -66,6 +66,7 @@
 * [5) QListvsQVector](Qt_IM_5)
 * [6) QHash](Qt_IM_6)
 * [7) QSet](Qt_IM_7)
+* [8) QMap](Qt_IM_8)
 
 ---
 
