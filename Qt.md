@@ -63,6 +63,7 @@
 * [2) QPointer](Qt_IM_2)
 * [3) QScopedPointer](Qt_IM_3)
 * [4) QSharedPointer](Qt_IM_4)
+* [5) QListvsQVector](Qt_IM_5)
 
 ---
 
