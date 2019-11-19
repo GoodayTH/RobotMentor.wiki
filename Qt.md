@@ -62,6 +62,7 @@
 * [1) Parent Child Relationships](Qt_IM_1) : `QCoreApplication a(argc, argv);`는 자녀클래스의 소멸자까지 호출해주지 않는다.
 * [2) QPointer](Qt_IM_2)
 * [3) QScopedPointer](Qt_IM_3)
+* [4) QSharedPointer](Qt_IM_4)
 
 ---
 
