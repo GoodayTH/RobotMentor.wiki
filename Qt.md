@@ -60,13 +60,25 @@
 #### 01. Memory Management
 
 * [1) Parent Child Relationships](Qt_IM_1) : `QCoreApplication a(argc, argv);`는 자녀클래스의 소멸자까지 호출해주지 않는다.
+
+#### Qt Smart Pointer
+
 * [2) QPointer](Qt_IM_2)
 * [3) QScopedPointer](Qt_IM_3)
 * [4) QSharedPointer](Qt_IM_4)
+
+#### Qt Container
+
 * [5) QListvsQVector](Qt_IM_5)
 * [6) QHash](Qt_IM_6)
 * [7) QSet](Qt_IM_7)
 * [8) QMap](Qt_IM_8)
+* [9) QLinkedList](Qt_IM_9)
+
+#### QSettings
+
+* [10) Introduction with QSettings](Qt_IM_10)
+* [11) Groups in QSettings](Qt_IM_11)
 
 ---
 
