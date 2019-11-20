@@ -99,6 +99,7 @@
 
 * [22) Installing a message handler](Qt_IM_22)
 * [23) Creating a logger class](Qt_IM_23)
+* [24) Creating categories](Qt_IM_24)
 
 ---
 
