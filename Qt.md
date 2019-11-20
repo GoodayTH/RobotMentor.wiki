@@ -95,6 +95,11 @@
 * [20) QTextStream](Qt_IM_20)
 * [21) QLockFile](Qt_IM_21) : 하나의 파일에 동시에 접근하여 Deadlock을 방지하기 위한 방법
 
+#### Exploring QDebug
+
+* [22) Installing a message handler](Qt_IM_22)
+* [23) Creating a logger class](Qt_IM_23)
+
 ---
 
 ### T
