@@ -87,6 +87,9 @@
 
 * [13) QBuffer](Qt_IM_13)
 * [14) QDir](Qt_IM_14)
+* [15) QFileInfo](Qt_IM_15)
+* [16) QStorageInfo](Qt_IM_16)
+* [17) QFile](Qt_IM_17)
 
 ---
 
