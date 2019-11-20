@@ -75,10 +75,18 @@
 * [8) QMap](Qt_IM_8)
 * [9) QLinkedList](Qt_IM_9)
 
-#### QSettings
+#### QSettings : 시스템 변수 등록
 
 * [10) Introduction with QSettings](Qt_IM_10)
 * [11) Groups in QSettings](Qt_IM_11)
+* [12) Navigating groups](Qt_IM_12)
+
+#### Working with the file system
+
+> [QIODevice class](https://doc.qt.io/qt-5/qiodevice.html) 관련된 내용!
+
+* [13) QBuffer](Qt_IM_13)
+* [14) QDir](Qt_IM_14)
 
 ---
 
