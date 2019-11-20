@@ -90,6 +90,8 @@
 * [15) QFileInfo](Qt_IM_15)
 * [16) QStorageInfo](Qt_IM_16)
 * [17) QFile](Qt_IM_17)
+* [18) Reading Files](Qt_IM_18)
+* [19) QDataStream](Qt_IM_19)
 
 ---
 
