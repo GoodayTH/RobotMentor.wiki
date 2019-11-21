@@ -1,3 +1,9 @@
-### Install Gitlab
+### install
 
-* [참고사이트](https://jeongchul.tistory.com/620)
+* [Install Gitlab](aws_install_gitlab)
+
+---
+
+### aws 학습
+
+> * [생활코딩](https://opentutorials.org/course/2717)
