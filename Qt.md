@@ -106,6 +106,8 @@
 * [25) ASCII](Qt_IM_25)
 * [26) UTF-8](Qt_IM_26)
 * [27) Base64](Qt_IM_27)
+* [28) Hex](Qt_IM_28)
+* [29) QTextCodec](Qt_IM_29)
 
 ---
 
