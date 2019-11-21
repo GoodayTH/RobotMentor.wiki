@@ -22,6 +22,7 @@
 * [Virtual Machine](VM)
 * [모두를 위한 딥러닝 정리](DeepLearning)
 * [Video 처리](Video)
+* [AWS](aws)
 * [Others](#Others)
 
 ---
