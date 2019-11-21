@@ -109,6 +109,10 @@
 * [28) Hex](Qt_IM_28)
 * [29) QTextCodec](Qt_IM_29)
 
+#### Working with qCompress and qUncompress
+
+* [30) Compressing data](Qt_IM_30)
+
 ---
 
 ### T
