@@ -101,6 +101,11 @@
 * [23) Creating a logger class](Qt_IM_23)
 * [24) Creating categories](Qt_IM_24)
 
+#### Encoding
+
+* [25) ASCII](Qt_IM_25)
+* [26) UTF-8](Qt_IM_26)
+
 ---
 
 ### T
