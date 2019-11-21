@@ -112,6 +112,7 @@
 #### Working with qCompress and qUncompress
 
 * [30) Compressing data](Qt_IM_30)
+* [31) Compressing a file](Qt_IM_31)
 
 ---
 
