@@ -118,6 +118,14 @@
 
 * [32) Serializaing QObjects](Qt_IM_32)
 * [33) Serializaing a class](Qt_IM_33)
+* [34) Serialize to JSON](Qt_IM_34) : 생략
+* [35) Serialize to XML](Qt_IM_35) : 생략
+
+#### Algorithm
+
+* [36) qDeleteAll](Qt_IM_36)
+* [37) qFill](Qt_IM_37)
+* [38) qSort](Qt_IM_38)
 
 ---
 
