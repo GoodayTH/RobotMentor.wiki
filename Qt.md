@@ -134,6 +134,7 @@
 * [41) QSysInfo](Qt_IM_41)
 * [42) QProcess](Qt_IM_42)
 * [43) Exit codes](Qt_IM_43)
+* [44) QProcess - command line](Qt_IM_44)
 
 ---
 
