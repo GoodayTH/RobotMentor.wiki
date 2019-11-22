@@ -136,6 +136,12 @@
 * [43) Exit codes](Qt_IM_43)
 * [44) QProcess - command line](Qt_IM_44)
 
+#### Timers
+
+* [45) QTimer - sigle shot](Qt_IM_45)
+* [46) QTimer - Timeout](Qt_IM_46)
+* [47) QFileSystemWatcher](Qt_IM_47)
+
 ---
 
 ### T
