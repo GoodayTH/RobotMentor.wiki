@@ -126,6 +126,12 @@
 * [36) qDeleteAll](Qt_IM_36)
 * [37) qFill](Qt_IM_37)
 * [38) qSort](Qt_IM_38)
+* [39) qEqual](Qt_IM_39)
+* [40) Custom Macros](Qt_IM_40)
+
+#### Working with the operating system
+
+* [41) ](Qt_IM_41)
 
 ---
 
