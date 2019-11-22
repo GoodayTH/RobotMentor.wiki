@@ -114,6 +114,11 @@
 * [30) Compressing data](Qt_IM_30)
 * [31) Compressing a file](Qt_IM_31)
 
+#### Serialization
+
+* [32) Serializaing QObjects](Qt_IM_32)
+* [33) Serializaing a class](Qt_IM_33)
+
 ---
 
 ### T
