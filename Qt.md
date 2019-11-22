@@ -131,7 +131,9 @@
 
 #### Working with the operating system
 
-* [41) ](Qt_IM_41)
+* [41) QSysInfo](Qt_IM_41)
+* [42) QProcess](Qt_IM_42)
+* [43) Exit codes](Qt_IM_43)
 
 ---
 
