@@ -147,6 +147,10 @@
 * [48) QMetaObject](Qt_IM_48)
 * [49) QMetaObject - Exploring objects](Qt_IM_49)
 * [50) QMetaObject - setProperty](Qt_IM_50)
+* [51) Q_CLASSINFO](Qt_IM_51)
+* [52) Q_DISABLE_COPY](Qt_IM_52)
+
+#### Design Patterns
 
 ---
 
