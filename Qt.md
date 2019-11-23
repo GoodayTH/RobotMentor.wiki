@@ -142,6 +142,12 @@
 * [46) QTimer - Timeout](Qt_IM_46)
 * [47) QFileSystemWatcher](Qt_IM_47)
 
+#### Meta Information
+
+* [48) QMetaObject](Qt_IM_48)
+* [49) QMetaObject - Exploring objects](Qt_IM_49)
+* [50) QMetaObject - setProperty](Qt_IM_50)
+
 ---
 
 ### T
