@@ -152,6 +152,10 @@
 
 #### Design Patterns
 
+* [53) Singleton Pattern](Qt_IM_53)
+* [54) Builder Pattern](Qt_IM_54)
+* [55) Factory Pattern](Qt_IM_55)
+
 ---
 
 ### T
