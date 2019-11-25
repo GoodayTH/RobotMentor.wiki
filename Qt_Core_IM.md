@@ -1,5 +1,7 @@
 ### Qt Core Intermediate with C++ 정리
 
+> 모든 코딩은 Visual Studio 2019 with Qt로 진행함
+
 #### 01. Memory Management
 
 * [1) Parent Child Relationships](Qt_IM_1) : `QCoreApplication a(argc, argv);`는 자녀클래스의 소멸자까지 호출해주지 않는다.
