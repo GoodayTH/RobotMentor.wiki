@@ -9,3 +9,7 @@
 * [8) QSemaphore](Qt_Core_AD_8)
 * [9) QWaitCondition](Qt_Core_AD_9)
 * [10) Signals and slots in thread](Qt_Core_AD_10)
+* [11) Intro to QtConcurrent](Qt_Core_AD_11)
+* [12) QtConcurrent::run](Qt_Core_AD_12)
+* [13) QtConcurrent issues](Qt_Core_AD_13)
+* [14) QFutureWatcher](Qt_Core_AD_14)
