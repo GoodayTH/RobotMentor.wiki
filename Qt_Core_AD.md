@@ -13,3 +13,4 @@
 * [12) QtConcurrent::run](Qt_Core_AD_12)
 * [13) QtConcurrent issues](Qt_Core_AD_13)
 * [14) QFutureWatcher](Qt_Core_AD_14)
+* [15) QFuture getting values](Qt_Core_AD_15)
