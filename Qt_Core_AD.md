@@ -14,3 +14,14 @@
 * [13) QtConcurrent issues](Qt_Core_AD_13)
 * [14) QFutureWatcher](Qt_Core_AD_14)
 * [15) QFuture getting values](Qt_Core_AD_15)
+* [16) QFutureWatcher slots](Qt_Core_AD_16) : 미정리
+
+> 아래 내용은 미정리...
+
+---
+
+### 5. Unit Testing
+
+---
+
+### 6. Deploying Qt applications
