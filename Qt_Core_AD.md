@@ -22,6 +22,11 @@
 
 ### 5. Unit Testing
 
+* [5-1) Qt Test](Qt_Core_AD_5_1) : `QTest::qExec` 사용 = `private slots`으로 선언된 매개변수가 없는 함수 테스팅
+* [5-2) Basic tests](Qt_Core_AD_5_2) : `QTest::qExec`내에서 함수가 호출되는 순서를 보여준다.
+* [5-3) Testing failure](Qt_Core_AD_5_3) : `QFAIL`, `QWARN`, `QCOMPARE` 사용하기
+* [5-4) Data driven tests](Qt_Core_AD_5_4)
+
 ---
 
 ### 6. Deploying Qt applications
