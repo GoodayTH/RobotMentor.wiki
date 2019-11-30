@@ -26,7 +26,8 @@
 * [5-2) Basic tests](Qt_Core_AD_5_2) : `QTest::qExec`내에서 함수가 호출되는 순서를 보여준다.
 * [5-3) Testing failure](Qt_Core_AD_5_3) : `QFAIL`, `QWARN`, `QCOMPARE` 사용하기
 * [5-4) Data driven tests](Qt_Core_AD_5_4) : Data를 Setting후 Test를 진행하는 방법(단 VS에서는 동작하지 않음...)
-* [5-5) Benchmarking](Qt_Core_AD_5_5)
+* [5-5) Benchmarking](Qt_Core_AD_5_5) : QBENCH 사용
+* [5-6) Skipping tests and expecint failure](Qt_Core_AD_5_6)
 
 ---
 
