@@ -17,6 +17,8 @@
 * [16) QFutureWatcher slots](Qt_Core_AD_16) : 미정리
 
 > 아래 내용은 미정리...
+>
+> 필요에 따라 강의를 다시 듣는 것을 추천.
 
 ---
 
@@ -32,3 +34,7 @@
 ---
 
 ### 6. Deploying Qt applications
+
+* [6-1) Intro to deployment](Qt_Core_AD_6_1)
+* [6-4) Deploy on Windows](Qt_Core_AD_6_4) : 필요한 dll파일 찾는방법
+* [6-5) Static builds](Qt_Core_AD_6_5) : 하나의 exe파일로 만들어보자
