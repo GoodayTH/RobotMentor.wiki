@@ -1,6 +1,7 @@
 ### build
 
 * [SSH Linux build on Windows10](SSH_Linux_build_on_Windows10)
+* [Visual Studio 2017 + Linux Debug](Ubuntu_Debug)
 
 ### Multithreaded Programming
 
@@ -14,3 +15,15 @@
 * [2-1) Mutex](HPA_2_1)
 * [2-2) Deadlock](HPA_2_2)
 * [2-3) Conditional Variable](HPA_2_3)
+
+### Concurrency in C++
+
+> * [동시성프로그래밍 참고사이트](https://modoocode.com/284)
+>
+> 결국 동시성 프로그래밍이란 mutex관리를 OS에게 맏기는 개념?
+
+* [3-1) Writing a Simple Hello World Program](HPA_3_1)
+* [3-2) Concurrency Tasks](HPA_3_2)
+
+### Test-Driven Development
+
