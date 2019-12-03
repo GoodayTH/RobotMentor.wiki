@@ -3,14 +3,13 @@
 * [책정리](#책정리)
 * [강의정리](#강의정리)
 * [Coding Quiz](#Coding-Quiz)
-
 * [smart pointer(스마트 포인터)](#smart-pointer(스마트-포인터))
 
 ---
 
 ### 책정리
 
-* [Modern Effective C++](Modern_Effective_C)]
+* [Modern Effective C++](Modern_Effective_C)
 
 ---
 
