@@ -1,10 +1,13 @@
 ### 목차
 
-* [책정리](#책정리)
-* [강의정리](#강의정리)
-* [Coding Quiz](#Coding-Quiz)
-* [smart pointer(스마트 포인터)](#smart-pointer(스마트-포인터))
+* [01. C++문법](#C++문법)
+> * [smart pointer(스마트 포인터)](#smart-pointer(스마트-포인터))
+* [02. 강의정리](#강의정리)
+* [03. 책정리](#책정리)
+* [04. Coding Quiz](#Coding-Quiz) : Coding-Quize 필요한 부분 정리
+* [05. 예제코드](#예제코드)
 
+---
 ---
 
 ### 책정리
@@ -34,7 +37,7 @@
 
 ---
 
-> 정리 중
+### 예제코드
 
 * [C/C++ 스타일 문자열 파싱 정리](C_CPP_STRING_PARSE) 
 * [char* to string] : `std::string Str = std::string(char);`
@@ -62,8 +65,10 @@
 * [현재시간받기](cpp_recvtime)
 * [Linux shell ctrl+c 막기](cpp_ctrl_c)
 * [위/경도 거리 구하기](cpp_lat_lon_distance)
-* [delegate](cpp_delegate) : 왜쓰는진 잘;;;
-* [알아두면 좋은 것...](cpp_readable)
+
+---
+
+### C++문법
 
 #### A
 
@@ -96,6 +101,7 @@
 
 #### D
 
+* [delegate](cpp_delegate) : 왜쓰는진 잘;;;
 * [Deep and Shallow Copy(깊은복사/얕은복사)](cpp_deep_shallow)
 * [Default and Delete](cpp_default_delete)
 
