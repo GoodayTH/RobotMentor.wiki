@@ -32,3 +32,5 @@
 * [4-1) Test-Driven Development](HPA_4_1)
 
 > 아래부터는 그리 중요하지 않은거 같아서(잘 몰라서) 필요한 부분만 정리함.
+>
+> 내용은 googletest, Linux server debug 툴 사용방법을 정리
