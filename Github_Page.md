@@ -79,3 +79,4 @@ main:
 ### 댓글기능 추가
 
 * [참고사이트](https://inasie.github.io/it%EC%9D%BC%EB%B0%98/2/)
+* [참고사이트2](https://devinlife.com/howto%20github%20pages/blog-disqus/) : post true 변경
