@@ -10,7 +10,8 @@
 * [Qt GUI 강의정리](Qt_GUI)
 * [Qt Core Intermediate](Qt_Core_IM)
 * [Qt Core Advanced](Qt_Core_AD)
-* [Qt CUI Intermediate](Qt_GUI_IM)
+* [Qt GUI Intermediate](Qt_GUI_IM)
+* [Qt GUI Beginner](Qt_GUI_BG)
 
 ---
 
