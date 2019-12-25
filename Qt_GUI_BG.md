@@ -6,6 +6,21 @@
 * [3-2(20)](Qt_GUI_BG_3_2) : Connecting Signals to Slots - 3 Different Ways
 * [3-3(21)](Qt_GUI_BG_3_3) : Demo-Your Try on Signals and Slots
 
+#### A Tour of Qt Widgets
+
+* [4-1(22)](Qt_GUI_BG_4_1) : QWidget Class Part 1 of 2 - 기본적 내용 정리할 부분 없음
+* [4-2(23)](Qt_GUI_BG_4_2) : QWidget Class Part 2 of 2 - Label, button customize
+* [4-3(24)](Qt_GUI_BG_4_3) : QMainWindow Class - Action, Menu, StatusBar 사용
+* [4-4(25)](Qt_GUI_BG_4_4) : QMessageBox Class
+* [4-5(26)](Qt_GUI_BG_4_5) : QPushButton Class
+* [4-6(27)](Qt_GUI_BG_4_6) : QLineEdit Class
+* [4-7(28)](Qt_GUI_BG_4_7) : QTextEdit Class
+* [4-8(29)](Qt_GUI_BG_4_8) : QLabel Class
+
+> 아래 내용은 정리하지 않음. 필요할 경우 찾아서 사용할 것
+
+* Qt Layouts, QHBoxLayout, QVBoxLayout, Size Policy and Stretches, QGridLayout, QCheckBox and QRadioButton Classes, The QList Class, QComboBox, QListWidge, QTabWidget, Menu and Toolbars, QAction, QMenu, QToolbar
+
 #### Styling your Qt Applications
 
 * [7-1(51)](Qt_GUI_BG_7_1) : An Overview on Qt Styling Offerings
