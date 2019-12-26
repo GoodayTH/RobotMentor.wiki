@@ -1,5 +1,9 @@
 ### 목차
 
+---
+
+### Beginner
+
 #### Signals And Slots
 
 * [3-1(19)](Qt_GUI_BG_3_1) : C++ Lambda Basics
@@ -27,3 +31,11 @@
 * [7-2(52)](Qt_GUI_BG_7_2) : QPalette Used Right Way (QPalette를 이용한 색상 Customize)
 * [7-3(53)](Qt_GUI_BG_7_3) : Working with Style Sheets(Style Sheet 사용하는 법)
 * [7-4(54)](Qt_GUI_BG_7_4) : Style Sheets in External Files(외부에서 Style Sheet(*.css) 불러오기)
+
+---
+
+### Intermediate
+
+* [2-4 : Events Demo : Playing with Events](Qt_GUI_IM_2_3) : QMouseEvent 등 다양한 Event처리 방법
+* [2-5 : Event Loop, Propagation, and Methods To Handle Events : Theory](Qt_GUI_IM_2_5) : `QCoreApplication::notify` - Event Propagation, Event Filter
+* [2-6 : Event Propagation](Qt_GUI_IM_2_6)

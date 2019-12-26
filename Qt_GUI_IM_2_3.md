@@ -3,6 +3,9 @@
 * [QWidget Mouse Event 처리](#QWidget-Mouse-Event-처리)
 * [QWidget Close Event 처리](#QWidget-Close-Event-처리)
 * [매번 Event를 다 외우고 사용해야 할까?](#매번-Event를-다-외우고-사용해야-할까?)
+* [마우스 우클릭시 메뉴 전시하기](#마우스-우클릭시-메뉴-전시하기)
+* [마우스가 다이얼로그 위로 올 경우 (enterEvent)](#마우스가-다이얼로그-위로-올-경우-(enterEvent))
+* [마우스가 다이얼로그 밖으로 나갈 경우 (LeaveEvent)](#마우스가-다이얼로그-밖으로-나갈-경우-(LeaveEvent))
 
 ---
 
@@ -153,4 +156,38 @@ void EventDemo::closeEvent(QCloseEvent* event)
 
 ---
 
-### 
+### 마우스 우클릭시 메뉴 전시하기
+
+```cpp
+void Widget::contextMenuEvent(QContext* event)
+{
+	qDebug() << "ContextMenu event";
+	QMenu* mMenu = new QMenu(this);
+	mMenu->addAction(tr("Action1"));
+	mMenu->addAction(tr("Action2"));
+
+	// mMenu->popup(event->pos());
+	// 이렇게 전시할 경우 이상한데 메뉴가 뜬다.(윈도우 창 밖에 뜸.)
+	mMenu->popup(mapToGlobal(event->pos()));
+}
+```
+
+---
+
+### 마우스가 다이얼로그 위로 올 경우 (enterEvent)
+
+```cpp
+void enterEvent(QEvent* event) override;
+```
+
+---
+
+### 마우스가 다이얼로그 밖으로 나갈 경우 (LeaveEvent)
+
+```cpp
+void LeaveEvent(QEvent* event) override;
+```
+
+---
+
+> 기타 등등... 이벤트 처리
