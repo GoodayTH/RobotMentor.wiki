@@ -7,6 +7,16 @@
 
 ---
 
+> 정리하자면 세 군데에서 Event를 Handling 할 수 있다.
+
+![](Qt_GUI_IM_2_5_Image.png)
+
+* `QApplication::notify()` : 위험
+* `QObject::event()` : event Filter
+* 각 Object의 evnet처리
+
+---
+
 ### Event Propagation 간단 예
 
 ```cpp
