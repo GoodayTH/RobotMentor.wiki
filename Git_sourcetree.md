@@ -22,6 +22,8 @@
 * [Branch 만들기](#Branch-만들기)
 * [Branch 합치기 및 충돌 해결](#Branch-합치기-및-충돌-해결)
 * [충돌을 예방하고 싶다면?](#충돌을-예방하고-싶다면?)
+* [원격저장소(Github) 활용](#원격저장소(Github)-활용)
+* [협업해보기](#협업해보기)
 
 ---
 
@@ -66,8 +68,7 @@
 ![](Git_sourcetree_Image_05.png)
 
 * master : 가장 초기에 생성되는 branch 보통 여기에 release 버전의 소스를 넣는다.
-* origin/master : 
-* origin/HEAD : HEAD는 현재 내가 선택한 branch를 의미한다.
+* HEAD : HEAD는 현재 내가 선택한 branch를 의미한다.
 
 > * [참고사이트](https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html)
 
@@ -192,6 +193,41 @@
 ### 충돌을 예방하고 싶다면?
 
 * 주기적으로 병합을 진행한다.
+
+---
+
+### 원격저장소(Github) 활용
+
+> 원격저장소와 로컬저장소를 연결하자
+
+![](Git_sourcetree_Image_29.png)
+
+![](Git_sourcetree_Image_30.png)
+
+![](Git_sourcetree_Image_31.png)
+
+> push를 해본다.
+
+![](Git_sourcetree_Image_32.png)
+
+![](Git_sourcetree_Image_33.png)
+
+![](Git_sourcetree_Image_34.png)
+
+> 각 Branch의 위치를 확인하자
+
+> 깃 헙에 push이후
+
+![](Git_sourcetree_Image_35.png)
+
+---
+
+### 협업해보기
+
+
+
+
+
 
 
 
