@@ -1,6 +1,27 @@
 ### 목차
 
+> 기초적 내용
+
 * [clone 해보자](#clone-해보자)
+* [commit 해보자](#commit-해보자)
+* [push 해보자](#push-해보자)
+* [pull 해보자](#pull-해보자)
+
+> 여기서 부터 심화
+
+* [Branch에 관해서](#Branch에-관해서)
+
+> 생활코딩 - git-sourcetree 내용정리
+
+* [저장소 만들기(init)](#저장소-만들기(init))
+* [아이디/email 설정 및 첫 번째 commit](#아이디/email-설정-및-첫-번째-commit)
+* [working copy, add, index, staging area 개념](#working-copy,-add,-index,-staging-area-개념)
+* [(commit 이전) 수정사항 취소하기](#(commit-이전)-수정사항-취소하기)
+* [(commit 이후) Reset(hard)](#(commit-이후)-Reset(hard))
+* [(commit을 삭제하지 않고 이전 commit으로 돌아감) Revert](#(commit을-삭제하지-않고-이전-commit으로-돌아감)-Revert)
+* [Branch 만들기](#Branch-만들기)
+* [Branch 합치기 및 충돌 해결](#Branch-합치기-및-충돌-해결)
+* [충돌을 예방하고 싶다면?](#충돌을-예방하고-싶다면?)
 
 ---
 
@@ -17,3 +38,160 @@
 ![](Git_sourcetree_Image_02.png)
 
 ![](Git_sourcetree_Image_03.png)
+
+> 여기도 너무 쉽기에 생략...
+
+---
+
+### push 해보자
+
+> 그냥 push 버튼 누르면 됨..
+
+---
+
+### pull 해보자
+
+> 그냥 pull 버튼 누르면 됨..
+
+![](Git_sourcetree_Image_04.png)
+
+---
+
+### Branch에 관해서
+
+> 현재 branch는 다음과 같이 세 가지가 있다.
+>
+> master, origin/master, origin/HEAD
+
+![](Git_sourcetree_Image_05.png)
+
+* master : 가장 초기에 생성되는 branch 보통 여기에 release 버전의 소스를 넣는다.
+* origin/master : 
+* origin/HEAD : HEAD는 현재 내가 선택한 branch를 의미한다.
+
+> * [참고사이트](https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html)
+
+---
+
+### 저장소 만들기(init)
+
+![](Git_sourcetree_Image_06.png)
+
+![](Git_sourcetree_Image_07.png)
+
+![](Git_sourcetree_Image_08.png)
+
+---
+
+### 아이디/email 설정 및 첫 번째 commit
+
+> 아이디/비밀번호 정보를 먼저 입력해 둬야함.
+
+![](Git_sourcetree_Image_10.png)
+
+> 쉽기에 내용은 생략
+
+![](Git_sourcetree_Image_09.png)
+
+---
+
+### working copy, add, index, staging area 개념
+
+![](Git_sourcetree_Image_11.png)
+
+---
+
+### (commit 이전) 수정사항 취소하기
+
+> commit 이전 특정 내용을 변경했는데 다시 되 돌리고 싶다면??
+
+![](Git_sourcetree_Image_12.png)
+
+![](Git_sourcetree_Image_13.png)
+
+> commit 한 당시로 돌려보내 준다.
+
+---
+
+### (commit 이후) Reset(hard)
+
+> 해당 commit 우클릭 -> 이 커밋까지 현재 브랜치 초기화 -> hard 선택
+
+![](Git_sourcetree_Image_14.png)
+
+![](Git_sourcetree_Image_15.png)
+
+![](Git_sourcetree_Image_16.png)
+
+> 상위에 commit 내용이 모두 날아간다.
+
+---
+
+### (commit 이후) Reset(mixed)
+
+> commit 정보를 없애고 현재 working copy의 내용은 남기고 싶을 때.
+
+> 해당 commit 우클릭 -> 이 커밋까지 현재 브랜치 초기화 -> mixed 선택
+
+![](Git_sourcetree_Image_17.png)
+
+> 내용 추가 1, 2 commit은 날리고 싶고 현재 working copy의 내용은 남기고 싶다
+
+![](Git_sourcetree_Image_18.png)
+
+![](Git_sourcetree_Image_19.png)
+
+---
+
+### (commit을 삭제하지 않고 이전 commit으로 돌아감) Revert
+
+> commit을 삭제하지 않으면서 예전 commit으로 돌아가고 싶다면?
+
+![](Git_sourcetree_Image_20.png)
+
+> 단, 한 번에 여러 commit을 이동하게 되면 충돌이 발생하기에 순차적으로 revert를 진행한다.
+
+![](Git_sourcetree_Image_21.png)
+
+### Branch 만들기
+
+![](Git_sourcetree_Image_22.png)
+
+> 브랜치 버튼을 통해서 브랜치 생성이 가능
+
+> 여기서 중요한거는 좌측의 master, develop을 고르면 코드가 달라진다는 것을 기억하자.
+
+![](Git_sourcetree_Image_23.png)
+
+---
+
+### Branch 합치기 및 충돌 해결
+
+> 하고 싶은게 master에서 develop의 내용을 추가하는 거겠지??
+
+> Branch를 master로 이동 후 병합을 누른다.
+
+![](Git_sourcetree_Image_24.png)
+
+![](Git_sourcetree_Image_25.png)
+
+> 충돌이 자주 발생하게 된다.
+
+![](Git_sourcetree_Image_26.png)
+
+> 충돌 상황을 확인 후 git에게 해결했다는 것을 알려줘야한다.
+
+![](Git_sourcetree_Image_27.png)
+
+> 다시 commit을 날리면된다.
+
+![](Git_sourcetree_Image_28.png)
+
+---
+
+### 충돌을 예방하고 싶다면?
+
+* 주기적으로 병합을 진행한다.
+
+
+
