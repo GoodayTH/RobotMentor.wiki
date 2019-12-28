@@ -24,6 +24,16 @@
 * [충돌을 예방하고 싶다면?](#충돌을-예방하고-싶다면?)
 * [원격저장소(Github) 활용](#원격저장소(Github)-활용)
 * [협업해보기](#협업해보기)
+* [협업 중 충돌을 방지하려면?](#협업-중-충돌을-방지하려면?)
+
+> 조금 더 고급 주제
+
+* [차이점 비교 도구](#차이점-비교-도구)
+* [차이점 비교 도구 충돌 상황 대처](#차이점-비교-도구-충돌-상황-대처)
+* [Stash](#Stash) : 지금까지 해왔던 코드를 남겨두고 다른 작업을 하고 싶다.
+* [Tag](#Tag)
+* [gitignore 적용](#gitignore-적용)
+* [환경파일의 관리](#환경파일의-관리)
 
 ---
 
@@ -222,12 +232,96 @@
 
 ---
 
-### 협업해보기
+### 협업 중 충돌을 방지하려면?
 
+> 역시 pull/병합을 자주 한다.
 
+> 한 번 충돌을 만들어보자.
 
+![](Git_sourcetree_Image_36.png)
 
+![](Git_sourcetree_Image_37.png)
 
+![](Git_sourcetree_Image_38.png)
 
+---
 
+### 차이점 비교 도구
 
+> 수업에서는 [beyond compare](http://www.scootersoftware.com/)를 사용
+
+> 유료이긴하나 돈 내고 쓸만하다는 평...
+
+> 우선 sourcetree에서 diff를 기본 실행프로그램을 설정한다.
+
+![](Git_sourcetree_Image_39.png)
+
+![](Git_sourcetree_Image_40.png)
+
+---
+
+### 차이점 비교 도구 충돌 상황 대처
+
+![](Git_sourcetree_Image_41.png)
+
+![](Git_sourcetree_Image_42.png)
+
+![](Git_sourcetree_Image_43.png)
+
+> 가장 아래 창은 내가 수정할 창
+>
+> 가운데 창은 공통점 창
+>
+> 왼/오른쪽 창은 각 commit화면
+
+![](Git_sourcetree_Image_44.png)
+
+![](Git_sourcetree_Image_45.png)
+
+---
+
+### Stash
+
+> Stash(안전한 곳에 보관해 두다.) :
+>
+> 지금까지 해왔던 코드를 남겨두고 다른 작업을 하고 싶다.
+
+![](Git_sourcetree_Image_46.png)
+
+![](Git_sourcetree_Image_47.png)
+
+![](Git_sourcetree_Image_48.png)
+
+---
+
+### Tag
+
+> 버전들 안에서 의미있는 버전을 관리
+
+![](Git_sourcetree_Image_49.png)
+
+![](Git_sourcetree_Image_50.png)
+
+![](Git_sourcetree_Image_51.png)
+
+> 원격저장소에 push할때 tag정보를 같이 넣어주기 위해서 꼭 선택하자.
+
+---
+
+### gitignore 적용
+
+![](Git_sourcetree_Image_52.png)
+
+![](Git_sourcetree_Image_53.png)
+
+![](Git_sourcetree_Image_54.png)
+
+> ignore할 파일을 관리한다.
+
+> * [gitignore.io](http://gitignore.io/)
+
+---
+
+### 환경파일의 관리
+
+> * [강의](https://opentutorials.org/course/1492/8129)
