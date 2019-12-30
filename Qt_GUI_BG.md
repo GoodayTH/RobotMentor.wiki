@@ -1,5 +1,8 @@
 ### 목차
 
+* [Beginner](#Beginner)
+* [Intermediate](#Intermediate)
+
 ---
 
 ### Beginner
@@ -39,3 +42,14 @@
 * [2-4 : Events Demo : Playing with Events](Qt_GUI_IM_2_3) : QMouseEvent 등 다양한 Event처리 방법
 * [2-5 : Event Loop, Propagation, and Methods To Handle Events : Theory](Qt_GUI_IM_2_5) : `QCoreApplication::notify` - Event Propagation, Event Filter
 * [2-6 : Event Propagation](Qt_GUI_IM_2_6)
+
+#### Custom Widgets
+
+* [3-1(14)](Qt_GUI_IM_3_1) : Custom Widgets Overview - 내용없음.
+* [3-2(15)](Qt_GUI_IM_3_2) : Composing(조립) Widgets
+* [3-3(16)](Qt_GUI_IM_3_3) : Modifying Existing Widgets - 실시간으로 변경되는 Widget만들기
+* [3-4(17)](Qt_GUI_IM_3_4) : Modifying Existing Widgets : Double Clickable Button - 버튼 더블클릭 처리
+* [3-5(18)](Qt_GUI_IM_3_5) : Custom Widgets From Scratch - QPainter를 이용한 Paint Event 처리
+* [3-6(19)](Qt_GUI_IM_3_6) : Promoting(촉진하다) widgets - promote 사용방법(ui에서 class 링크 시키기)
+* [3-7(20)](Qt_GUI_IM_3_7) : Making Your Custom Widgets Available in Qt Creator(Desinger) - 내용없음
+
