@@ -53,3 +53,18 @@
 * [3-6(19)](Qt_GUI_IM_3_6) : Promoting(촉진하다) widgets - promote 사용방법(ui에서 class 링크 시키기)
 * [3-7(20)](Qt_GUI_IM_3_7) : Making Your Custom Widgets Available in Qt Creator(Desinger) - 내용없음
 
+#### Painting and Drawing
+
+* [4-1(22)](Qt_GUI_IM_4_1) : Drawing Overview - QPainter 구조 등 전반적 설명
+* [4-2(23)](Qt_GUI_IM_4_2) : Coordinate Systems - QPainter를 이용하여 그림그리기
+* [4-3(24)](Qt_GUI_IM_4_3) : Drawing on Pixmaps
+* [4-4(25)](Qt_GUI_IM_4_4) : Drawing Shapes
+* [4-5(26)](Qt_GUI_IM_4_5) : QPen - 여러가지 방법으로 선 긋기
+* [4-6(27)](Qt_GUI_IM_4_6) : QBrush - 여러가지 방법으로 색칠 하기
+* [4-7(28)](Qt_GUI_IM_4_7) : Brush Gradients
+* [4-8(29)](Qt_GUI_IM_4_8) : PainterPath
+* [4-9(30)](Qt_GUI_IM_4_9) : Painter Transforms - 그림을 줄이고 늘리고, 돌리고 등등...
+
+> Demo 몇 가지가 있는데 생략함.
+>
+> Draw Car Demo, Shape Maker Demo, PainterApp Demo가 있음 필요할 경우 찾아보시오.
