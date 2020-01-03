@@ -68,3 +68,19 @@
 > Demo 몇 가지가 있는데 생략함.
 >
 > Draw Car Demo, Shape Maker Demo, PainterApp Demo가 있음 필요할 경우 찾아보시오.
+
+#### Drag and Drop / Clipboard
+
+* [5-1(39)](Qt_GUI_IM_5_1) : Drag and Drop in Widgets Overview1 - 내용없음
+* [5-2(40)](Qt_GUI_IM_5_2) : Drag and Drop in Widgets Overview2
+* [5-3(41)](Qt_GUI_IM_5_3) : Drag and Drop : A Demo
+* [5-4(42)](QT_GUI_IM_5_4) : Draggin an Image : A Demo
+* [5-5(43)](QT_GUI_IM_5_5) : Dragging and Dropping Between Widgets : 
+> Concepts, Project Setup, Initiating Drag Events, Handling Drop Events 강의
+* [5-9(47)](QT_GUI_IM_5_9) : Subclassing MimeData : A Demo
+
+> Clipboard Demo 정리 안함
+
+#### Model View Architecture Advanced
+
+* [6-1(51)](QT_GUI_IM_6_1) : Model View Architecture : Chapter Overview
