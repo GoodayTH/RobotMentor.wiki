@@ -84,3 +84,11 @@
 #### Model View Architecture Advanced
 
 * [6-1(51)](QT_GUI_IM_6_1) : Model View Architecture : Chapter Overview
+* [6-2(52)](QT_GUI_IM_6_2) : Predefined Widgets(QListWidget)
+* [6-3(53)](QT_GUI_IM_6_3) : Predefined Widgets(TableWidget)
+* [6-4(54)](QT_GUI_IM_6_4) : Predefined Widgets(TreeWidget)
+* [6-5(55)](QT_GUI_IM_6_5) : Predefined Widgets(QFileSystemModel)
+* [6-6(56)](QT_GUI_IM_6_6) : Predefined Widgets(StringListModel)
+* [6-7(57)](QT_GUI_IM_6_7) : Predefined Widgets(SortFilterProxyModel)
+
+> 더 이상의 내용은 정리하지 않음. 필요할 경우 찾아서 정리할 것.
